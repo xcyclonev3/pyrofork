@@ -198,7 +198,7 @@ class SendRichMessage:
             if business_connection_id is None and schedule_date is None:
                 message = await utils.read_related_message(self, chat_id, message_ids=r.id)
 
-                if message:
+                if message and not message.empty:
                     return message
 
             peer = await self.resolve_peer(chat_id)

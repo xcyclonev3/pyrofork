@@ -132,6 +132,7 @@ class Message(Object, Update):
         empty (``bool``, *optional*):
             The message is empty.
             A message can be empty in case it was deleted or you tried to retrieve a message that doesn't exist yet.
+            Like the Bot API's InaccessibleMessage, it still has its *id* and, when known, its *chat*.
 
         service (:obj:`~pyrogram.enums.MessageServiceType`, *optional*):
             The message is a service message.
@@ -827,7 +828,15 @@ class Message(Object, Update):
         fetch_topic: bool = False
     ):
         if isinstance(message, raw.types.MessageEmpty):
-            return Message(id=message.id, empty=True, client=client, raw=message)
+            # Deleted, or out of reach. The chat, when Telegram says it (utils.read_messages does for the ids it asks),
+            # is all its bound methods need, like for the Bot API's InaccessibleMessage
+            return Message(
+                id=message.id,
+                chat=types.Chat._parse_peer(client, message.peer_id, users or {}, chats or {}, fallback=True),
+                empty=True,
+                client=client,
+                raw=message
+            )
 
         from_id = utils.get_raw_peer_id(message.from_id)
         peer_id = utils.get_raw_peer_id(message.peer_id)
@@ -1165,47 +1174,52 @@ class Message(Object, Update):
                     replies=0
                 )
                 parsed_message.service = enums.MessageServiceType.PINNED_MESSAGE
+                pinned_message = parsed_message.pinned_message
 
-                if parsed_message.pinned_message is None and message.reply_to:
+                # Not read now, or deleted since (empty, without its chat): still the pinned message of this chat
+                if (pinned_message is None or pinned_message.empty) and message.reply_to:
                     parsed_message.pinned_message = Message(
-                        id=message.reply_to.reply_to_msg_id, chat=parsed_message.chat, client=client
+                        id=message.reply_to.reply_to_msg_id,
+                        chat=parsed_message.chat,
+                        empty=True if pinned_message else None,
+                        client=client
                     )
 
             if isinstance(action, raw.types.MessageActionGameScore):
                 parsed_message.game_high_score = types.GameHighScore._parse_action(client, message, users)
 
                 if message.reply_to and replies:
-                    parsed_message.reply_to_message = await utils.read_related_message(
+                    parsed_message.reply_to_message = utils.keep_chat(await utils.read_related_message(
                         client,
                         parsed_message.chat.id,
                         reply_to_message_ids=message.id,
                         replies=0
-                    )
+                    ), parsed_message.chat)
                     parsed_message.service = enums.MessageServiceType.GAME_HIGH_SCORE
             if isinstance(action, raw.types.MessageActionTodoCompletions):
                 if action.completed:
                     parsed_message.todo_tasks_completed = types.TodoTasksCompleted._parse(action)
                 if action.incompleted:
                     parsed_message.todo_tasks_incompleted = types.TodoTasksIncompleted._parse(action)
-                parsed_message.service_type = enums.MessageServiceType.TODO_TASKS_COMPLETION
-                parsed_message.reply_to_message = await utils.read_related_message(
+                parsed_message.service = enums.MessageServiceType.TODO_TASKS_COMPLETION
+                parsed_message.reply_to_message = utils.keep_chat(await utils.read_related_message(
                     client,
                     parsed_message.chat.id,
                     reply_to_message_ids=message.id,
                     replies=0
-                )
-                parsed_message.reply_to_message_id = message.reply_to.reply_to_msg_id
+                ), parsed_message.chat)
+                parsed_message.reply_to_message_id = getattr(message.reply_to, "reply_to_msg_id", None)
 
             if isinstance(action, raw.types.MessageActionTodoAppendTasks):
                 parsed_message.todo_tasks_added = types.TodoTasksAdded._parse(client, action)
                 parsed_message.service = enums.MessageServiceType.TODO_TASKS_ADDED
-                parsed_message.reply_to_message = await utils.read_related_message(
+                parsed_message.reply_to_message = utils.keep_chat(await utils.read_related_message(
                     client,
                     parsed_message.chat.id,
                     reply_to_message_ids=message.id,
                     replies=0
-                )
-                parsed_message.reply_to_message_id = message.reply_to.reply_to_msg_id
+                ), parsed_message.chat)
+                parsed_message.reply_to_message_id = getattr(message.reply_to, "reply_to_msg_id", None)
 
             client.message_cache[(parsed_message.chat.id, parsed_message.id)] = parsed_message
 
@@ -1542,12 +1556,12 @@ class Message(Object, Update):
                         reply_to_message = client.message_cache[key]
 
                         if not reply_to_message:
-                            reply_to_message = await utils.read_related_message(
+                            reply_to_message = utils.keep_chat(await utils.read_related_message(
                                 client,
                                 parsed_message.chat.id,
                                 reply_to_message_ids=message.id,
                                 replies=replies - 1
-                            )
+                            ), utils.reply_chat(client, parsed_message, users, chats))
                         if reply_to_message and not reply_to_message.forum_topic_created:
                             parsed_message.reply_to_message = reply_to_message
                     elif parsed_message.reply_to_story_id:

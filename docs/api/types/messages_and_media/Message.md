@@ -222,6 +222,7 @@ A message.
 - **`empty`** (`bool`, *optional*)
   The message is empty.
   A message can be empty in case it was deleted or you tried to retrieve a message that doesn't exist yet.
+  Like the Bot API's InaccessibleMessage, it still has its *id* and, when known, its *chat*.
 
 - **`service`** ([`MessageServiceType`](../../enums/MessageServiceType.md), *optional*)
   The message is a service message.

@@ -53,6 +53,8 @@ class AddTaskToTodo:
         if not isinstance(get_message, types.Message):
             raise ValueError("The message must be a valid Message object.")
         todo_list = get_message.todo
+        if todo_list is None:  # Deleted, or not a to-do list: instead of "'NoneType' object has no attribute 'tasks'"
+            raise ValueError("The message has no to-do list.")
         last_task_id = max((task.id for task in todo_list.tasks), default=0)
         for i, task in enumerate(tasks):
             task_title, task_entities = (await utils.parse_text_entities(self, task.title, parse_mode, task.entities)).values()

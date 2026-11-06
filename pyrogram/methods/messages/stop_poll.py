@@ -62,7 +62,10 @@ class StopPoll:
 
                 await app.stop_poll(chat_id, message_id)
         """
-        poll = (await self.get_messages(chat_id, message_id)).poll
+        poll = getattr(await self.get_messages(chat_id, message_id), "poll", None)
+
+        if poll is None:  # Deleted, or not a poll: instead of "'NoneType' object has no attribute 'id'"
+            raise ValueError("The message has no poll.")
 
         rpc = raw.functions.messages.EditMessage(
             peer=await self.resolve_peer(chat_id),

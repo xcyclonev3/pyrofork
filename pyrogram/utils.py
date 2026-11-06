@@ -243,7 +243,7 @@ async def parse_messages(
                     for reply in reply_messages:
                         if reply.id == reply_id:
                             if not reply.forum_topic_created:
-                                message.reply_to_message = reply
+                                message.reply_to_message = keep_chat(reply, reply_chat(client, message, users, chats))
             if message_reply_to_story:
                 for m in parsed_messages:
                     if m.chat:
@@ -705,13 +705,22 @@ async def read_messages(
 
     Outside channels the request has no peer: it finds the ids in all the chats of the account, so the messages of
     other chats are turned into empty ones. This can't be done for replied messages, which can be in other chats.
+
+    The ids that come back empty (deleted, out of reach, or in another chat) keep the chat they were asked in, like the
+    Bot API's InaccessibleMessage: the bound methods of their messages need it. Replied messages can be in other chats:
+    their callers know which (keep_chat).
     """
+    by_id = all(isinstance(i, raw.types.InputMessageID) for i in ids)
+
     if isinstance(peer, raw.types.InputPeerChannel):
-        return await client.invoke(raw.functions.channels.GetMessages(channel=peer, id=ids), sleep_threshold=sleep_threshold)
+        r = await client.invoke(raw.functions.channels.GetMessages(channel=peer, id=ids), sleep_threshold=sleep_threshold)
+        chat_id = get_peer_id(peer)
+    else:
+        r = await client.invoke(raw.functions.messages.GetMessages(id=ids), sleep_threshold=sleep_threshold)
 
-    r = await client.invoke(raw.functions.messages.GetMessages(id=ids), sleep_threshold=sleep_threshold)
+        if not by_id:
+            return r
 
-    if all(isinstance(i, raw.types.InputMessageID) for i in ids):
         chat_id = await client.storage.user_id() if isinstance(peer, raw.types.InputPeerSelf) else get_peer_id(peer)
 
         r.messages = [
@@ -720,7 +729,46 @@ async def read_messages(
             for message in r.messages
         ]
 
+    if by_id:
+        chat = get_raw_peer(chat_id)
+
+        for message in r.messages:
+            if isinstance(message, raw.types.MessageEmpty) and message.peer_id is None:
+                message.peer_id = chat
+
     return r
+
+
+def get_raw_peer(peer_id: int) -> "raw.base.Peer":
+    """The Peer of a non-raw id: of a user, a basic group or a channel."""
+    peer_type = get_peer_type(peer_id)
+
+    if peer_type == "user":
+        return raw.types.PeerUser(user_id=peer_id)
+
+    if peer_type == "chat":
+        return raw.types.PeerChat(chat_id=-peer_id)
+
+    return raw.types.PeerChannel(channel_id=get_channel_id(peer_id))
+
+
+def keep_chat(message: Optional["types.Message"], chat: Optional["types.Chat"]) -> Optional["types.Message"]:
+    """A related message that came back empty (deleted, or out of reach) is still one of `chat`: give it, like the Bot
+    API's InaccessibleMessage. Without it, its bound methods failed with "'NoneType' object has no attribute 'id'"."""
+    if message is not None and message.empty and message.chat is None:
+        message.chat = chat
+
+    return message
+
+
+def reply_chat(client: "pyrogram.Client", message: "types.Message", users: dict, chats: dict) -> Optional["types.Chat"]:
+    """The chat of the message that `message` replies to: its own, or another one for a reply to another chat."""
+    peer = getattr(getattr(message.raw, "reply_to", None), "reply_to_peer_id", None)
+
+    if peer is not None and get_peer_id(peer) != message.chat.id:
+        return types.Chat._parse_peer(client, peer, users, chats, fallback=True)
+
+    return message.chat
 
 
 async def read_related_message(

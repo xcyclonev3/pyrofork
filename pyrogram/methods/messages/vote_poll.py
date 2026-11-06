@@ -57,7 +57,11 @@ class VotePoll:
                 await app.vote_poll(chat_id, message_id, 6)
         """
 
-        poll = (await self.get_messages(chat_id, message_id)).poll
+        poll = getattr(await self.get_messages(chat_id, message_id), "poll", None)
+
+        if poll is None:  # Deleted, or not a poll: instead of "'NoneType' object has no attribute 'options'"
+            raise ValueError("The message has no poll.")
+
         options = [options] if not isinstance(options, list) else options
 
         r = await self.invoke(
