@@ -422,6 +422,37 @@ def test_a_callback_query_is_not_lost_when_its_message_cant_be_read(telegram):
     assert callback_query.message.id == 1 and callback_query.message.chat.id == CHAT_ID
 
 
+def test_a_callback_query_message_telegram_says_is_empty_keeps_its_chat(telegram):
+    # Deleted, or otherwise out of the bot's reach: the Bot API's InaccessibleMessage
+    async def send(query, *args, **kwargs):
+        telegram.reads += 1
+        return wire(raw.types.messages.ChannelMessages(
+            pts=1, count=1, topics=[], chats=[RAW_FORUM], users=[RAW_USER], messages=[raw.types.MessageEmpty(id=1)]
+        ))
+
+    telegram.send = send
+    query = raw.types.UpdateBotCallbackQuery(
+        query_id=1, user_id=7, peer=raw.types.PeerChannel(channel_id=CHANNEL_ID), msg_id=1, chat_instance=1, data=b"d"
+    )
+    edited = []
+
+    async def scenario(client):
+        async def edit_message_media(**kwargs):
+            edited.append((kwargs["chat_id"], kwargs["message_id"]))
+
+        client.edit_message_media = edit_message_media
+        callback_query = await types.CallbackQuery._parse(client, query, {7: RAW_USER}, {CHANNEL_ID: RAW_FORUM})
+        # Used to fail with "AttributeError: 'NoneType' object has no attribute 'id'": the empty message had no chat
+        await callback_query.message.edit_media(types.InputMediaPhoto("photo.jpg"))
+        return callback_query
+
+    callback_query = run(telegram, scenario)
+
+    assert callback_query.message.empty and callback_query.message.id == 1
+    assert callback_query.message.chat.id == CHAT_ID and callback_query.message.chat.title == "t"
+    assert edited == [(CHAT_ID, 1)] and telegram.reads == 1
+
+
 def test_a_pin_says_which_message_it_pinned_when_it_cant_be_read(telegram):
     telegram.error = errors.FloodWait(value=3600)
 

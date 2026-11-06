@@ -108,11 +108,15 @@ class CallbackQuery(Object, Update):
             if not message:
                 message = await utils.read_related_message(client, chat_id, message_ids=message_id)
 
-            if not message:
-                # Without its content, but it's still known well enough to edit it or answer to it
+            if not message or message.empty:
+                # Without its content, but it's still known well enough to edit it or answer to it. Also when Telegram
+                # answers messageEmpty (deleted, or otherwise out of the bot's reach, the Bot API's InaccessibleMessage):
+                # that empty message had no chat, so callback_query.message.edit_media() and the like failed with
+                # "'NoneType' object has no attribute 'id'". It stays empty, telling it apart from one not read now
                 message = types.Message(
                     id=message_id,
                     chat=types.Chat._parse_peer(client, callback_query.peer, users, chats or {}, fallback=True),
+                    empty=True if message else None,
                     client=client
                 )
         elif isinstance(callback_query, raw.types.UpdateInlineBotCallbackQuery):
