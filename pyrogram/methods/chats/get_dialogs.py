@@ -17,11 +17,13 @@
 #  You should have received a copy of the GNU Lesser General Public License
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
+import logging
 from typing import AsyncGenerator, Optional
 
 import pyrogram
 from pyrogram import types, raw, utils
-from pyrogram.errors import ChannelPrivate, PeerIdInvalid
+
+log = logging.getLogger(__name__)
 
 
 class GetDialogs:
@@ -32,6 +34,9 @@ class GetDialogs:
         """Get a user's dialogs sequentially.
 
         .. include:: /_includes/usable-by/users.rst
+
+        A dialog whose chat Telegram doesn't send along is left out. *top_message* is None when the dialog has no
+        message, or when its message can't be read.
 
         Parameters:
             limit (``int``, *optional*):
@@ -55,6 +60,8 @@ class GetDialogs:
         offset_date = 0
         offset_id = 0
         offset_peer = raw.types.InputPeerEmpty()
+        offset_key = None
+        seen = set()
 
         while True:
             r = await self.invoke(
@@ -68,37 +75,56 @@ class GetDialogs:
                 sleep_threshold=60
             )
 
+            if isinstance(r, raw.types.messages.DialogsNotModified):
+                return
+
             users = {i.id: i for i in r.users}
             chats = {i.id: i for i in r.chats}
 
-            messages = {}
-
-            for message in r.messages:
-                if isinstance(message, raw.types.MessageEmpty):
-                    continue
-
-                chat_id = utils.get_peer_id(message.peer_id)
-                try:
-                    messages[chat_id] = await types.Message._parse(self, message, users, chats)
-                except (ChannelPrivate, PeerIdInvalid):
-                    continue
+            # Messages of different chats can have the same id, so they are found by chat and id
+            top_messages = {
+                (utils.get_peer_id(message.peer_id), message.id): message
+                for message in r.messages
+                if not isinstance(message, raw.types.MessageEmpty)
+            }
 
             dialogs = []
+            last_with_message = None
 
             for dialog in r.dialogs:
-                if not isinstance(dialog, raw.types.Dialog):
+                if not isinstance(dialog, raw.types.Dialog):  # The folder of archived chats
                     continue
 
-                dialogs.append(types.Dialog._parse(self, dialog, messages, users, chats))
+                chat_id = utils.get_peer_id(dialog.peer)
+                top_message = top_messages.get((chat_id, dialog.top_message))
 
-            if not dialogs:
-                return
+                # The offsets of the next page come from the last dialog whose top message came along: the last
+                # dialog can be without it, and pinned dialogs aren't in date order
+                if top_message is not None:
+                    last_with_message = (dialog.peer, top_message)
 
-            last = dialogs[-1]
+                # A dialog can come again on the next page; and without its chat, it can't be used by anyone
+                if chat_id in seen:
+                    continue
 
-            offset_id = last.top_message.id
-            offset_date = utils.datetime_to_timestamp(last.top_message.date)
-            offset_peer = await self.resolve_peer(last.chat.id)
+                chat = types.Chat._parse_peer(self, dialog.peer, users, chats)
+
+                if chat is None:
+                    log.debug("Dialog %s left out: its chat didn't come along", chat_id)
+                    continue
+
+                seen.add(chat_id)
+
+                parsed_message = None
+
+                if top_message is not None:
+                    try:
+                        parsed_message = await types.Message._parse(self, top_message, users, chats)
+                    except Exception as e:
+                        # One message that can't be read must not stop the whole list
+                        log.warning("The top message %s of the dialog %s can't be read: %r", top_message.id, chat_id, e)
+
+                dialogs.append(types.Dialog._parse(self, dialog, {chat_id: parsed_message}, users, chats, chat=chat))
 
             for dialog in dialogs:
                 yield dialog
@@ -107,3 +133,21 @@ class GetDialogs:
 
                 if current >= total:
                     return
+
+            # Less dialogs than asked for, or all of them at once, is the end of the list
+            if (
+                not isinstance(r, raw.types.messages.DialogsSlice)
+                or len(r.dialogs) < limit
+                or last_with_message is None
+            ):
+                return
+
+            peer, top_message = last_with_message
+            next_key = (top_message.date, top_message.id, utils.get_peer_id(peer))
+
+            if next_key == offset_key:
+                return  # Telegram gave the same page again: asking for it once more would never end
+
+            offset_key = next_key
+            offset_date, offset_id = top_message.date, top_message.id
+            offset_peer = await utils.get_offset_peer(self, peer, users, chats)

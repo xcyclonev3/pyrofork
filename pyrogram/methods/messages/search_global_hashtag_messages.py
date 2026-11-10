@@ -66,37 +66,33 @@ class SearchGlobalHashtagMessages:
         total = abs(limit) or (1 << 31)
         limit = min(100, total)
 
+        offset_rate = utils.datetime_to_timestamp(offset_date) or 0
         offset_peer = raw.types.InputPeerEmpty()
+        offset_key = None
 
         while True:
-            messages = await utils.parse_messages(
-                self,
-                await self.invoke(
-                    raw.functions.channels.SearchPosts(
-                        hashtag=hashtag,
-                        offset_rate=utils.datetime_to_timestamp(offset_date),
-                        offset_peer=offset_peer,
-                        offset_id=offset_id,
-                        limit=limit
-                    ),
-                    sleep_threshold=60
+            r = await self.invoke(
+                raw.functions.channels.SearchPosts(
+                    hashtag=hashtag,
+                    offset_rate=offset_rate,
+                    offset_peer=offset_peer,
+                    offset_id=offset_id,
+                    limit=limit
                 ),
-                replies=0
+                sleep_threshold=60
             )
 
-            if not messages:
-                return
-
-            last = messages[-1]
-
-            offset_date = utils.datetime_to_timestamp(last.date)
-            offset_peer = await self.resolve_peer(last.chat.id)
-            offset_id = last.id
-
-            for message in messages:
+            for message in await utils.parse_messages(self, r, replies=0):
                 yield message
 
                 current += 1
 
                 if current >= total:
                     return
+
+            offsets = await utils.get_next_search_offsets(self, r)
+
+            if offsets is None or offsets.key == offset_key:
+                return
+
+            offset_rate, offset_peer, offset_id, offset_key = offsets.rate, offsets.peer, offsets.id, offsets.key

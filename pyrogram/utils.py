@@ -34,7 +34,7 @@ from types import SimpleNamespace
 
 import pyrogram
 from pyrogram import raw, enums, types
-from pyrogram.errors import FloodPremiumWait, FloodWait
+from pyrogram.errors import FloodPremiumWait, FloodWait, RPCError
 from pyrogram.parser import utils as parser_utils
 from pyrogram.types.messages_and_media.message import Str
 from pyrogram.file_id import FileId, FileType, PHOTO_TYPES, DOCUMENT_TYPES
@@ -405,6 +405,66 @@ def get_peer_id(peer: Union[raw.base.Peer, raw.base.InputPeer]) -> int:
         return MAX_CHANNEL_ID - peer.channel_id
 
     raise ValueError(f"Peer type invalid: {peer}")
+
+
+async def get_offset_peer(
+    client: "pyrogram.Client",
+    peer: "raw.base.Peer",
+    users: Dict[int, "raw.base.User"],
+    chats: Dict[int, "raw.base.Chat"]
+) -> "raw.base.InputPeer":
+    """The input peer of *peer* for the offsets of a list, from the users and chats that came with it or, for min
+    peers, from the storage. Pagination goes on without the peer rather than failing for it."""
+    if isinstance(peer, raw.types.PeerChat):
+        return raw.types.InputPeerChat(chat_id=peer.chat_id)
+
+    if isinstance(peer, raw.types.PeerUser):
+        user = users.get(peer.user_id)
+
+        if isinstance(user, raw.types.User) and not user.min and user.access_hash is not None:
+            return raw.types.InputPeerUser(user_id=user.id, access_hash=user.access_hash)
+    elif isinstance(peer, raw.types.PeerChannel):
+        channel = chats.get(peer.channel_id)
+
+        if (
+            isinstance(channel, (raw.types.Channel, raw.types.ChannelForbidden))
+            and not getattr(channel, "min", False)
+            and channel.access_hash is not None
+        ):
+            return raw.types.InputPeerChannel(channel_id=channel.id, access_hash=channel.access_hash)
+    else:
+        return raw.types.InputPeerEmpty()
+
+    try:
+        return await client.resolve_peer(get_peer_id(peer))
+    except (KeyError, ValueError, RPCError):
+        return raw.types.InputPeerEmpty()
+
+
+async def get_next_search_offsets(
+    client: "pyrogram.Client",
+    r: "raw.base.messages.Messages"
+) -> Optional[SimpleNamespace]:
+    """Offsets of the page after *r*, a page of results of messages.searchGlobal or channels.searchPosts, taken from
+    its raw messages, since a parsed message can lack its chat or date. None at the end of the results: when they all
+    came at once (anything but messages.messagesSlice) or the page has no message."""
+    if not isinstance(r, raw.types.messages.MessagesSlice):
+        return None
+
+    last = next((m for m in reversed(r.messages) if not isinstance(m, raw.types.MessageEmpty)), None)
+
+    if last is None:
+        return None
+
+    return SimpleNamespace(
+        # As Telegram asks: next_rate, which the last date only stands in for when it's missing
+        rate=r.next_rate if r.next_rate is not None else last.date,
+        peer=await get_offset_peer(
+            client, last.peer_id, {u.id: u for u in r.users}, {c.id: c for c in r.chats}
+        ),
+        id=last.id,
+        key=(r.next_rate, last.date, get_peer_id(last.peer_id), last.id)
+    )
 
 
 def get_peer_type(peer_id: int) -> str:

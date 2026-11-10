@@ -36,7 +36,7 @@ async def get_chunk(
 ):
     peer = await client.resolve_peer(chat_id)
 
-    r = await client.invoke(
+    return await client.invoke(
         raw.functions.messages.GetForumTopics(
             peer=peer,
             offset_date=offset_date,
@@ -46,8 +46,6 @@ async def get_chunk(
         ),
         sleep_threshold=-1
     )
-
-    return r.topics
 
 
 class GetForumTopics:
@@ -86,11 +84,12 @@ class GetForumTopics:
         offset_date = 0
         offset_id = 0
         offset_topic = 0
+        offset_key = None
         total = abs(limit) or (1 << 31) - 1
         chunk_limit = min(100, total)
 
         while True:
-            topics = await get_chunk(
+            r = await get_chunk(
                 client=self,
                 chat_id=chat_id,
                 offset_date=offset_date,
@@ -99,18 +98,30 @@ class GetForumTopics:
                 limit=chunk_limit
             )
 
-            if not topics:
-                return
-
-            last_topic = topics[-1]
-            offset_date = int(last_topic.date) if last_topic.date else 0
-            offset_id = last_topic.top_message if last_topic.top_message else 0
-            offset_topic = last_topic.id
-
-            for topic in topics:
+            for topic in r.topics:
                 yield types.ForumTopic._parse(topic)
 
                 current += 1
 
                 if current >= total:
                     return
+
+            # As TDLib does: the offsets come from the last topic that isn't deleted (a deleted one only has its id),
+            # with the date of its last message, unless the topics are in order of creation
+            last = next((t for t in reversed(r.topics) if isinstance(t, raw.types.ForumTopic)), None)
+
+            if last is None:
+                return
+
+            top_message = next(
+                (m for m in r.messages if not isinstance(m, raw.types.MessageEmpty) and m.id == last.top_message),
+                None
+            )
+            date = last.date if r.order_by_create_date or top_message is None else top_message.date
+            next_key = (date, last.top_message, last.id)
+
+            if next_key == offset_key:
+                return  # The same page again: asking for it once more would never end
+
+            offset_key = next_key
+            offset_date, offset_id, offset_topic = next_key

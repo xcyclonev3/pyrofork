@@ -17,10 +17,54 @@
 #  You should have received a copy of the GNU Lesser General Public License
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
-from typing import Union, List, Iterable
+from typing import Dict, Iterable, List, Optional, Union
 
 import pyrogram
 from pyrogram import types, raw, utils
+from pyrogram.errors import BadRequest, Forbidden
+
+
+def folder_peer_id(client: "pyrogram.Client", peer: "raw.base.InputPeer") -> Optional[int]:
+    """Identifier of a chat of a folder, also for Saved Messages (InputPeerSelf); None for what has none."""
+    if isinstance(peer, raw.types.InputPeerSelf):
+        return client.me.id if client.me else None
+
+    if isinstance(peer, raw.types.InputPeerUserFromMessage):
+        return peer.user_id
+
+    if isinstance(peer, raw.types.InputPeerChannelFromMessage):
+        return utils.get_channel_id(peer.channel_id)
+
+    try:
+        return utils.get_peer_id(peer)
+    except ValueError:
+        return None
+
+
+async def read_peer_dialogs(
+    client: "pyrogram.Client",
+    peers: List["raw.base.InputPeer"],
+    users: Dict[int, "raw.base.User"],
+    chats: Dict[int, "raw.base.Chat"]
+):
+    """Users and chats of *peers*. A chat that can't be opened anymore (e.g. CHANNEL_PRIVATE after leaving it) makes
+    Telegram refuse all of them: the peers are then asked for in halves, and only those it refuses are left out."""
+    try:
+        r = await client.invoke(
+            raw.functions.messages.GetPeerDialogs(
+                peers=[raw.types.InputDialogPeer(peer=peer) for peer in peers]
+            )
+        )
+    except (BadRequest, Forbidden):
+        if len(peers) > 1:
+            middle = len(peers) // 2
+            await read_peer_dialogs(client, peers[:middle], users, chats)
+            await read_peer_dialogs(client, peers[middle:], users, chats)
+
+        return
+
+    users.update({i.id: i for i in r.users})
+    chats.update({i.id: i for i in r.chats})
 
 
 class GetFolders:
@@ -67,19 +111,17 @@ class GetFolders:
         raw_peers = {}
         for folder in raw_folders:
             for peer in folder.pinned_peers + folder.include_peers + getattr(folder, "exclude_peers", []):
-                raw_peers[utils.get_peer_id(peer)] = peer
+                peer_id = folder_peer_id(self, peer)
+
+                if peer_id is not None:
+                    raw_peers[peer_id] = peer
 
         users = {}
         chats = {}
-        for i in range(0, len(raw_peers), 100):
-            chunk = list(raw_peers.values())[i:i + 100]
-            r = await self.invoke(
-                raw.functions.messages.GetPeerDialogs(
-                    peers=[raw.types.InputDialogPeer(peer=peer) for peer in chunk]
-                )
-            )
-            users.update({i.id: i for i in r.users})
-            chats.update({i.id: i for i in r.chats})
+        peers = list(raw_peers.values())
+
+        for i in range(0, len(peers), 100):
+            await read_peer_dialogs(self, peers[i:i + 100], users, chats)
 
         folders = types.List([types.Folder._parse(self, folder, users, chats) for folder in raw_folders])
 

@@ -27,6 +27,20 @@ from pyrogram import utils
 from ..object import Object
 
 
+def folder_chat(client: "pyrogram.Client", peer: "raw.base.InputPeer", users, chats) -> "types.Chat":
+    """The chat of a peer of a folder, Saved Messages included; None if it didn't come with *users* and *chats*."""
+    if isinstance(peer, raw.types.InputPeerSelf):
+        peer = raw.types.PeerUser(user_id=client.me.id) if client.me else None
+    elif isinstance(peer, (raw.types.InputPeerUser, raw.types.InputPeerUserFromMessage)):
+        peer = raw.types.PeerUser(user_id=peer.user_id)
+    elif isinstance(peer, raw.types.InputPeerChat):
+        peer = raw.types.PeerChat(chat_id=peer.chat_id)
+    elif isinstance(peer, (raw.types.InputPeerChannel, raw.types.InputPeerChannelFromMessage)):
+        peer = raw.types.PeerChannel(channel_id=peer.channel_id)
+
+    return types.Chat._parse_peer(client, peer, users, chats) if peer is not None else None
+
+
 class Folder(Object):
     """A user's folder.
 
@@ -124,29 +138,20 @@ class Folder(Object):
 
     @staticmethod
     def _parse(client, folder: "raw.types.DialogFilter", users, chats) -> "Folder":
-        included_chats = []
-        excluded_chats = []
-        pinned_chats = []
         title, title_entities = utils.parse_text_with_entities(client, folder.title, users).values()
 
-        for peer in folder.include_peers:
-            try:
-                included_chats.append(types.Chat._parse_dialog(client, peer, users, chats))
-            except KeyError:
-                pass
+        # A chat that didn't come along (e.g. one that can't be opened anymore) is left out
+        included_chats = [chat for chat in (folder_chat(client, peer, users, chats) for peer in folder.include_peers) if chat]
+        excluded_chats = [
+            chat for chat in (folder_chat(client, peer, users, chats) for peer in getattr(folder, "exclude_peers", None) or [])
+            if chat
+        ]
+        pinned_chats = [chat for chat in (folder_chat(client, peer, users, chats) for peer in folder.pinned_peers) if chat]
 
-        if getattr(folder, "exclude_peers", None):
-            for peer in folder.exclude_peers:
-                try:
-                    excluded_chats.append(types.Chat._parse_dialog(client, peer, users, chats))
-                except KeyError:
-                    pass
-
-        for peer in folder.pinned_peers:
-            try:
-                pinned_chats.append(types.Chat._parse_dialog(client, peer, users, chats))
-            except KeyError:
-                pass
+        try:
+            color = enums.FolderColor(getattr(folder, "color", None))
+        except ValueError:  # A color newer than this version
+            color = enums.FolderColor.NO_COLOR
 
         return Folder(
             id=folder.id,
@@ -164,7 +169,7 @@ class Folder(Object):
             exclude_read=getattr(folder, "exclude_read", None),
             exclude_archived=getattr(folder, "exclude_archived", None),
             emoji=folder.emoticon or None,
-            color=enums.FolderColor(getattr(folder, "color", None)),
+            color=color,
             has_my_invites=getattr(folder, "has_my_invites", None),
             client=client
         )

@@ -33,6 +33,7 @@ class Dialog(Object):
 
         top_message (:obj:`~pyrogram.types.Message`):
             The last message sent in the dialog at this time.
+            None if the dialog has no message or its message can't be read.
 
         unread_messages_count (``int``):
             Amount of unread messages in this dialog.
@@ -78,9 +79,9 @@ class Dialog(Object):
         self.draft = draft
 
     @staticmethod
-    def _parse(client, dialog: "raw.types.Dialog", messages, users, chats) -> "Dialog":
+    def _parse(client, dialog: "raw.types.Dialog", messages, users, chats, chat: "types.Chat" = None) -> "Dialog":
         return Dialog(
-            chat=types.Chat._parse_dialog(client, dialog.peer, users, chats),
+            chat=chat or types.Chat._parse_peer(client, dialog.peer, users, chats),
             top_message=messages.get(utils.get_peer_id(dialog.peer)),
             unread_messages_count=dialog.unread_count,
             unread_mentions_count=dialog.unread_mentions_count,
