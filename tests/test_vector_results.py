@@ -15,7 +15,7 @@
 #  You should have received a copy of the GNU Lesser General Public License
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
-"""Results that are bare vectors of primitive values (e.g. Vector<string>) are read with their declared type."""
+"""Results that are bare vectors (e.g. Vector<string>) and vectors in objects are read with their declared type."""
 
 import asyncio
 import gzip
@@ -25,7 +25,7 @@ from io import BytesIO
 import pytest
 
 from pyrogram import raw
-from pyrogram.raw.core import GzipPacked, Message, MsgContainer
+from pyrogram.raw.core import GzipPacked, Message, MsgContainer, TLObject
 from pyrogram.raw.core.primitives import Bytes, Int, Long, String, Vector
 from pyrogram.session import Session
 
@@ -85,7 +85,8 @@ def test_functions_declare_their_vector_results():
     assert CURRENCIES.RESULT_VECTOR is String
     assert raw.functions.contacts.GetContactIDs.RESULT_VECTOR.__name__ == "Int"
     assert raw.functions.photos.DeletePhotos.RESULT_VECTOR.__name__ == "Long"
-    assert not hasattr(raw.functions.users.GetUsers, "RESULT_VECTOR")  # Vector<User>: boxed objects
+    assert raw.functions.users.GetUsers.RESULT_VECTOR is TLObject  # Vector<User>: boxed objects
+    assert not hasattr(raw.functions.messages.GetMessages, "RESULT_VECTOR")  # Not a vector
 
 
 class FakeConnection:
@@ -103,7 +104,8 @@ class FakeConnection:
     (raw.functions.InvokeWithLayer(layer=230, query=raw.functions.InitConnection(
         api_id=1, device_model="d", system_version="s", app_version="a", system_lang_code="en", lang_pack="",
         lang_code="en", query=CURRENCIES)), String),
-    (raw.functions.users.GetUsers(id=[]), None),
+    (raw.functions.users.GetUsers(id=[]), TLObject),
+    (raw.functions.messages.GetMessages(id=[]), None),
 ])
 def test_session_declares_vector_results(query, expected):
     async def main():
@@ -119,3 +121,32 @@ def test_session_declares_vector_results(query, expected):
     [declared] = session.connection.declared
     assert list(declared.values()) == ([expected] if expected else [])
     assert session.result_vectors == {}  # forgotten once the request is done
+
+
+def test_objects_of_four_bytes_at_the_end_of_an_answer_are_objects():
+    # A lone dialogFilterDefault (only its constructor) used to come back as an int: "'int' object has no attribute"
+    data = raw.types.messages.DialogFilters(filters=[raw.types.DialogFilterDefault()]).write()
+    filters = TLObject.read(BytesIO(data)).filters
+
+    assert filters == [raw.types.DialogFilterDefault()]
+
+
+def test_objects_of_eight_bytes_at_the_end_of_an_answer_are_objects():
+    # Exclusions of a folder: Saved Messages (4 bytes) and a group (8 bytes), 6 bytes on average... and 8 for two groups
+    folder = raw.types.DialogFilter(
+        id=2, title=raw.types.TextWithEntities(text="t", entities=[]), pinned_peers=[], include_peers=[],
+        exclude_peers=[raw.types.InputPeerChat(chat_id=1), raw.types.InputPeerChat(chat_id=2)]
+    )
+    read = TLObject.read(BytesIO(folder.write()))
+
+    assert read.exclude_peers == [raw.types.InputPeerChat(chat_id=1), raw.types.InputPeerChat(chat_id=2)]
+
+
+def test_a_vector_result_of_small_objects_is_read_as_objects():
+    # Languages with two letters are 8 bytes each: without the declared type they were taken for longs
+    query = raw.functions.messages.GetEmojiKeywordsLanguages(lang_codes=["en", "id"])
+    languages = [raw.types.EmojiLanguage(lang_code="en"), raw.types.EmojiLanguage(lang_code="id")]
+    data = message(rpc_result(42, Vector(languages)))
+
+    parsed = Message.read(BytesIO(data), {42: query.RESULT_VECTOR})
+    assert list(parsed.body.result) == languages

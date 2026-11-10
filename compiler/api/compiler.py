@@ -43,6 +43,13 @@ INT_RE = re.compile(r"int(\d+)")
 
 CORE_TYPES = ["int", "long", "int128", "int256", "double", "bytes", "string", "Bool", "true"]
 
+
+def vector_item_reader(item_type: str) -> str:
+    """What reads the items of a Vector<item_type>: its primitive type, or TLObject for objects. Without it, the items
+    of a vector at the end of an answer were guessed from the size of what is left, so that objects of 4 or 8 bytes
+    (e.g. a lone dialogFilterDefault) came back as ints."""
+    return item_type.title() if item_type in CORE_TYPES else "TLObject"
+
 WARNING = """
 # # # # # # # # # # # # # # # # # # # # # # # #
 #               !!! WARNING !!!               #
@@ -506,8 +513,8 @@ def start(format: bool = False):
                     )
 
                     read_types += "\n        "
-                    read_types += "{} = TLObject.read(b{}) if flags{} & (1 << {}) else []\n        ".format(
-                        arg_name, f", {sub_type.title()}" if sub_type in CORE_TYPES else "", number, index
+                    read_types += "{} = TLObject.read(b, {}) if flags{} & (1 << {}) else []\n        ".format(
+                        arg_name, vector_item_reader(sub_type), number, index
                     )
                 else:
                     write_types += "\n        "
@@ -532,8 +539,8 @@ def start(format: bool = False):
                     )
 
                     read_types += "\n        "
-                    read_types += "{} = TLObject.read(b{})\n        ".format(
-                        arg_name, f", {sub_type.title()}" if sub_type in CORE_TYPES else ""
+                    read_types += "{} = TLObject.read(b, {})\n        ".format(
+                        arg_name, vector_item_reader(sub_type)
                     )
                 else:
                     write_types += "\n        "
@@ -553,8 +560,8 @@ def start(format: bool = False):
         if c.section == "functions" and c.qualtype.startswith("Vector<"):
             element_type = c.qualtype[len("Vector<"):-1]
 
-            if element_type in CORE_TYPES and element_type not in ("Bool", "true"):
-                result_vector = f"\n    RESULT_VECTOR = {element_type.title()}"
+            if element_type not in ("Bool", "true"):
+                result_vector = f"\n    RESULT_VECTOR = {vector_item_reader(element_type)}"
 
         compiled_combinator = combinator_tmpl.format(
             notice=notice,
