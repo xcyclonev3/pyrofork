@@ -73,9 +73,14 @@ class RichMessage(Object):
             anchors=anchors
         )
 
-        return RichMessage(
+        parsed = RichMessage(
             client=client,
             blocks=PageBlock._parse_blocks(client, rich_message.blocks, context),
             is_rtl=bool(rich_message.rtl),
             is_full=not rich_message.part
         )
+
+        # What Message.copy sends again: the parsed blocks don't have all that Telegram sent
+        parsed._raw = rich_message
+
+        return parsed

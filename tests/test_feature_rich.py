@@ -962,12 +962,67 @@ def raw_rich(text="hi"):
     return raw.types.RichMessage(blocks=[raw.types.PageBlockParagraph(text=plain(text))], photos=[], documents=[])
 
 
-def received_rich_message():
+RICH_PHOTO = raw.types.Photo(id=100, access_hash=101, file_reference=b"photo", date=1, dc_id=2,
+                            sizes=[raw.types.PhotoSize(type="x", w=1, h=1, size=1)])
+RICH_VIDEO = raw.types.Document(id=200, access_hash=201, file_reference=b"video", date=1, mime_type="video/mp4",
+                                size=1, dc_id=2, attributes=[])
+RICH_KEYBOARD = raw.types.ReplyInlineMarkup(rows=[raw.types.KeyboardInlineButtonRow(buttons=[
+    raw.types.KeyboardInlineButton(text="k", type=raw.types.InlineButtonTypeCallback(data=b"k"))
+])])
+
+
+def rich_caption(text):
+    return raw.types.PageCaption(text=plain(text), credit=raw.types.TextEmpty())
+
+
+def same_raw(found, expected):
+    """Raw objects as Telegram reads them: flags left out and flags set to False are the same."""
+    return found.write() == expected.write()
+
+
+def raw_rich_with_everything():
+    """A rich message with what copying it changes: links, automatic texts, mentions, media and buttons."""
+    return raw.types.RichMessage(
+        rtl=True,
+        blocks=[
+            raw.types.PageBlockParagraph(text=raw.types.TextConcat(texts=[
+                plain("a "),
+                raw.types.TextUrl(text=plain("link"), url="https://x.org", webpage_id=55),
+                raw.types.TextAutoUrl(text=plain("https://y.org")),
+                raw.types.TextMentionName(text=plain("reachable"), user_id=8),
+                raw.types.TextMentionName(text=plain("unreachable"), user_id=9),
+                raw.types.TextBold(text=raw.types.TextHashtag(text=plain("#tag"))),
+                raw.types.TextImage(document_id=200, w=1, h=1),
+            ])),
+            raw.types.PageBlockPhoto(photo_id=100, caption=rich_caption("p"), url="https://z.org", webpage_id=66),
+            raw.types.PageBlockVideo(video_id=200, caption=rich_caption("v"), loop=True),
+            raw.types.PageBlockPhoto(photo_id=404, caption=rich_caption("missing")),
+            raw.types.PageBlockEmbed(caption=rich_caption("e"), url="https://embed.org"),
+            raw.types.PageBlockDetails(open=True, title=plain("t"), blocks=[
+                raw.types.PageBlockList(items=[raw.types.PageListItemText(text=raw.types.TextAutoEmail(text=plain("a@b.c")))])
+            ]),
+            raw.types.PageBlockMap(geo=raw.types.GeoPoint(long=1.5, lat=2.5, access_hash=7), zoom=3, w=4, h=5,
+                                   caption=rich_caption("m")),
+            raw.types.PageBlockButtonRow(align_center=True, buttons=[
+                raw.types.PageButton(text=plain("callback"), type=raw.types.InlineButtonTypeCallback(data=b"d")),
+                raw.types.PageButton(text=plain("login"), type=raw.types.InlineButtonTypeUrlAuth(
+                    url="https://auth.org", button_id=3, fwd_text="f")),
+                raw.types.PageButton(text=plain("profile"), type=raw.types.InlineButtonTypeUserProfile(user_id=8)),
+                raw.types.PageButton(text=plain("stranger"), type=raw.types.InlineButtonTypeUserProfile(user_id=9)),
+                raw.types.PageButton(text=plain("url"), type=raw.types.InlineButtonTypeUrl(url="https://u.org")),
+            ]),
+        ],
+        photos=[RICH_PHOTO],
+        documents=[RICH_VIDEO]
+    )
+
+
+def received_rich_message(rich_message=None, reply_markup=None):
     from tests.test_layer_roundtrip import parse_message
 
     return parse_message(raw.types.Message(
         id=1, peer_id=raw.types.PeerUser(user_id=7), from_id=raw.types.PeerUser(user_id=7), date=1, message="",
-        rich_message=raw_rich()
+        rich_message=rich_message or raw_rich(), reply_markup=reply_markup
     ), users=[RAW_USER])
 
 
@@ -978,38 +1033,162 @@ def test_message_rich_message():
     assert message.text is None and message.media is None
 
 
-def answer_with_a_rich_copy(message, reply_to=None):
-    """Make the client of the message answer with a copy and return the list of its requests."""
+def answer_with_a_rich_copy(message, reply_to=None, errors=(), full=None, is_bot=True):
+    """Make the client of the message answer with a copy and return the list of its requests. The first rich messages
+    sent fail with *errors*; messages.getRichMessage gives *full*."""
     sent = []
+    errors = list(errors)
 
     async def resolve_peer(peer_id):
+        if peer_id == 8:
+            return raw.types.InputPeerUser(user_id=8, access_hash=80)
+
+        if peer_id == 9:
+            raise pyrogram.errors.PeerIdInvalid()
+
         return raw.types.InputPeerUser(user_id=7, access_hash=2)
 
     async def invoke(query, *args, **kwargs):
         sent.append(roundtrip(query))
+
+        if isinstance(query, raw.functions.messages.GetRichMessage):
+            return roundtrip(raw.types.messages.Messages(messages=[raw.types.Message(
+                id=1, peer_id=raw.types.PeerUser(user_id=7), date=1, message="", rich_message=full
+            )], topics=[], chats=[], users=[]))
+
+        if isinstance(query, raw.functions.messages.SendMessage) and errors:
+            raise errors.pop(0)
+
         return roundtrip(empty_updates([raw.types.UpdateNewMessage(
             message=raw.types.Message(id=20, peer_id=raw.types.PeerUser(user_id=7), date=1, message="",
                                       rich_message=raw_rich("copied"), reply_to=reply_to),
             pts=1, pts_count=1)], users=[RAW_USER]))
 
+    async def storage_is_bot():
+        return is_bot
+
     message._client.resolve_peer = resolve_peer
     message._client.invoke = invoke
+    message._client.storage.is_bot = storage_is_bot
     return sent
 
 
-def test_copy_rich_message_forwards_without_author():
-    message = received_rich_message()
+def test_copy_rich_message_sends_it_again_with_its_buttons_and_reply_markup():
+    message = received_rich_message(raw_rich_with_everything(), RICH_KEYBOARD)
     sent = answer_with_a_rich_copy(message)
+
     copied = call(lambda: message.copy(7, disable_notification=True, reply_to_message_id=3))
 
     [request] = sent
-    assert isinstance(request, raw.functions.messages.ForwardMessages) and request.drop_author and request.silent
-    assert request.id == [1] and request.reply_to.reply_to_msg_id == 3
+    assert isinstance(request, raw.functions.messages.SendMessage) and request.message == ""
+    assert request.silent and request.reply_to.reply_to_msg_id == 3
     assert copied.id == 20 and copied.rich_message.blocks[0].text.text == "copied"
 
-    # Forwards keep their reply markup
-    with pytest.raises(ValueError):
-        call(lambda: message.copy(7, reply_markup=None))
+    # The reply markup is kept, as for any other message
+    assert same_raw(request.reply_markup, RICH_KEYBOARD)
+
+    rich = request.rich_message
+    assert isinstance(rich, raw.types.InputRichMessage) and rich.rtl
+    assert [p.write() for p in rich.photos] == [raw.types.InputPhoto(id=100, access_hash=101, file_reference=b"photo").write()]
+    assert [d.write() for d in rich.documents] == [
+        raw.types.InputDocument(id=200, access_hash=201, file_reference=b"video").write()
+    ]
+    # The unreachable user stays as text
+    assert [u.write() for u in rich.users] == [raw.types.InputUser(user_id=8, access_hash=80).write()]
+
+    paragraph, photo, video, missing, embed, details, map_, buttons = rich.blocks
+    assert same_raw(paragraph.text, raw.types.TextConcat(texts=[
+        plain("a "),
+        raw.types.TextUrl(text=plain("link"), url="https://x.org", webpage_id=0),
+        plain("https://y.org"),
+        raw.types.TextMentionName(text=plain("reachable"), user_id=8),
+        plain("unreachable"),
+        raw.types.TextBold(text=plain("#tag")),
+        raw.types.TextImage(document_id=200, w=1, h=1),
+    ]))
+    assert same_raw(photo, raw.types.PageBlockPhoto(photo_id=100, caption=rich_caption("p")))
+    assert same_raw(video, raw.types.PageBlockVideo(video_id=200, caption=rich_caption("v"), loop=True))
+    assert same_raw(missing, raw.types.PageBlockDivider()) and same_raw(embed, raw.types.PageBlockDivider())
+    assert same_raw(details, raw.types.PageBlockDetails(open=True, title=plain("t"), blocks=[
+        raw.types.PageBlockList(items=[raw.types.PageListItemText(text=plain("a@b.c"))])
+    ]))
+    assert same_raw(map_, raw.types.InputPageBlockMap(geo=raw.types.InputGeoPoint(lat=2.5, long=1.5), zoom=3, w=4, h=5,
+                                                  caption=rich_caption("m")))
+    assert buttons.align_center and [b.type.write() for b in buttons.buttons] == [t.write() for t in [
+        raw.types.InlineButtonTypeCallback(data=b"d"),
+        raw.types.InputInlineButtonTypeUrlAuth(url="https://auth.org", fwd_text="f"),
+        raw.types.InputInlineButtonTypeUserProfile(user_id=raw.types.InputUser(user_id=8, access_hash=80)),
+        raw.types.InlineButtonTypeUrl(url="tg://user?id=9"),
+        raw.types.InlineButtonTypeUrl(url="https://u.org"),
+    ]]
+
+
+def test_a_user_account_copies_the_buttons_it_can_send():
+    message = received_rich_message(raw_rich_with_everything())
+    sent = answer_with_a_rich_copy(message, is_bot=False)
+
+    call(lambda: message.copy(7))
+
+    [request] = sent
+    buttons = request.rich_message.blocks[-1].buttons
+    # As TDLib copies them: bot buttons are disabled, login buttons become links
+    assert [(b.text.write(), b.type.write()) for b in buttons[:2]] == [
+        (plain("callback").write(), raw.types.InlineButtonTypeDisabled().write()),
+        (plain("login").write(), raw.types.InlineButtonTypeUrl(url="https://auth.org").write()),
+    ]
+
+
+def test_the_reply_markup_of_a_rich_copy_can_be_replaced_or_removed():
+    message = received_rich_message(reply_markup=RICH_KEYBOARD)
+    sent = answer_with_a_rich_copy(message)
+    other = types.InlineKeyboardMarkup([[types.InlineKeyboardButton("other", url="https://o.org")]])
+
+    call(lambda: message.copy(7, reply_markup=other))
+    call(lambda: message.copy(7, reply_markup=None))
+
+    replaced, removed = sent
+    assert replaced.reply_markup.rows[0].buttons[0].text == "other" and removed.reply_markup is None
+
+
+def test_a_partial_rich_message_is_read_in_full_before_it_is_copied():
+    partial = raw_rich("part")
+    partial.part = True
+    message = received_rich_message(partial)
+    sent = answer_with_a_rich_copy(message, full=raw_rich("full"))
+
+    call(lambda: message.copy(7))
+
+    read, send = sent
+    assert isinstance(read, raw.functions.messages.GetRichMessage) and read.id == 1
+    assert [b.write() for b in send.rich_message.blocks] == [raw.types.PageBlockParagraph(text=plain("full")).write()]
+
+
+def test_old_file_references_are_read_again():
+    message = received_rich_message(raw_rich_with_everything())
+    fresh = raw_rich_with_everything()
+    fresh.photos = [raw.types.Photo(id=100, access_hash=101, file_reference=b"new", date=1, dc_id=2,
+                                    sizes=[raw.types.PhotoSize(type="x", w=1, h=1, size=1)])]
+    sent = answer_with_a_rich_copy(message, errors=[pyrogram.errors.FileReferenceExpired()], full=fresh)
+
+    call(lambda: message.copy(7))
+
+    first, read, again = sent
+    assert first.rich_message.photos[0].file_reference == b"photo"
+    assert isinstance(read, raw.functions.messages.GetRichMessage)
+    assert again.rich_message.photos[0].file_reference == b"new"
+
+
+def test_a_rich_message_telegram_refuses_is_copied_on_the_server():
+    message = received_rich_message()
+    sent = answer_with_a_rich_copy(message, errors=[pyrogram.errors.MediaInvalid()])
+
+    copied = call(lambda: message.copy(7, disable_notification=True, reply_to_message_id=3))
+
+    refused, forward = sent
+    assert isinstance(refused, raw.functions.messages.SendMessage)
+    assert isinstance(forward, raw.functions.messages.ForwardMessages) and forward.drop_author and forward.silent
+    assert forward.id == [1] and forward.reply_to.reply_to_msg_id == 3
+    assert copied.id == 20
 
 
 def test_copy_rich_message_to_a_topic_does_not_read_the_topic():
@@ -1019,12 +1198,12 @@ def test_copy_rich_message_to_a_topic_does_not_read_the_topic():
     copied = call(lambda: message.copy(7, message_thread_id=5))
 
     [request] = sent
-    assert isinstance(request, raw.functions.messages.ForwardMessages) and request.top_msg_id == 5
+    assert isinstance(request, raw.functions.messages.SendMessage) and request.reply_to.top_msg_id == 5
     assert copied.message_thread_id == 5 and copied.is_topic_message and copied.topic is None
 
 
-def test_copy_message_forwards_rich_messages():
-    message = received_rich_message()
+def test_copy_message_sends_rich_messages_again_with_their_reply_markup():
+    message = received_rich_message(reply_markup=RICH_KEYBOARD)
     sent = answer_with_a_rich_copy(message)
 
     async def get_messages(chat_id, message_id, replies):
@@ -1035,7 +1214,7 @@ def test_copy_message_forwards_rich_messages():
     copied = call(lambda: message._client.copy_message(7, 7, 1))
 
     [request] = sent
-    assert isinstance(request, raw.functions.messages.ForwardMessages) and request.drop_author
+    assert isinstance(request, raw.functions.messages.SendMessage) and same_raw(request.reply_markup, RICH_KEYBOARD)
     assert copied.id == 20
 
 

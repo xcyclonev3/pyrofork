@@ -50,7 +50,7 @@ class CopyMessage:
             "types.ReplyKeyboardMarkup",
             "types.ReplyKeyboardRemove",
             "types.ForceReply"
-        ] = None
+        ] = object
     ) -> "types.Message":
         """Copy messages of any kind.
 
@@ -124,6 +124,10 @@ class CopyMessage:
             reply_markup (:obj:`~pyrogram.types.InlineKeyboardMarkup` | :obj:`~pyrogram.types.ReplyKeyboardMarkup` | :obj:`~pyrogram.types.ReplyKeyboardRemove` | :obj:`~pyrogram.types.ForceReply`, *optional*):
                 Additional interface options. An object for an inline keyboard, custom reply keyboard,
                 instructions to remove reply keyboard or to force a reply from the user.
+                If not specified, the original reply markup is kept, as all the content of the message.
+                Pass None to remove the reply markup.
+                Bots copying a message they didn't send also copy its callback buttons, whose data then comes
+                back to them: handle it as untrusted input, or pass None.
 
         Returns:
             :obj:`~pyrogram.types.Message`: On success, the copied message is returned.
@@ -137,9 +141,6 @@ class CopyMessage:
 
         """
         message: types.Message = await self.get_messages(from_chat_id, message_id, replies=0)
-
-        if message.rich_message and reply_markup is None:  # They are copied on the server, with their reply markup
-            reply_markup = object
 
         return await message.copy(
             chat_id=chat_id,

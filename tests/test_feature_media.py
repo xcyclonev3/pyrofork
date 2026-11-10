@@ -956,7 +956,7 @@ def test_copy_leaves_out_mentions_it_cannot_reach(copy_photo, user_id, error):
 KEYBOARD = types.InlineKeyboardMarkup([[types.InlineKeyboardButton("button", callback_data=b"data")]])
 
 
-def test_copy_message_only_sends_the_reply_markup_it_is_given():
+def test_copy_message_keeps_the_reply_markup_unless_it_is_given():
     client = offline_client(PEERS, lambda q: empty_updates())
     message = asyncio.run(photo_message(client, 1, "caption", None, False))
     message.reply_markup = KEYBOARD
@@ -965,12 +965,17 @@ def test_copy_message_only_sends_the_reply_markup_it_is_given():
         return message
 
     client.get_messages = get_messages
+    other = types.InlineKeyboardMarkup([[types.InlineKeyboardButton("other", callback_data="o")]])
 
     call(lambda: client.copy_message(-100123, -100123, 1))
-    call(lambda: client.copy_message(-100123, -100123, 1, reply_markup=KEYBOARD))
+    call(lambda: client.copy_message(-100123, -100123, 1, reply_markup=other))
+    call(lambda: client.copy_message(-100123, -100123, 1, reply_markup=None))
 
-    default, explicit = client.sent
-    assert not default.reply_markup and explicit.reply_markup
+    kept, replaced, removed = client.sent
+    # As all its content, and as Message.copy: the copy is the same message
+    assert kept.reply_markup.rows[0].buttons[0].text == KEYBOARD.inline_keyboard[0][0].text
+    assert replaced.reply_markup.rows[0].buttons[0].text == "other"
+    assert removed.reply_markup is None
 
 
 def copy_media(media, text="", entities=None, above=False, markup=None, **kwargs):
@@ -1707,3 +1712,19 @@ def test_send_game_returns_a_scheduled_message():
     message = call(lambda: client.send_game(7, "game", schedule_date=datetime(2030, 1, 1, tzinfo=timezone.utc)))
 
     assert message.id == 1 and message.scheduled
+
+
+def test_a_photo_with_only_previews_is_not_a_photo_and_does_not_stop_its_message():
+    # Photo._parse used to fail with IndexError, losing the whole message (or update) for it
+    photo = raw.types.Photo(id=1, access_hash=2, file_reference=b"", date=1, dc_id=2,
+                            sizes=[raw.types.PhotoStrippedSize(type="i", bytes=b"x")])
+
+    assert types.Photo._parse(None, photo) is None
+
+    from tests.test_layer_roundtrip import parse_message
+
+    message = parse_message(raw.types.Message(
+        id=1, peer_id=raw.types.PeerUser(user_id=7), date=1, message="caption",
+        media=raw.types.MessageMediaPhoto(photo=photo)
+    ), users=[raw.types.User(id=7, access_hash=2, first_name="A")])
+    assert message.id == 1 and message.photo is None

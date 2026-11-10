@@ -24,7 +24,9 @@ from typing import List, Match, Union, BinaryIO, Optional, Callable, Dict
 
 import pyrogram
 from pyrogram import enums, raw, types, utils
-from pyrogram.errors import BroadcastPublicVotersForbidden, PeerIdInvalid
+from pyrogram.errors import (
+    BadRequest, BroadcastPublicVotersForbidden, FileReferenceExpired, FileReferenceInvalid, PeerIdInvalid
+)
 from pyrogram.parser import utils as parser_utils, Parser
 from ..object import Object
 from ..update import Update
@@ -5084,6 +5086,8 @@ class Message(Object, Update):
                 instructions to remove reply keyboard or to force a reply from the user.
                 If not specified, the original reply markup is kept.
                 Pass None to remove the reply markup.
+                Bots copying a message they didn't send also copy its callback buttons, whose data then comes
+                back to them: handle it as untrusted input, or pass None.
 
         Returns:
             :obj:`~pyrogram.types.Message`: On success, the copied message is returned.
@@ -5104,7 +5108,7 @@ class Message(Object, Update):
         if invert_media is None:
             invert_media = self.invert_media
 
-        if reply_markup is object and not self.rich_message:
+        if reply_markup is object:
             reply_markup = self.reply_markup
 
         # What is kept from the original message isn't parsed, but the quote always follows parse_mode
@@ -5267,54 +5271,130 @@ class Message(Object, Update):
                 quote_parse_mode=quote_parse_mode
             )
         elif self.rich_message:
-            # Rich messages can't be sent again from their parsed blocks: they are copied on the server, as forwards
-            # without the author, which keep their reply markup
-            if reply_markup is not object:
-                raise ValueError("The reply markup of a copied rich message can't be changed")
-
-            reply_to = None
-
-            if reply_to_message_id:
-                reply_to = await utils.get_reply_to(
-                    client=self._client,
-                    chat_id=chat_id,
-                    reply_to_message_id=reply_to_message_id,
-                    message_thread_id=message_thread_id,
-                    reply_to_chat_id=reply_to_chat_id,
-                    quote_text=quote_text,
-                    quote_entities=quote_entities,
-                    parse_mode=parse_mode
-                )
-
-            r = await self._client.invoke(
-                raw.functions.messages.ForwardMessages(
-                    to_peer=await self._client.resolve_peer(chat_id),
-                    from_peer=await self._client.resolve_peer(self.chat.id),
-                    id=[self.id],
-                    random_id=[self._client.rnd_id()],
-                    top_msg_id=None if reply_to else message_thread_id,
-                    reply_to=reply_to,
-                    silent=disable_notification or None,
-                    schedule_date=utils.datetime_to_timestamp(schedule_date),
-                    noforwards=protect_content,
-                    allow_paid_floodskip=allow_paid_broadcast,
-                    drop_author=True
-                )
-            )
-
-            users = {i.id: i for i in r.users}
-            chats = {i.id: i for i in r.chats}
-
-            for update in r.updates:
-                if isinstance(update, (raw.types.UpdateNewMessage,
-                                       raw.types.UpdateNewChannelMessage,
-                                       raw.types.UpdateNewScheduledMessage)):
-                    return await types.Message._parse(
-                        self._client, update.message, users, chats,
-                        is_scheduled=isinstance(update, raw.types.UpdateNewScheduledMessage)
-                    )
+            return await self._copy_rich_message(chat_id, quote_parse_mode=quote_parse_mode, **send_options)
         else:
             raise ValueError("Can't copy this message")
+
+    async def _copy_rich_message(
+        self,
+        chat_id: Union[int, str],
+        *,
+        quote_parse_mode: "enums.ParseMode",
+        parse_mode: Optional["enums.ParseMode"],
+        reply_markup,
+        **send_options
+    ) -> "types.Message":
+        """Send the rich message again with its blocks, media, mentions and buttons, and the reply markup, as TDLib
+        copies it. If Telegram refuses what its blocks became, the message is copied on the server instead, as a
+        forward without the author, which keeps the content but not its buttons."""
+        from pyrogram.types.rich_messages.rich_message_copy import RichMessageCopy
+
+        client = self._client
+        rich_message = getattr(self.rich_message, "_raw", None)
+        is_bot = await client.storage.is_bot()
+
+        for attempt in range(2):
+            # The full message: only part of it came along, or the references to its files are too old
+            if rich_message is None or rich_message.part or attempt:
+                rich_message = await self._read_rich_message()
+
+                if rich_message is None:
+                    break
+
+            try:
+                return await client.send_rich_message(
+                    chat_id,
+                    RichMessageCopy(rich_message, is_bot=is_bot),
+                    parse_mode=quote_parse_mode,
+                    reply_markup=reply_markup,
+                    **send_options
+                )
+            except (FileReferenceExpired, FileReferenceInvalid):
+                continue
+            except BadRequest as e:
+                log.warning("The rich message %s of %s can't be sent again (%s): it's copied on the server, without "
+                            "its buttons", self.id, self.chat.id, e)
+                break
+
+        return await self._forward_rich_message(chat_id, parse_mode=parse_mode, **send_options)
+
+    async def _read_rich_message(self) -> Optional["raw.types.RichMessage"]:
+        """The full rich message of this message as Telegram has it now, or None if it can't be read."""
+        try:
+            r = await self._client.invoke(
+                raw.functions.messages.GetRichMessage(
+                    peer=await self._client.resolve_peer(self.chat.id),
+                    id=self.id
+                )
+            )
+        except BadRequest:
+            return None
+
+        for message in getattr(r, "messages", []):
+            if getattr(message, "id", None) == self.id and isinstance(
+                getattr(message, "rich_message", None), raw.types.RichMessage
+            ):
+                return message.rich_message
+
+        return None
+
+    async def _forward_rich_message(
+        self,
+        chat_id: Union[int, str],
+        *,
+        parse_mode: Optional["enums.ParseMode"],
+        disable_notification: bool = None,
+        message_thread_id: int = None,
+        reply_to_message_id: int = None,
+        reply_to_chat_id: int = None,
+        quote_text: str = None,
+        quote_entities: List["types.MessageEntity"] = None,
+        schedule_date: datetime = None,
+        protect_content: bool = None,
+        allow_paid_broadcast: bool = None
+    ) -> "types.Message":
+        """Copy the rich message on the server, as a forward without the author."""
+        reply_to = None
+
+        if reply_to_message_id:
+            reply_to = await utils.get_reply_to(
+                client=self._client,
+                chat_id=chat_id,
+                reply_to_message_id=reply_to_message_id,
+                message_thread_id=message_thread_id,
+                reply_to_chat_id=reply_to_chat_id,
+                quote_text=quote_text,
+                quote_entities=quote_entities,
+                parse_mode=parse_mode
+            )
+
+        r = await self._client.invoke(
+            raw.functions.messages.ForwardMessages(
+                to_peer=await self._client.resolve_peer(chat_id),
+                from_peer=await self._client.resolve_peer(self.chat.id),
+                id=[self.id],
+                random_id=[self._client.rnd_id()],
+                top_msg_id=None if reply_to else message_thread_id,
+                reply_to=reply_to,
+                silent=disable_notification or None,
+                schedule_date=utils.datetime_to_timestamp(schedule_date),
+                noforwards=protect_content,
+                allow_paid_floodskip=allow_paid_broadcast,
+                drop_author=True
+            )
+        )
+
+        users = {i.id: i for i in r.users}
+        chats = {i.id: i for i in r.chats}
+
+        for update in r.updates:
+            if isinstance(update, (raw.types.UpdateNewMessage,
+                                   raw.types.UpdateNewChannelMessage,
+                                   raw.types.UpdateNewScheduledMessage)):
+                return await types.Message._parse(
+                    self._client, update.message, users, chats,
+                    is_scheduled=isinstance(update, raw.types.UpdateNewScheduledMessage)
+                )
 
     async def delete(self, revoke: bool = True):
         """Bound method *delete* of :obj:`~pyrogram.types.Message`.

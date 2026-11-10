@@ -127,6 +127,10 @@ class Photo(Object):
                         )
                     )
 
+            if not photos:
+                # Only previews (stripped, cached or path sizes), or nothing: a photo can't be made of them
+                return None
+
             photos.sort(key=lambda p: p.size)
 
             main = photos[-1]
