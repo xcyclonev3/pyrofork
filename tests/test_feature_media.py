@@ -1840,3 +1840,23 @@ def test_a_story_message_is_kept_when_its_story_cannot_be_read(is_bot):
     assert isinstance(message.story, types.MessageStory) and message.story.story_id == 5
     assert message.story.from_user.id == 7
     assert len(client.sent) == (0 if is_bot else 1)
+
+
+def test_a_live_location_is_parsed_and_copied_where_it_is():
+    live = raw.types.MessageMediaGeoLive(
+        geo=raw.types.GeoPoint(long=1.5, lat=2.5, access_hash=1, accuracy_radius=30), heading=90, period=600,
+        proximity_notification_radius=100
+    )
+    client = offline_client(PEERS, lambda q: empty_updates())
+    message = asyncio.run(parse_message(client, 1, live, "", None, False))
+
+    location = message.location
+    assert message.media == enums.MessageMediaType.LOCATION
+    assert (location.latitude, location.longitude, location.horizontal_accuracy) == (2.5, 1.5, 30)
+    assert (location.live_period, location.heading, location.proximity_alert_radius) == (600, 90, 100)
+
+    request = copy_media(live)
+
+    assert isinstance(request.media, raw.types.InputMediaGeoPoint)
+    assert (request.media.geo_point.lat, request.media.geo_point.long) == (2.5, 1.5)
+    assert request.media.geo_point.accuracy_radius == 30

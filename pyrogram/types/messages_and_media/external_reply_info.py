@@ -205,8 +205,10 @@ class ExternalReplyInfo(Object):
                 photo = types.Photo._parse(client, media.photo, media.ttl_seconds, live_video=media.video)
                 media_type = enums.MessageMediaType.PHOTO
                 has_media_spoiler = media.spoiler
-            elif isinstance(media, raw.types.MessageMediaGeo):
-                location = types.Location._parse(client, media.geo)
+            elif isinstance(media, (raw.types.MessageMediaGeo, raw.types.MessageMediaGeoLive)):
+                location = types.Location._parse(
+                    client, media.geo, media if isinstance(media, raw.types.MessageMediaGeoLive) else None
+                )
                 media_type = enums.MessageMediaType.LOCATION
             elif isinstance(media, raw.types.MessageMediaContact):
                 contact = types.Contact._parse(client, media)

@@ -1304,8 +1304,10 @@ class Message(Object, Update):
                     photo = types.Photo._parse(client, media.photo, media.ttl_seconds, live_video=media.video)
                     media_type = enums.MessageMediaType.PHOTO
                     has_media_spoiler = media.spoiler
-                elif isinstance(media, raw.types.MessageMediaGeo):
-                    location = types.Location._parse(client, media.geo)
+                elif isinstance(media, (raw.types.MessageMediaGeo, raw.types.MessageMediaGeoLive)):
+                    location = types.Location._parse(
+                        client, media.geo, media if isinstance(media, raw.types.MessageMediaGeoLive) else None
+                    )
                     media_type = enums.MessageMediaType.LOCATION
                 elif isinstance(media, raw.types.MessageMediaContact):
                     contact = types.Contact._parse(client, media)
@@ -5218,10 +5220,12 @@ class Message(Object, Update):
                     **send_options
                 )
             elif self.location:
+                # A live location is copied where it is, as TDLib copies it: only its sender can update it
                 return await self._client.send_location(
                     chat_id,
                     latitude=self.location.latitude,
                     longitude=self.location.longitude,
+                    horizontal_accuracy=self.location.horizontal_accuracy,
                     **send_options
                 )
             elif self.venue:

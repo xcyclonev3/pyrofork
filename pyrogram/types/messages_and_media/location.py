@@ -32,6 +32,20 @@ class Location(Object):
 
         latitude (``float``):
             Latitude as defined by sender.
+
+        horizontal_accuracy (``int``, *optional*):
+            The radius of uncertainty for the location, measured in meters; 0-1500.
+
+        live_period (``int``, *optional*):
+            Time relative to the message sending date, during which the location can be updated; in seconds.
+            For live locations only.
+
+        heading (``int``, *optional*):
+            The direction in which user is moving, in degrees; 1-360. For active live locations only.
+
+        proximity_alert_radius (``int``, *optional*):
+            The maximum distance for proximity alerts about approaching another chat member, in meters.
+            For sent live locations only.
     """
 
     def __init__(
@@ -39,18 +53,30 @@ class Location(Object):
         *,
         client: "pyrogram.Client" = None,
         longitude: float,
-        latitude: float
+        latitude: float,
+        horizontal_accuracy: int = None,
+        live_period: int = None,
+        heading: int = None,
+        proximity_alert_radius: int = None
     ):
         super().__init__(client)
 
         self.longitude = longitude
         self.latitude = latitude
+        self.horizontal_accuracy = horizontal_accuracy
+        self.live_period = live_period
+        self.heading = heading
+        self.proximity_alert_radius = proximity_alert_radius
 
     @staticmethod
-    def _parse(client, geo_point: "raw.types.GeoPoint") -> "Location":
+    def _parse(client, geo_point: "raw.types.GeoPoint", live: "raw.types.MessageMediaGeoLive" = None) -> "Location":
         if isinstance(geo_point, raw.types.GeoPoint):
             return Location(
                 longitude=geo_point.long,
                 latitude=geo_point.lat,
+                horizontal_accuracy=geo_point.accuracy_radius,
+                live_period=live.period if live else None,
+                heading=live.heading if live else None,
+                proximity_alert_radius=live.proximity_notification_radius if live else None,
                 client=client
             )
