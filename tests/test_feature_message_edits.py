@@ -441,3 +441,19 @@ def test_decline_suggested_post(comment, reject_comment):
         peer=CHANNEL, msg_id=10, reject=True, reject_comment=reject_comment
     ))
     assert request.reject and request.schedule_date is None
+
+
+def test_new_tasks_of_a_checklist_can_have_their_own_ids():
+    from tests.test_layer_roundtrip import PEERS, call, empty_updates, offline_client
+
+    client = offline_client(PEERS, lambda q: empty_updates())
+
+    call(lambda: client.edit_message_checklist(
+        7, 1, "t", [types.InputTodoTask(title="a", id=101), types.InputTodoTask(title="b")]
+    ))
+    call(lambda: client.send_todo(7, "t", [types.InputTodoTask(title="a", id=5), types.InputTodoTask(title="b")]))
+
+    edit, send = client.sent
+    # The task without an id comes after the largest id given, which the checklist didn't have
+    assert [item.id for item in edit.media.todo.list] == [101, 102]
+    assert [item.id for item in send.media.todo.list] == [5, 6]

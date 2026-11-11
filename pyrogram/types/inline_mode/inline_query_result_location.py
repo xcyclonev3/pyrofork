@@ -18,7 +18,7 @@
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
 import pyrogram
-from pyrogram import raw, types
+from pyrogram import raw, types, utils
 from .inline_query_result import InlineQueryResult
 
 
@@ -112,7 +112,8 @@ class InlineQueryResultLocation(InlineQueryResult):
                 else raw.types.InputBotInlineMessageMediaGeo(
                     geo_point=raw.types.InputGeoPoint(
                         lat=self.latitude,
-                        long=self.longitude
+                        long=self.longitude,
+                        accuracy_radius=utils.get_accuracy_radius(self.horizontal_accuracy)
                     ),
                     heading=self.heading,
                     period=self.live_period,

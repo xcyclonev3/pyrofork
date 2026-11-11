@@ -70,8 +70,9 @@ class EditMessageChecklist:
                 New tasks of the checklist; 1-30 tasks of 1-100 characters after entities parsing.
                 Tasks are told apart by their identifier. A :obj:`~pyrogram.types.TodoTask`, like the ones of
                 *message.todo.tasks*, keeps its identifier, so it stays the same task, done or not, and its title is
-                sent as it is, with its entities. An :obj:`~pyrogram.types.InputTodoTask` is a new task: tasks
-                without an identifier are numbered after the largest identifier in the list.
+                sent as it is, with its entities. An :obj:`~pyrogram.types.InputTodoTask` is a new task, with its
+                own *id* or numbered after the largest identifier in the list. A new task with the identifier of a
+                task the checklist had takes its place, done or not: give new tasks identifiers it never had.
 
             entities (List of :obj:`~pyrogram.types.MessageEntity`, *optional*):
                 List of special entities that appear in the title, which can be specified instead of *parse_mode*.
@@ -104,10 +105,10 @@ class EditMessageChecklist:
                 from pyrogram import enums
                 from pyrogram.types import InputTodoTask
 
-                # Replace the tasks
+                # Replace the tasks with new ones, whose identifiers the checklist never had
                 await app.edit_message_checklist(
                     chat_id, message_id, "Groceries",
-                    [InputTodoTask(title="Milk"), InputTodoTask(title="**Fresh** bread")])
+                    [InputTodoTask(title="Milk", id=101), InputTodoTask(title="**Fresh** bread", id=102)])
 
                 # Add a task, keeping the others (done or not) and the rest of the checklist as they are
                 todo = (await app.get_messages(chat_id, message_id)).todo

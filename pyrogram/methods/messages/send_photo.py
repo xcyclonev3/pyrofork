@@ -276,6 +276,7 @@ class SendPhoto:
                         **await utils.parse_text_entities(self, caption, parse_mode, caption_entities)
                     )
                     if business_connection_id is not None:
+                        rpc.media = await utils.get_business_media(self, rpc.peer, rpc.media, business_connection_id)
                         r = await self.invoke(
                             raw.functions.InvokeWithBusinessConnection(
                                 connection_id=business_connection_id,

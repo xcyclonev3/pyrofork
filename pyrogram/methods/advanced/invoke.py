@@ -17,7 +17,9 @@
 #  You should have received a copy of the GNU Lesser General Public License
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
+import asyncio
 import logging
+import time
 
 import pyrogram
 from pyrogram import raw
@@ -28,20 +30,52 @@ from pyrogram.session import Session
 log = logging.getLogger(__name__)
 
 
+# A connection that can't be read isn't asked for again before this many seconds: its queries go to the main data
+# center meanwhile, where Telegram answers about it
+UNREADABLE_CONNECTION_SECONDS = 60
+
+
+async def read_business_connection(client: "pyrogram.Client", connection_id: str):
+    """The connection, read once for all the queries waiting for it, as TDLib does; None if it can't be read."""
+    lookups = client.__dict__.setdefault("_business_connection_lookups", {})
+    unreadable = client.__dict__.setdefault("_unreadable_business_connections", {})
+
+    if time.monotonic() < unreadable.get(connection_id, 0):
+        return None
+
+    lookup = lookups.get(connection_id)
+
+    if lookup is None:
+        async def read():
+            try:
+                return await client.get_business_connection(connection_id)
+            except RPCError as e:
+                log.debug("The business connection %s can't be read: %r", connection_id, e)
+                unreadable[connection_id] = time.monotonic() + UNREADABLE_CONNECTION_SECONDS
+                return None
+            finally:
+                lookups.pop(connection_id, None)
+
+        lookup = lookups[connection_id] = asyncio.ensure_future(read())
+
+    return await asyncio.shield(lookup)
+
+
 async def business_connection_session(client: "pyrogram.Client", connection_id: str):
     """The session of the data center of a business connection: the main one when it's there, or when the connection
     can't be read, so that Telegram answers about the connection itself."""
-    connection = client.business_user_connection_cache[connection_id]
+    connection = client.business_user_connection_cache[connection_id] or await read_business_connection(
+        client, connection_id
+    )
 
-    if connection is None:
-        try:
-            connection = await client.get_business_connection(connection_id)
-        except RPCError as e:
-            log.debug("The business connection %s can't be read: %r", connection_id, e)
-            return client.session
-
-    if connection is None or connection.dc_id == await client.storage.dc_id():
+    if connection is None or connection.dc_id == client.session.dc_id:
         return client.session
+
+    # A session already open there needs no read of the storage
+    session = client.dc_sessions.get(connection.dc_id)
+
+    if session is not None:
+        return session
 
     from pyrogram.methods.messages.inline_session import get_session
 

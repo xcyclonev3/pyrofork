@@ -344,9 +344,10 @@ def test_delete_business_account_gift_needs_a_gift_id(owned_gift_id):
 class RecordingSession:
     """Stands in for Session, so that the real Client.invoke() and its peer caching run offline."""
 
-    def __init__(self, answers):
+    def __init__(self, answers, dc_id=2):
         self.answers = answers
         self.sent = []
+        self.dc_id = dc_id
 
     async def invoke(self, query, *args, **kwargs):
         self.sent.append(roundtrip(query))
@@ -543,3 +544,146 @@ def test_a_connection_that_cannot_be_read_leaves_queries_on_the_main_data_center
     # Telegram answers about the connection itself, on the main data center
     assert asyncio.run(main()) is True
     assert isinstance(session.sent[-1], raw.functions.InvokeWithBusinessConnection)
+
+
+# Data centers of connections
+
+
+def business_client(main_answers, other_answers=None, dc_id=4, monkeypatch=None):
+    """A client on data center 2 whose connection CONNECTION is on *dc_id*, with the sessions of both."""
+    main = RecordingSession(main_answers)
+    other = RecordingSession(other_answers or {}, dc_id=dc_id)
+
+    if monkeypatch is not None:
+        async def get_session(client, session_dc_id, is_media=True):
+            assert (session_dc_id, is_media) == (dc_id, False)
+            return other
+
+        monkeypatch.setattr("pyrogram.methods.messages.inline_session.get_session", get_session)
+
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = main
+    client.is_connected = True
+    client.business_user_connection_cache[CONNECTION] = types.BotBusinessConnection(
+        bot_connection_id=CONNECTION, user=types.User(id=7), dc_id=dc_id, date=None
+    )
+    return client, main, other
+
+
+def run_with_storage(client, coroutine_function):
+    async def main():
+        await client.storage.open()
+        await client.storage.dc_id(2)
+        await client.fetch_peers([RAW_BUSINESS_USER])
+        try:
+            return await coroutine_function()
+        finally:
+            await client.storage.close()
+
+    return asyncio.run(main())
+
+
+def test_a_file_sent_through_a_connection_elsewhere_is_made_a_photo_where_its_parts_are(monkeypatch, tmp_path):
+    # Its parts are uploaded to the main data center: sent as they are to the data center of the connection, which
+    # doesn't have them, they were FILE_PART_MISSING again and again
+    photo = tmp_path / "p.jpg"
+    photo.write_bytes(b"jpeg")
+    uploaded = raw.types.MessageMediaPhoto(photo=raw.types.Photo(
+        id=55, access_hash=56, file_reference=b"r", date=1, sizes=[raw.types.PhotoSize(type="x", w=1, h=1, size=1)],
+        dc_id=2
+    ))
+    sent = empty_updates([raw.types.UpdateBotNewBusinessMessage(
+        connection_id=CONNECTION, message=raw.types.Message(id=9, peer_id=raw.types.PeerUser(user_id=7), date=1,
+                                                            message=""), qts=1
+    )], users=[RAW_BUSINESS_USER])
+    client, main, other = business_client(
+        {raw.functions.messages.UploadMedia: uploaded}, {raw.functions.messages.SendMedia: sent},
+        monkeypatch=monkeypatch
+    )
+    fake_uploads(client)
+
+    run_with_storage(client, lambda: client.send_photo(7, str(photo), business_connection_id=CONNECTION))
+
+    [upload] = main.sent
+    assert isinstance(upload, raw.functions.messages.UploadMedia) and upload.business_connection_id == CONNECTION
+    [wrapped] = other.sent
+    assert isinstance(wrapped, raw.functions.InvokeWithBusinessConnection)
+    assert isinstance(wrapped.query.media, raw.types.InputMediaPhoto) and wrapped.query.media.id.id == 55
+
+
+def test_queries_waiting_for_the_same_connection_read_it_once():
+    session = RecordingSession({
+        raw.functions.account.GetBotBusinessConnection: RAW_CONNECTION,
+        raw.functions.messages.ReadHistory: AFFECTED_MESSAGES,
+    })
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = session
+    client.is_connected = True
+
+    async def reads():
+        return await asyncio.gather(*[client.read_business_message(CONNECTION, 7, 42) for _ in range(20)])
+
+    assert run_with_storage(client, reads) == [True] * 20
+    reads_of_the_connection = [r for r in session.sent if isinstance(r, raw.functions.account.GetBotBusinessConnection)]
+    assert len(reads_of_the_connection) == 1
+
+
+def test_a_connection_that_cannot_be_read_is_not_read_again_for_a_while(monkeypatch):
+    now = [1000.0]
+    monkeypatch.setattr("pyrogram.methods.advanced.invoke.time", types_namespace(monotonic=lambda: now[0]))
+
+    class Refusing(RecordingSession):
+        async def invoke(self, query, *args, **kwargs):
+            if isinstance(query, raw.functions.account.GetBotBusinessConnection):
+                self.sent.append(query)
+                raise pyrogram.errors.BusinessConnectionInvalid()
+
+            return await super().invoke(query, *args, **kwargs)
+
+    session = Refusing({raw.functions.messages.ReadHistory: AFFECTED_MESSAGES})
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = session
+    client.is_connected = True
+
+    async def reads():
+        for _ in range(5):
+            await client.read_business_message(CONNECTION, 7, 42)
+
+        now[0] += 61
+        await client.read_business_message(CONNECTION, 7, 42)
+
+    run_with_storage(client, reads)
+
+    reads_of_the_connection = [r for r in session.sent if isinstance(r, raw.functions.account.GetBotBusinessConnection)]
+    assert len(reads_of_the_connection) == 2
+
+
+def types_namespace(**kwargs):
+    from types import SimpleNamespace
+
+    return SimpleNamespace(**kwargs)
+
+
+@pytest.mark.parametrize("prices, pays", [([1000], True), ([999], False), ([500, 500], False)],
+                         ids=["the price", "another price", "two prices"])
+def test_business_stars_are_transferred_only_at_the_price_asked(prices, pays):
+    form = raw.types.payments.PaymentFormStars(
+        form_id=3, bot_id=1, title="t", description="d",
+        invoice=raw.types.Invoice(currency="XTR", prices=[raw.types.LabeledPrice(label="x", amount=a) for a in prices]),
+        users=[]
+    )
+    client, main, _ = business_client({
+        raw.functions.payments.GetPaymentForm: form,
+        raw.functions.payments.SendStarsForm: raw.types.payments.PaymentResult(updates=empty_updates()),
+        raw.functions.users.GetUsers: [RAW_BUSINESS_USER],
+    }, dc_id=2)
+    client.me = types.User(id=7)
+
+    if pays:
+        assert run_with_storage(client, lambda: client.transfer_business_account_stars(CONNECTION, 1000)) is True
+    else:
+        with pytest.raises(ValueError):
+            run_with_storage(client, lambda: client.transfer_business_account_stars(CONNECTION, 1000))
+
+    paid = [r for r in main.sent if isinstance(getattr(r, "query", r), raw.functions.payments.SendStarsForm)]
+    assert len(paid) == (1 if pays else 0)

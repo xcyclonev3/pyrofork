@@ -141,14 +141,22 @@ class SendTodo:
         """
         title, entities = (await utils.parse_text_entities(self, title, parse_mode, entities)).values()
         tasks_list = []
+        # Tasks without an id are numbered after the largest id given, as in edit_message_checklist
+        last_id = max((task.id for task in tasks if getattr(task, "id", None)), default=0)
 
-        for i, task in enumerate(tasks):
+        for task in tasks:
             task_title, task_entities = (
                 await utils.parse_text_entities(self, task.title, parse_mode, task.entities)
             ).values()
+            task_id = getattr(task, "id", None)
+
+            if not task_id:
+                last_id += 1
+                task_id = last_id
+
             tasks_list.append(
                 raw.types.TodoItem(
-                    id=i + 1,
+                    id=task_id,
                     title=raw.types.TextWithEntities(
                         text=task_title,
                         entities=task_entities or []

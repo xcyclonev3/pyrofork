@@ -61,6 +61,15 @@ class TransferBusinessAccountStars:
             business_connection_id=business_connection_id,
         )
 
+        # Telegram sets the price: as TDLib, pay it only if it is the one the caller asked to transfer
+        if not isinstance(payment_form, (raw.types.payments.PaymentFormStars, raw.types.payments.PaymentFormStarGift)):
+            raise ValueError("The transfer can't be paid in Telegram Stars")
+
+        prices = payment_form.invoice.prices
+
+        if len(prices) != 1 or prices[0].amount != star_count:
+            raise ValueError(f"Wrong transfer price: {[p.amount for p in prices]}, not {star_count} Telegram Stars")
+
         await self.invoke(
             raw.functions.payments.SendStarsForm(
                 form_id=payment_form.form_id,

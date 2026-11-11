@@ -89,7 +89,7 @@ class ChatMemberUpdated(Object, Update):
         chats: Dict[int, "raw.types.Chat"]
     ) -> "ChatMemberUpdated":
         if isinstance(update, raw.types.UpdateBotStopped):
-            from_user = types.User._parse(client, users.get(update.user_id))
+            from_user = types.User._parse_id(client, users, update.user_id)
             _chat_member_one = types.ChatMember(
                 user=from_user,
                 status=enums.ChatMemberStatus.BANNED,
@@ -102,7 +102,9 @@ class ChatMemberUpdated(Object, Update):
             )
             if update.stopped:
                 return ChatMemberUpdated(
-                    chat=types.Chat._parse_chat(client, users.get(update.user_id)),
+                    chat=types.Chat._parse_chat(client, users.get(update.user_id)) or types.Chat(
+                        id=update.user_id, type=enums.ChatType.PRIVATE, client=client
+                    ),
                     from_user=from_user,
                     date=utils.timestamp_to_datetime(update.date),
                     old_chat_member=_chat_member_two,
@@ -110,7 +112,9 @@ class ChatMemberUpdated(Object, Update):
                     client=client
                 )
             return ChatMemberUpdated(
-                chat=types.Chat._parse_chat(client, users.get(update.user_id)),
+                chat=types.Chat._parse_chat(client, users.get(update.user_id)) or types.Chat(
+                    id=update.user_id, type=enums.ChatType.PRIVATE, client=client
+                ),
                 from_user=from_user,
                 date=utils.timestamp_to_datetime(update.date),
                 old_chat_member=_chat_member_one,
@@ -138,7 +142,7 @@ class ChatMemberUpdated(Object, Update):
 
         return ChatMemberUpdated(
             chat=types.Chat._parse_chat(client, chats[chat_id]),
-            from_user=types.User._parse(client, users.get(update.actor_id)),
+            from_user=types.User._parse_id(client, users, update.actor_id),
             date=utils.timestamp_to_datetime(update.date),
             old_chat_member=old_chat_member,
             new_chat_member=new_chat_member,

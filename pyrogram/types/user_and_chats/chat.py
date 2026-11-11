@@ -580,12 +580,21 @@ class Chat(Object):
         chat_id = (peer_id or from_id) if is_chat else (from_id or peer_id)
 
         if isinstance(message.peer_id, raw.types.PeerUser):
-            return Chat._parse_user_chat(client, users[chat_id])
+            raw_chat = users.get(chat_id)
+            chat = Chat._parse_user_chat(client, raw_chat)
+        elif isinstance(message.peer_id, raw.types.PeerChat):
+            raw_chat = chats.get(chat_id)
+            chat = Chat._parse_chat_chat(client, raw_chat)
+        else:
+            raw_chat = chats.get(chat_id)
+            chat = Chat._parse_channel_chat(client, raw_chat)
 
-        if isinstance(message.peer_id, raw.types.PeerChat):
-            return Chat._parse_chat_chat(client, chats[chat_id])
+        if raw_chat is None:
+            # Telegram didn't send it along: it's still known by id, rather than losing the whole message for it
+            peer = message.peer_id if is_chat else (message.from_id or message.peer_id)
+            return Chat._parse_peer(client, peer, {}, {}, fallback=True)
 
-        return Chat._parse_channel_chat(client, chats[chat_id])
+        return chat
 
     @staticmethod
     def _parse_dialog(

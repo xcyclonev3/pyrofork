@@ -19,7 +19,7 @@
 
 import html
 from datetime import datetime
-from typing import List, Optional
+from typing import List, Optional, Dict
 
 import pyrogram
 from pyrogram import enums, utils
@@ -296,6 +296,20 @@ class User(Object, Update):
             self.first_name or "Deleted Account",
             self._client.parse_mode
         )
+
+    @staticmethod
+    def _parse_id(client, users: Dict[int, "raw.base.User"], user_id: Optional[int]) -> Optional["User"]:
+        """The user *user_id* of *users*, or, if Telegram didn't send it along, a user with only its id: what refers to
+        it by id (bound methods, filters, replies) still works. None for no user or a deleted one."""
+        if user_id is None:
+            return None
+
+        user = users.get(user_id)
+
+        if user is None:
+            return User(id=user_id, client=client)
+
+        return User._parse(client, user)
 
     @staticmethod
     def _parse(client, user: "raw.base.User") -> Optional["User"]:

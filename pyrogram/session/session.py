@@ -194,7 +194,8 @@ class Session:
         if self.recv_task:
             await self.recv_task
 
-        if not self.is_media and callable(self.client.disconnect_handler):
+        # Only the main session: those of other data centers (business connections, TON Center) come and go
+        if self is self.client.session and callable(self.client.disconnect_handler):
             try:
                 await self.client.disconnect_handler(self.client)
             except Exception as e:

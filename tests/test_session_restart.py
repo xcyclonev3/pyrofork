@@ -117,3 +117,38 @@ def test_an_error_while_receiving_restarts_the_session():
     assert len(started) == 2
     assert restarted
     assert receiving.done() and receiving.exception() is None
+
+
+def test_only_the_main_session_says_the_client_disconnected():
+    # Sessions of other data centers (business connections, TON Center) come and go: on_disconnect was called for
+    # each of them
+    async def main():
+        started = []
+        disconnected = []
+        client = pyrogram.Client("restart", api_id=1, api_hash="x", in_memory=True)
+        client.protocol_factory = slow_transport(started)
+        await client.storage.open()
+
+        async def on_disconnect(c):
+            disconnected.append(c)
+
+        client.disconnect_handler = on_disconnect
+
+        async def send(*args, **kwargs):
+            return None
+
+        main_session = Session(client, 2, AUTH_KEY, False)
+        other_session = Session(client, 4, AUTH_KEY, False)
+        client.session = main_session
+
+        for session in (main_session, other_session):
+            session.send = send
+            await session.start()
+
+        await other_session.stop()
+        stopped_other = len(disconnected)
+        await main_session.stop()
+        await client.storage.close()
+        return stopped_other, len(disconnected)
+
+    assert asyncio.run(main()) == (0, 1)

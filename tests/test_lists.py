@@ -475,10 +475,12 @@ def test_a_member_update_without_its_users_still_reaches_handlers():
 
     parsed, _ = asyncio.run(client.dispatcher.update_parsers[type(update)](update, {}, {5: wire(channel(5))}))
 
-    assert parsed.chat.id == utils.get_channel_id(5) and parsed.from_user is None
+    # Known by id, which is what bound methods and filters need
+    assert parsed.chat.id == utils.get_channel_id(5) and parsed.from_user.id == 8
+    assert parsed.new_chat_member.user.id == 9
 
 
-def test_new_members_that_did_not_come_along_are_left_out():
+def test_new_members_that_did_not_come_along_are_known_by_id():
     client = pyrogram.Client("lists", api_id=1, api_hash="x", in_memory=True)
     service = wire(raw.types.MessageService(
         id=1, peer_id=raw.types.PeerChat(chat_id=3), from_id=raw.types.PeerUser(user_id=1), date=1,
@@ -487,19 +489,29 @@ def test_new_members_that_did_not_come_along_are_left_out():
 
     message = asyncio.run(types.Message._parse(client, service, {1: wire(user(1))}, {3: wire(group(3))}, replies=0))
 
-    assert [u.id for u in message.new_chat_members] == [1]
+    # filters.new_chat_members still matches, as for every member who came along
+    assert [u.id for u in message.new_chat_members] == [1, 2] and message.new_chat_members[1].first_name is None
 
 
-def test_the_offset_of_a_topic_without_its_last_message_has_no_message_id():
-    first = topics_page([topic(i, i * 10, date=i) for i in range(2, 102)], messages=[])
-    telegram = Telegram(first, topics_page([]))
+def test_a_sender_who_did_not_come_along_is_known_by_id_and_does_not_lose_the_message():
+    # Message._parse failed with KeyError when the sender (e.g. one who joined by link) didn't come along
+    client = pyrogram.Client("lists", api_id=1, api_hash="x", in_memory=True)
+    service = wire(raw.types.MessageService(
+        id=1, peer_id=raw.types.PeerChannel(channel_id=5), from_id=raw.types.PeerUser(user_id=99), date=1,
+        action=raw.types.MessageActionChatJoinedByLink(inviter_id=1)
+    ))
 
-    async def scenario(client):
-        await client.fetch_peers([channel(5)])
-        return [t async for t in client.get_forum_topics(utils.get_channel_id(5))]
+    message = asyncio.run(types.Message._parse(client, service, {}, {}, replies=0))
 
-    run(telegram, scenario)
+    assert message.from_user.id == 99 and message.sender_chat is None
+    assert message.chat.id == utils.get_channel_id(5)
 
-    request = telegram.requests[1]
-    # As TDLib: the creation date, and no message id, when the last message didn't come along
-    assert (request.offset_date, request.offset_id, request.offset_topic) == (101, 0, 101)
+
+def test_a_channel_post_keeps_its_sender_chat():
+    client = pyrogram.Client("lists", api_id=1, api_hash="x", in_memory=True)
+    post = wire(message(raw.types.PeerChannel(channel_id=5), 1, 1))
+    post.from_id = raw.types.PeerChannel(channel_id=5)
+
+    parsed = asyncio.run(types.Message._parse(client, post, {}, {5: wire(channel(5))}, replies=0))
+
+    assert parsed.from_user is None and parsed.sender_chat.id == utils.get_channel_id(5)

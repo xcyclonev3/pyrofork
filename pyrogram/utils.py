@@ -477,6 +477,53 @@ def get_accuracy_radius(horizontal_accuracy: Optional[float]) -> Optional[int]:
     return min(math.ceil(horizontal_accuracy), 1500)
 
 
+# Media whose file isn't on Telegram yet: an upload, or the address of a file Telegram downloads
+MEDIA_TO_UPLOAD = (
+    raw.types.InputMediaUploadedPhoto, raw.types.InputMediaPhotoExternal,
+    raw.types.InputMediaUploadedDocument, raw.types.InputMediaDocumentExternal
+)
+
+
+async def get_business_media(
+    client: "pyrogram.Client",
+    peer: "raw.base.InputPeer",
+    media: "raw.base.InputMedia",
+    business_connection_id: str
+) -> "raw.base.InputMedia":
+    """The media of a message sent through a business connection, as TDLib sends it: a file to upload is first made
+    a photo or a document with messages.uploadMedia, on the main data center where its parts are, and sent by id to
+    the data center of the connection, which doesn't have the parts. Other media are sent as they are."""
+    if not isinstance(media, MEDIA_TO_UPLOAD):
+        return media
+
+    r = await client.invoke(
+        raw.functions.messages.UploadMedia(business_connection_id=business_connection_id, peer=peer, media=media)
+    )
+
+    if isinstance(r, raw.types.MessageMediaPhoto) and isinstance(r.photo, raw.types.Photo):
+        return raw.types.InputMediaPhoto(
+            id=raw.types.InputPhoto(id=r.photo.id, access_hash=r.photo.access_hash, file_reference=r.photo.file_reference),
+            spoiler=getattr(media, "spoiler", None),
+            ttl_seconds=getattr(media, "ttl_seconds", None),
+            # The video of a live photo, uploaded already
+            live_photo=getattr(media, "live_photo", None),
+            video=getattr(media, "video", None)
+        )
+
+    if isinstance(r, raw.types.MessageMediaDocument) and isinstance(r.document, raw.types.Document):
+        return raw.types.InputMediaDocument(
+            id=raw.types.InputDocument(
+                id=r.document.id, access_hash=r.document.access_hash, file_reference=r.document.file_reference
+            ),
+            spoiler=getattr(media, "spoiler", None),
+            ttl_seconds=getattr(media, "ttl_seconds", None),
+            video_cover=getattr(media, "video_cover", None),
+            video_timestamp=getattr(media, "video_timestamp", None)
+        )
+
+    raise ValueError(f"Telegram didn't make a file of the media to send: {type(r).__name__}")
+
+
 def get_peer_type(peer_id: int) -> str:
     if peer_id < 0:
         if MIN_CHAT_ID <= peer_id:

@@ -408,7 +408,7 @@ def test_send_photo_uploads_live_video(tmp_path):
     call(lambda: client.send_photo(7, str(photo), live_video=str(video), business_connection_id="bc"))
 
     assert saved == [str(photo), str(video)]
-    upload, invoke = client.sent
+    upload, photo_upload, invoke = client.sent
     assert isinstance(upload, raw.functions.messages.UploadMedia)
     assert upload.business_connection_id == "bc" and upload.peer.write() == PEERS[7].write()
     # TDLib's upload of the video of a live photo: an MPEG-4 video without size, kept as a video without sound too
@@ -418,10 +418,14 @@ def test_send_photo_uploads_live_video(tmp_path):
     [attribute] = upload.media.attributes
     assert isinstance(attribute, raw.types.DocumentAttributeVideo) and (attribute.w, attribute.h) == (0, 0)
 
+    # Through a business connection, as TDLib: the photo is made a photo on the main data center, where its parts
+    # are, with its live video, and sent by id to the data center of the connection
+    assert isinstance(photo_upload, raw.functions.messages.UploadMedia) and photo_upload.business_connection_id == "bc"
+    assert_live_photo_media(photo_upload.media, raw.types.InputMediaUploadedPhoto)
+    assert photo_upload.media.file.name == "photo.jpg"
     assert isinstance(invoke, raw.functions.InvokeWithBusinessConnection) and invoke.connection_id == "bc"
     assert isinstance(invoke.query, raw.functions.messages.SendMedia)
-    assert_live_photo_media(invoke.query.media, raw.types.InputMediaUploadedPhoto)
-    assert invoke.query.media.file.name == "photo.jpg"
+    assert_live_photo_media(invoke.query.media, raw.types.InputMediaPhoto)
 
 
 def test_send_photo_by_url_with_live_video_url():

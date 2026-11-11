@@ -75,6 +75,6 @@ class BusinessRecipients(Object):
             non_contacts=getattr(recipients, "non_contacts", None),
             exclude_selected=getattr(recipients, "exclude_selected", None),
             users=types.List(
-                user for user in (types.User._parse(client, users.get(i)) for i in recipients.users) if user
+                user for user in (types.User._parse_id(client, users, i) for i in recipients.users) if user
             ) or None if getattr(recipients, "users", None) else None
         )

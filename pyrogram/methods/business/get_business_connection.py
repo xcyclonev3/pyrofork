@@ -43,12 +43,8 @@ class GetBusinessConnection:
             )
         )
         for i in r.updates:
-            if isinstance(
-                i,
-                (
-                    raw.types.UpdateBotBusinessConnect
-                )
-            ):
+            # Only this connection: its account is the one queries through it act on
+            if isinstance(i, raw.types.UpdateBotBusinessConnect) and i.connection.connection_id == business_connection_id:
                 connection = await types.BotBusinessConnection._parse(
                     client=self,
                     bot_connection=i.connection,

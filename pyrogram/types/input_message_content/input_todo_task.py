@@ -28,10 +28,16 @@ class InputTodoTask(Object):
 
         entities (List of :obj:`~pyrogram.types.MessageEntity`):
             Entities in the title of the task.
+
+        id (``int``, *optional*):
+            Unique identifier of the task, positive and unique among the tasks of the checklist. By default, tasks are
+            numbered in order. When editing a checklist, a task keeps its completion with its id: give new tasks ids
+            the checklist never had.
     """
 
-    def __init__(self, *, title: str, entities: list = None):
+    def __init__(self, *, title: str, entities: list = None, id: int = None):
         super().__init__()
 
         self.title = title
         self.entities = entities
+        self.id = id

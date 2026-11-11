@@ -867,6 +867,9 @@ class Message(Object, Update):
         from_id = utils.get_raw_peer_id(message.from_id)
         peer_id = utils.get_raw_peer_id(message.peer_id)
         user_id = from_id or peer_id
+        # A user who didn't come along is still the sender, known by id; a chat sender (channel post, anonymous
+        # administrator) is a sender_chat
+        sent_by_user = isinstance(message.from_id or message.peer_id, raw.types.PeerUser)
 
         if isinstance(message.from_id, raw.types.PeerUser) and isinstance(message.peer_id, raw.types.PeerUser):
             if from_id not in users or peer_id not in users:
@@ -945,15 +948,15 @@ class Message(Object, Update):
             service_type = None
             chat_join_type = None
 
-            from_user = types.User._parse(client, users.get(user_id, None))
+            from_user = types.User._parse_id(client, users, user_id) if sent_by_user else None
             sender_chat = types.Chat._parse(client, message, users, chats, is_chat=False) if not from_user else None
 
             if isinstance(action, raw.types.MessageActionChatAddUser):
-                new_chat_members = [u for u in (types.User._parse(client, users.get(i)) for i in action.users) if u]
+                new_chat_members = [u for u in (types.User._parse_id(client, users, i) for i in action.users) if u]
                 service_type = enums.MessageServiceType.NEW_CHAT_MEMBERS
                 chat_join_type = enums.ChatJoinType.BY_ADD
             elif isinstance(action, raw.types.MessageActionChatJoinedByLink):
-                new_chat_members = [types.User._parse(client, users.get(utils.get_raw_peer_id(message.from_id)))]
+                new_chat_members = [types.User._parse_id(client, users, utils.get_raw_peer_id(message.from_id))]
                 service_type = enums.MessageServiceType.NEW_CHAT_MEMBERS
                 chat_join_type = enums.ChatJoinType.BY_LINK
             elif isinstance(action, raw.types.MessageActionChatJoinedByRequest):
@@ -961,7 +964,7 @@ class Message(Object, Update):
                 service_type = enums.MessageServiceType.NEW_CHAT_MEMBERS
                 chat_join_type = enums.ChatJoinType.BY_REQUEST
             elif isinstance(action, raw.types.MessageActionChatDeleteUser):
-                left_chat_member = types.User._parse(client, users.get(action.user_id))
+                left_chat_member = types.User._parse_id(client, users, action.user_id)
                 service_type = enums.MessageServiceType.LEFT_CHAT_MEMBERS
             elif isinstance(action, raw.types.MessageActionChatEditTitle):
                 new_chat_title = action.title
@@ -1090,7 +1093,7 @@ class Message(Object, Update):
                 # As in TDLib, the manager bot is the bot of the private chat: the chat partner for messages
                 # sent by the user, the current bot for messages it receives
                 manager_bot = (
-                    types.User._parse(client, users.get(utils.get_raw_peer_id(message.peer_id)))
+                    types.User._parse_id(client, users, utils.get_raw_peer_id(message.peer_id))
                     if message.out else client.me
                 )
                 managed_bot_created = types.ManagedBotCreated._parse(client, action, users, manager_bot=manager_bot)
@@ -1444,7 +1447,7 @@ class Message(Object, Update):
                 else:
                     reply_markup = None
 
-            from_user = types.User._parse(client, users.get(user_id, None))
+            from_user = types.User._parse_id(client, users, user_id) if sent_by_user else None
             sender_chat = types.Chat._parse(client, message, users, chats, is_chat=False) if not from_user else None
 
             reactions = types.MessageReactions._parse(client, message.reactions, users, chats)
