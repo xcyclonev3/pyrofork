@@ -299,7 +299,7 @@ class ChatEvent(Object):
         users = {i.id: i for i in users}
         chats = {i.id: i for i in chats}
 
-        user = types.User._parse(client, users[event.user_id])
+        user = types.User._parse(client, users.get(event.user_id))
         action = event.action
 
         old_description: Optional[str] = None

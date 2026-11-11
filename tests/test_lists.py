@@ -455,3 +455,31 @@ def test_topics_in_order_of_creation_go_on_from_the_creation_date():
 
     request = telegram.requests[1]
     assert (request.offset_date, request.offset_id, request.offset_topic) == (101, 1010, 101)
+
+
+# Users Telegram doesn't send along
+
+
+def test_a_member_update_without_its_users_still_reaches_handlers():
+    # A user missing from the users of an update used to raise KeyError, losing the update
+    client = pyrogram.Client("lists", api_id=1, api_hash="x", in_memory=True)
+    update = wire(raw.types.UpdateChannelParticipant(
+        channel_id=5, date=1, actor_id=8, user_id=9, qts=1,
+        new_participant=raw.types.ChannelParticipant(user_id=9, date=1)
+    ))
+
+    parsed, _ = asyncio.run(client.dispatcher.update_parsers[type(update)](update, {}, {5: wire(channel(5))}))
+
+    assert parsed.chat.id == utils.get_channel_id(5) and parsed.from_user is None
+
+
+def test_new_members_that_did_not_come_along_are_left_out():
+    client = pyrogram.Client("lists", api_id=1, api_hash="x", in_memory=True)
+    service = wire(raw.types.MessageService(
+        id=1, peer_id=raw.types.PeerChat(chat_id=3), from_id=raw.types.PeerUser(user_id=1), date=1,
+        action=raw.types.MessageActionChatAddUser(users=[1, 2])
+    ))
+
+    message = asyncio.run(types.Message._parse(client, service, {1: wire(user(1))}, {3: wire(group(3))}, replies=0))
+
+    assert [u.id for u in message.new_chat_members] == [1]

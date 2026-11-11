@@ -46,6 +46,6 @@ class VideoChatMembersInvited(Object):
         action: "raw.types.MessageActionInviteToGroupCall",
         users: Dict[int, "raw.types.User"]
     ) -> "VideoChatMembersInvited":
-        users = [types.User._parse(client, users[i]) for i in action.users]
+        users = [user for user in (types.User._parse(client, users.get(i)) for i in action.users) if user]
 
         return VideoChatMembersInvited(users=users)

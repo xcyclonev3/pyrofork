@@ -99,7 +99,7 @@ class InlineQuery(Object, Update):
 
         return InlineQuery(
             id=str(inline_query.query_id),
-            from_user=types.User._parse(client, users[inline_query.user_id]),
+            from_user=types.User._parse(client, users.get(inline_query.user_id)),
             query=inline_query.query,
             offset=inline_query.offset,
             chat_type=chat_type,
