@@ -35,6 +35,8 @@ from .on_edited_bot_business_message import OnEditedBotBusinessMessage
 from .on_ephemeral_message import OnEphemeralMessage
 from .on_error import OnError
 from .on_guest_query import OnGuestQuery
+from .on_shared_widget_query import OnSharedWidgetQuery
+from .on_widget_query import OnWidgetQuery
 from .on_inline_query import OnInlineQuery
 from .on_managed_bot_updated import OnManagedBotUpdated
 from .on_message import OnMessage
@@ -82,6 +84,8 @@ class Decorators(
     OnPurchasedPaidMedia,
     OnChatJoinResult,
     OnGuestQuery,
+    OnWidgetQuery,
+    OnSharedWidgetQuery,
     OnManagedBotUpdated,
     OnBusinessConnectedBot,
     OnPendingMessage,

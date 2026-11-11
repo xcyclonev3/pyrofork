@@ -174,3 +174,6 @@ class MessageServiceType(AutoName):
 
     TON_CONNECT_REQUEST = auto()
     "TON Connect request"
+
+    PAID_MESSAGES_WAIVED = auto()
+    "Paid messages waived"

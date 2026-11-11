@@ -32,6 +32,7 @@ from .payments import *
 from .pyromod import *
 from .wallet import *
 from .rich_messages import *
+from .widgets import *
 
 __all__ = [
     "List",

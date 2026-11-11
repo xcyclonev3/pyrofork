@@ -31,6 +31,7 @@ from .ton_connect_session import TonConnectSession
 from .ton_nft import TonNft
 from .ton_nft_attribute import TonNftAttribute
 from .ton_wallet_backup_holder_dc import TonWalletBackupHolderDc
+from .ton_wallet_card import TonWalletCard, TonWalletCardSticker
 from .ton_wallet_gasless_transfers_info import TonWalletGaslessTransfersInfo
 from .ton_wallet_ownership_proof import TonWalletOwnershipProof
 from .ton_wallet_ownership_proof_challenge import TonWalletOwnershipProofChallenge
@@ -48,6 +49,8 @@ __all__ = [
     "WebDocument",
     "TonNftAttribute",
     "TonNft",
+    "TonWalletCard",
+    "TonWalletCardSticker",
     "TonWalletState",
     "TonWalletTransaction",
     "TonWalletGaslessTransfersInfo",

@@ -25,6 +25,7 @@ from .business_recipients import BusinessRecipients
 from .business_weekly_open import BusinessWeeklyOpen
 from .business_working_hours import BusinessWorkingHours
 from .chat import Chat
+from .chat_share_theme import ChatShareTheme, ChatShareThemeBackdrop, ChatShareThemeEmoji, ChatShareThemeUniqueGift
 from .chat_admin_with_invite_links import ChatAdminWithInviteLinks
 from .chat_color import ChatColor
 from .chat_event import ChatEvent
@@ -83,6 +84,10 @@ __all__ = [
     "BusinessWeeklyOpen",
     "BusinessWorkingHours",
     "Chat",
+    "ChatShareTheme",
+    "ChatShareThemeBackdrop",
+    "ChatShareThemeEmoji",
+    "ChatShareThemeUniqueGift",
     "ChatMember",
     "ChatPermissions",
     "ChatPhoto",

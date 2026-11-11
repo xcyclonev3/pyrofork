@@ -36,6 +36,8 @@ from .edited_bot_business_message_handler import EditedBotBusinessMessageHandler
 from .ephemeral_message_handler import EphemeralMessageHandler
 from .error_handler import ErrorHandler
 from .guest_query_handler import GuestQueryHandler
+from .shared_widget_query_handler import SharedWidgetQueryHandler
+from .widget_query_handler import WidgetQueryHandler
 from .inline_query_handler import InlineQueryHandler
 from .managed_bot_updated_handler import ManagedBotUpdatedHandler
 from .message_draft_stopped_handler import MessageDraftStoppedHandler
@@ -84,6 +86,8 @@ __all__ = [
     "ShippingQueryHandler",
     "ChatJoinResultHandler",
     "GuestQueryHandler",
+    "SharedWidgetQueryHandler",
+    "WidgetQueryHandler",
     "ManagedBotUpdatedHandler",
     "BusinessConnectedBotHandler",
     "PendingMessageHandler",

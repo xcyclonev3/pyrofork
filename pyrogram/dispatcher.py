@@ -52,6 +52,8 @@ from pyrogram.handlers import (
   PurchasedPaidMediaHandler,
   ChatJoinResultHandler,
   GuestQueryHandler,
+  WidgetQueryHandler,
+  SharedWidgetQueryHandler,
   ManagedBotUpdatedHandler,
   BusinessConnectedBotHandler,
   PendingMessageHandler,
@@ -82,6 +84,9 @@ from pyrogram.raw.types import (
     UpdateBotPurchasedPaidMedia,
     UpdateJoinChatWebViewDecision,
     UpdateBotGuestChatQuery,
+    UpdateBotWidgetQuery,
+    UpdateInlineBotWidgetQuery,
+    UpdateBotWidgetCopyQuery,
     UpdateManagedBot,
     UpdateNewBotConnection,
     UpdateUserTyping,
@@ -125,6 +130,8 @@ class Dispatcher:
     PURCHASED_PAID_MEDIA_UPDATES = (UpdateBotPurchasedPaidMedia,)
     CHAT_JOIN_RESULT_UPDATES = (UpdateJoinChatWebViewDecision,)
     GUEST_QUERY_UPDATES = (UpdateBotGuestChatQuery,)
+    WIDGET_QUERY_UPDATES = (UpdateBotWidgetQuery, UpdateInlineBotWidgetQuery)
+    SHARED_WIDGET_QUERY_UPDATES = (UpdateBotWidgetCopyQuery,)
     MANAGED_BOT_UPDATES = (UpdateManagedBot,)
     NEW_BOT_CONNECTION_UPDATES = (UpdateNewBotConnection,)
     USER_TYPING_UPDATES = (UpdateUserTyping,)
@@ -300,6 +307,18 @@ class Dispatcher:
                 ChatJoinResultHandler
             )
 
+        async def widget_query_parser(update, users, chats):
+            return (
+                pyrogram.types.WidgetQuery._parse(self.client, update, users, chats),
+                WidgetQueryHandler
+            )
+
+        async def shared_widget_query_parser(update, users, chats):
+            return (
+                pyrogram.types.SharedWidgetQuery._parse(self.client, update, users),
+                SharedWidgetQueryHandler
+            )
+
         async def guest_query_parser(update, users, chats):
             return (
                 await pyrogram.types.GuestQuery._parse(self.client, update, users, chats),
@@ -401,6 +420,8 @@ class Dispatcher:
             Dispatcher.PURCHASED_PAID_MEDIA_UPDATES: purchased_paid_media_parser,
             Dispatcher.CHAT_JOIN_RESULT_UPDATES: chat_join_result_parser,
             Dispatcher.GUEST_QUERY_UPDATES: guest_query_parser,
+            Dispatcher.WIDGET_QUERY_UPDATES: widget_query_parser,
+            Dispatcher.SHARED_WIDGET_QUERY_UPDATES: shared_widget_query_parser,
             Dispatcher.MANAGED_BOT_UPDATES: managed_bot_parser,
             Dispatcher.NEW_BOT_CONNECTION_UPDATES: new_bot_connection_parser,
             Dispatcher.USER_TYPING_UPDATES: user_typing_parser,

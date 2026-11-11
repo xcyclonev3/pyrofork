@@ -36,6 +36,7 @@ from .users import Users
 from .utilities import Utilities
 from .business import TelegramBusiness
 from .wallet import Wallet
+from .widgets import Widgets
 
 
 class Methods(
@@ -58,5 +59,6 @@ class Methods(
     TelegramBusiness,
     Communities,
     Wallet,
+    Widgets,
 ):
     pass

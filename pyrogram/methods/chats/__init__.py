@@ -34,6 +34,7 @@ from .delete_user_history import DeleteUserHistory
 from .edit_chat_welcome_message import EditChatWelcomeMessage
 from .export_folder_link import ExportFolderLink
 from .get_chat import GetChat
+from .get_chat_share_theme_backdrops import GetChatShareThemeBackdrops
 from .get_chat_event_log import GetChatEventLog
 from .get_chat_member import GetChatMember
 from .get_chat_members import GetChatMembers
@@ -75,6 +76,7 @@ from .update_folder import UpdateFolder
 
 class Chats(
     GetChat,
+    GetChatShareThemeBackdrops,
     LeaveChat,
     JoinChat,
     BanChatMember,

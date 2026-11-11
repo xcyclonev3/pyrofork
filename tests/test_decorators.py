@@ -43,6 +43,8 @@ FILTER_DECORATORS = [
     ("on_edited_message", handlers.EditedMessageHandler),
     ("on_ephemeral_message", handlers.EphemeralMessageHandler),
     ("on_guest_query", handlers.GuestQueryHandler),
+    ("on_widget_query", handlers.WidgetQueryHandler),
+    ("on_shared_widget_query", handlers.SharedWidgetQueryHandler),
     ("on_inline_query", handlers.InlineQueryHandler),
     ("on_managed_bot_updated", handlers.ManagedBotUpdatedHandler),
     ("on_message", handlers.MessageHandler),

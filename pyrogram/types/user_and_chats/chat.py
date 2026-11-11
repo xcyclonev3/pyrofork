@@ -255,6 +255,14 @@ class Chat(Object):
             True, if the user uses an unofficial application that poses a security risk.
             For private chats. Returned only in :meth:`~pyrogram.Client.get_chat`.
 
+        share_theme (:obj:`~pyrogram.types.ChatShareTheme`, *optional*):
+            The theme of the screen for sharing a link to the chat; None if it's the default theme.
+            For private chats and channels. Returned only in :meth:`~pyrogram.Client.get_chat`.
+
+        ton_wallet_card (:obj:`~pyrogram.types.TonWalletCard`, *optional*):
+            The TON wallet card shown on the profile page of the user.
+            For private chats. Returned only in :meth:`~pyrogram.Client.get_chat`.
+
         manager_bot (:obj:`~pyrogram.types.User`, *optional*):
             The bot that manages the bot.
             For bots. Returned only in :meth:`~pyrogram.Client.get_chat`.
@@ -325,7 +333,9 @@ class Chat(Object):
         has_welcome_messages: bool = None,
         guard_bot: "types.User" = None,
         uses_unofficial_app: bool = None,
-        manager_bot: "types.User" = None
+        manager_bot: "types.User" = None,
+        share_theme: "types.ChatShareTheme" = None,
+        ton_wallet_card: "types.TonWalletCard" = None
     ):
         super().__init__(client)
 
@@ -391,6 +401,8 @@ class Chat(Object):
         self.guard_bot = guard_bot
         self.uses_unofficial_app = uses_unofficial_app
         self.manager_bot = manager_bot
+        self.share_theme = share_theme
+        self.ton_wallet_card = ton_wallet_card
 
     @property
     def full_name(self) -> str:
@@ -642,6 +654,8 @@ class Chat(Object):
             parsed_chat.has_protected_content = full_user.noforwards_my_enabled or full_user.noforwards_peer_enabled
             parsed_chat.uses_unofficial_app = full_user.unofficial_security_risk
             parsed_chat.manager_bot = Chat._parse_user(client, full_user.bot_manager_id, users)
+            parsed_chat.share_theme = await types.ChatShareTheme._parse(client, full_user.share_theme, users, chats)
+            parsed_chat.ton_wallet_card = types.TonWalletCard._parse(client, full_user.wallet_card)
             personal_chat_id = getattr(full_user, "personal_channel_id", None)
             
             if personal_chat_id is not None:
@@ -716,6 +730,9 @@ class Chat(Object):
                 parsed_chat.banned_members_count = getattr(full_chat, "kicked_count", None)
                 parsed_chat.has_welcome_messages = full_chat.has_welcome_messages
                 parsed_chat.guard_bot = Chat._parse_user(client, full_chat.guard_bot_id, users)
+                parsed_chat.share_theme = await types.ChatShareTheme._parse(
+                    client, getattr(full_chat, "share_theme", None), users, chats
+                )
 
                 linked_chat_raw = chats.get(full_chat.linked_chat_id, None)
 

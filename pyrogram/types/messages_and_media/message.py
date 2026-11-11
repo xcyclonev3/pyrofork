@@ -213,8 +213,11 @@ class Message(Object, Update):
         paid_media (:obj:`~pyrogram.types.PaidMedia`, *optional*):
             Message is a paid media, information about the paid media.
 
-        todo (:obj:`~pyrogram.types.Todo`, *optional*):
+        todo (:obj:`~pyrogram.types.TodoList`, *optional*):
             Message is a todo list, information about the todo list.
+
+        widget (:obj:`~pyrogram.types.Widget`, *optional*):
+            Message is an HTML widget, information about the widget.
 
         sticker (:obj:`~pyrogram.types.Sticker`, *optional*):
             Message is a sticker, information about the sticker.
@@ -429,6 +432,10 @@ class Message(Object, Update):
         screenshot_taken (:obj:`~pyrogram.types.ScreenshotTaken`, *optional*):
             Service message: screenshot taken.
 
+        paid_messages_waived (:obj:`~pyrogram.types.PaidMessagesWaived`, *optional*):
+            Service message: the sender used a link of the other user which allows sending messages to the user
+            without paying Telegram Stars.
+
         paid_message_price_changed (:obj:`~pyrogram.types.PaidMessagePriceChanged`, *optional*):
             Service message: paid message price changed.
 
@@ -564,7 +571,8 @@ class Message(Object, Update):
         document: "types.Document" = None,
         photo: "types.Photo" = None,
         paid_media: "types.PaidMedia" = None,
-        todo: "types.Todo" = None,
+        todo: "types.TodoList" = None,
+        widget: "types.Widget" = None,
         sticker: "types.Sticker" = None,
         animation: "types.Animation" = None,
         game: "types.Game" = None,
@@ -577,6 +585,7 @@ class Message(Object, Update):
         gift_code: "types.GiftCode" = None,
         gift: "types.Gift" = None,
         screenshot_taken: "types.ScreenshotTaken" = None,
+        paid_messages_waived: "types.PaidMessagesWaived" = None,
         paid_message_price_changed: "types.PaidMessagePriceChanged" = None,
         todo_tasks_added: "types.TodoTasksAdded" = None,
         todo_tasks_completed: "types.TodoTasksCompleted" = None,
@@ -704,6 +713,7 @@ class Message(Object, Update):
         self.photo = photo
         self.paid_media = paid_media
         self.todo = todo
+        self.widget = widget
         self.sticker = sticker
         self.animation = animation
         self.game = game
@@ -717,6 +727,7 @@ class Message(Object, Update):
         self.gift_code = gift_code
         self.gift = gift
         self.screenshot_taken = screenshot_taken
+        self.paid_messages_waived = paid_messages_waived
         self.paid_message_price_changed = paid_message_price_changed
         self.todo_tasks_added = todo_tasks_added
         self.todo_tasks_completed = todo_tasks_completed
@@ -912,6 +923,7 @@ class Message(Object, Update):
             gift_code = None
             gift = None
             screenshot_taken = None
+            paid_messages_waived = None
             paid_message_price_changed = None
             todo_tasks_added = None
             todo_tasks_completed = None
@@ -1049,6 +1061,9 @@ class Message(Object, Update):
             elif isinstance(action, raw.types.MessageActionScreenshotTaken):
                 screenshot_taken = types.ScreenshotTaken()
                 service_type = enums.MessageServiceType.SCREENSHOT_TAKEN
+            elif isinstance(action, raw.types.MessageActionNoPaidMessagesTokenUsed):
+                paid_messages_waived = types.PaidMessagesWaived()
+                service_type = enums.MessageServiceType.PAID_MESSAGES_WAIVED
             elif isinstance(action, raw.types.MessageActionPaidMessagesPrice):
                 paid_message_price_changed = types.PaidMessagePriceChanged._parse(action)
                 service_type = enums.MessageServiceType.PAID_MESSAGE_PRICE_CHANGED
@@ -1155,6 +1170,7 @@ class Message(Object, Update):
                 contact_registered=contact_registered,
                 gift_code=gift_code,
                 screenshot_taken=screenshot_taken,
+                paid_messages_waived=paid_messages_waived,
                 paid_message_price_changed=paid_message_price_changed,
                 poll_option_added=poll_option_added,
                 poll_option_deleted=poll_option_deleted,
@@ -1275,6 +1291,7 @@ class Message(Object, Update):
             photo = None
             paid_media = None
             todo = None
+            widget = None
             location = None
             contact = None
             venue = None
@@ -1406,6 +1423,9 @@ class Message(Object, Update):
                 elif isinstance(media, raw.types.MessageMediaToDo):
                     todo = types.TodoList._parse(client, media, users)
                     media_type = enums.MessageMediaType.TODO
+                elif isinstance(media, raw.types.MessageMediaWidget):
+                    widget = types.Widget._parse(client, media)
+                    media_type = enums.MessageMediaType.WIDGET
                 else:
                     media = None
 
@@ -1478,6 +1498,7 @@ class Message(Object, Update):
                 photo=photo,
                 paid_media=paid_media,
                 todo=todo,
+                widget=widget,
                 location=location,
                 contact=contact,
                 venue=venue,
@@ -5315,6 +5336,8 @@ class Message(Object, Update):
                 )
             elif self.story:
                 return await self._copy_story(chat_id, **send_options)
+            elif self.media == enums.MessageMediaType.WIDGET:
+                raise ValueError("Widgets can't be copied")
             else:
                 raise ValueError("Unknown media type")
 

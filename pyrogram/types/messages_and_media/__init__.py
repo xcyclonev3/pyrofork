@@ -59,6 +59,7 @@ from .read_participant import ReadParticipant
 from .report_option import ReportOption
 from .report_result import ReportResult
 from .screenshot_taken import ScreenshotTaken
+from .paid_messages_waived import PaidMessagesWaived
 from .stake_dice_state import StakeDiceState
 from .statistical_graph import StatisticalGraph
 from .statistical_graph_async import StatisticalGraphAsync
@@ -84,6 +85,7 @@ from .web_app_data import WebAppData
 from .web_page import WebPage
 from .web_page_empty import WebPageEmpty
 from .web_page_preview import WebPagePreview
+from .widget import Widget
 from .message_reactions import MessageReactions
 from .message_reaction_updated import MessageReactionUpdated
 from .message_reaction_count_updated import MessageReactionCountUpdated
@@ -143,6 +145,7 @@ __all__ = [
     "WebPage",
     "WebPageEmpty",
     "WebPagePreview",
+    "Widget",
     "Dice",
     "Reaction",
     "WebAppData",
@@ -153,6 +156,7 @@ __all__ = [
     "MessageStory",
     "ReadParticipant",
     "ScreenshotTaken",
+    "PaidMessagesWaived",
     "Story",
     "StoryDeleted",
     "StorySkipped",
