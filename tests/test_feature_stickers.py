@@ -654,3 +654,33 @@ def test_chat_sticker_sets_are_for_supergroups(chat_id):
     with pytest.raises(ValueError):
         call(lambda: client.delete_chat_sticker_set(chat_id))
     assert client.sent == []
+
+
+def test_stickers_have_their_custom_emoji_id_and_mask_position():
+    import asyncio
+
+    from pyrogram.types.messages_and_media.sticker import Sticker
+
+    from io import BytesIO
+
+    from pyrogram.raw.core import TLObject
+
+    def document(attribute):
+        # Read back as from the network, where a missing vector is an empty list
+        return TLObject.read(BytesIO(raw.types.Document(
+            id=77, access_hash=1, file_reference=b"", date=1, mime_type="image/webp", size=1, dc_id=2,
+            attributes=[attribute]
+        ).write()))
+
+    emoji = document(raw.types.DocumentAttributeCustomEmoji(alt="🙂", stickerset=raw.types.InputStickerSetEmpty()))
+    mask = document(raw.types.DocumentAttributeSticker(
+        alt="😷", stickerset=raw.types.InputStickerSetEmpty(), mask=True,
+        mask_coords=raw.types.MaskCoords(n=2, x=0.5, y=-0.5, zoom=1.5)
+    ))
+
+    custom = asyncio.run(Sticker._parse(None, emoji, {type(a): a for a in emoji.attributes}))
+    masked = asyncio.run(Sticker._parse(None, mask, {type(a): a for a in mask.attributes}))
+
+    assert custom.custom_emoji_id == 77 and custom.mask_position is None
+    assert masked.custom_emoji_id is None and masked.mask_position.point == enums.MaskPoint.MOUTH
+    assert (masked.mask_position.x_shift, masked.mask_position.y_shift, masked.mask_position.scale) == (0.5, -0.5, 1.5)

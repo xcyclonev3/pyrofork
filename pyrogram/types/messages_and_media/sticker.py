@@ -78,9 +78,14 @@ class Sticker(Object):
 
         thumbs (List of :obj:`~pyrogram.types.Thumbnail`, *optional*):
             Sticker thumbnails in the .webp or .jpg format.
-    """
 
-    # TODO: Add mask position
+        custom_emoji_id (``int``, *optional*):
+            For custom emoji stickers, unique identifier of the custom emoji, as taken by
+            :meth:`~pyrogram.Client.create_forum_topic` (*icon_emoji_id*) or custom emoji entities.
+
+        mask_position (:obj:`~pyrogram.types.MaskPosition`, *optional*):
+            For mask stickers, the position where the mask should be placed.
+    """
 
     def __init__(
         self,
@@ -99,7 +104,9 @@ class Sticker(Object):
         date: datetime = None,
         emoji: str = None,
         set_name: str = None,
-        thumbs: List["types.Thumbnail"] = None
+        thumbs: List["types.Thumbnail"] = None,
+        custom_emoji_id: int = None,
+        mask_position: "types.MaskPosition" = None
     ):
         super().__init__(client)
 
@@ -117,7 +124,8 @@ class Sticker(Object):
         self.emoji = emoji
         self.set_name = set_name
         self.thumbs = thumbs
-        # self.mask_position = mask_position
+        self.custom_emoji_id = custom_emoji_id
+        self.mask_position = mask_position
 
     cache = {}
 
@@ -178,8 +186,13 @@ class Sticker(Object):
 
         if isinstance(sticker_attributes, raw.types.DocumentAttributeCustomEmoji):
             needs_repainting = sticker_attributes.text_color
+            custom_emoji_id = sticker.id
+            mask_position = None
         else:
             needs_repainting = None
+            custom_emoji_id = None
+            mask_coords = getattr(sticker_attributes, "mask_coords", None)
+            mask_position = types.MaskPosition._parse(mask_coords) if mask_coords is not None else None
 
         return Sticker(
             file_id=FileId(
@@ -210,7 +223,8 @@ class Sticker(Object):
             is_animated=sticker.mime_type == "application/x-tgsticker",
             is_video=sticker.mime_type == "video/webm",
             needs_repainting=needs_repainting,
-            # TODO: mask_position
+            custom_emoji_id=custom_emoji_id,
+            mask_position=mask_position,
             set_name=set_name,
             emoji=sticker_attributes.alt or None,
             file_size=sticker.size,
