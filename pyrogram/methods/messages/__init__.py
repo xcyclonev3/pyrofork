@@ -20,12 +20,14 @@
 from .add_poll_option import AddPollOption
 from .add_task_to_todo import AddTaskToTodo
 from .add_text_composition_style import AddTextCompositionStyle
+from .approve_suggested_post import ApproveSuggestedPost
 from .compose_rich_message_with_ai import ComposeRichMessageWithAi
 from .compose_text_with_ai import ComposeTextWithAi
 from .copy_media_group import CopyMediaGroup
 from .copy_message import CopyMessage
 from .create_rich_message_with_ai import CreateRichMessageWithAi
 from .create_text_composition_style import CreateTextCompositionStyle
+from .decline_suggested_post import DeclineSuggestedPost
 from .delete_all_recent_message_reactions_from_sender import DeleteAllRecentMessageReactionsFromSender
 from .delete_chat_history import DeleteChatHistory
 from .delete_ephemeral_message import DeleteEphemeralMessage
@@ -43,6 +45,8 @@ from .edit_inline_reply_markup import EditInlineReplyMarkup
 from .edit_inline_rich_message import EditInlineRichMessage
 from .edit_inline_text import EditInlineText
 from .edit_message_caption import EditMessageCaption
+from .edit_message_checklist import EditMessageChecklist
+from .edit_message_live_location import EditMessageLiveLocation
 from .edit_message_media import EditMessageMedia
 from .edit_message_reply_markup import EditMessageReplyMarkup
 from .edit_message_rich_message import EditMessageRichMessage
@@ -113,6 +117,7 @@ from .send_video_note import SendVideoNote
 from .send_voice import SendVoice
 from .send_web_page import SendWebPage
 from .start_bot import StartBot
+from .stop_message_live_location import StopMessageLiveLocation
 from .stop_pending_message import StopPendingMessage
 from .stop_poll import StopPoll
 from .stream_media import StreamMedia
@@ -128,10 +133,14 @@ class Messages(
     DeleteChatHistory,
     DeleteMessages,
     DeleteScheduledMessages,
+    ApproveSuggestedPost,
+    DeclineSuggestedPost,
     EditMessageCaption,
     EditMessageReplyMarkup,
     EditMessageMedia,
     EditMessageText,
+    EditMessageLiveLocation,
+    EditMessageChecklist,
     ForwardMediaGroup,
     ForwardMessages,
     GetAvailableEffects,
@@ -159,6 +168,7 @@ class Messages(
     SendPoll,
     VotePoll,
     StopPoll,
+    StopMessageLiveLocation,
     RetractVote,
     DownloadMedia,
     GetChatHistory,
