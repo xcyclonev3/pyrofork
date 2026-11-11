@@ -37,6 +37,7 @@ from .giveaway import Giveaway
 from .giveaway_launched import GiveawayLaunched
 from .giveaway_result import GiveawayResult
 from .location import Location
+from .mask_position import MaskPosition
 from .media_area import MediaArea
 from .media_area_channel_post import MediaAreaChannelPost
 from .media_area_coordinates import MediaAreaCoordinates
@@ -138,6 +139,7 @@ __all__ = [
     "PollOption",
     "Sticker",
     "StickerSet",
+    "MaskPosition",
     "Venue",
     "Video",
     "VideoNote",

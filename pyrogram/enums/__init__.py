@@ -33,6 +33,7 @@ from .gift_attribute_rarity_type import GiftAttributeRarityType
 from .gift_attribute_type import GiftAttributeType
 from .gift_for_resale_order import GiftForResaleOrder
 from .listerner_types import ListenerTypes
+from .mask_point import MaskPoint
 from .message_entity_type import MessageEntityType
 from .message_media_type import MessageMediaType
 from .message_origin_type import MessageOriginType
@@ -48,6 +49,7 @@ from .reaction_type import ReactionType
 from .reply_color import ReplyColor
 from .report_result_type import ReportResultType
 from .sent_code_type import SentCodeType
+from .sticker_format import StickerFormat
 from .stories_privacy_rules import StoriesPrivacyRules
 from .story_privacy import StoryPrivacy
 from .ton_connect_session_state import TonConnectSessionState
@@ -90,5 +92,7 @@ __all__ = [
     'TonConnectSessionState',
     'PageBlockHorizontalAlignment',
     'PageBlockVerticalAlignment',
-    'ReportResultType'
+    'ReportResultType',
+    'MaskPoint',
+    'StickerFormat'
 ]
