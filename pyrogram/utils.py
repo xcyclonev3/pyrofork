@@ -22,6 +22,7 @@ import base64
 import functools
 import hashlib
 import logging
+import math
 import re
 import os
 import struct
@@ -465,6 +466,15 @@ async def get_next_search_offsets(
         id=last.id,
         key=(r.next_rate, last.date, get_peer_id(last.peer_id), last.id)
     )
+
+
+def get_accuracy_radius(horizontal_accuracy: Optional[float]) -> Optional[int]:
+    """The accuracy radius of a point in whole meters, as Telegram takes it: horizontal accuracies are floats in the
+    Bot API, which can't be written as the int Telegram wants, and are at most 1500 meters, as TDLib keeps them."""
+    if horizontal_accuracy is None or horizontal_accuracy <= 0:
+        return None
+
+    return min(math.ceil(horizontal_accuracy), 1500)
 
 
 def get_peer_type(peer_id: int) -> str:

@@ -388,3 +388,23 @@ def test_send_resold_gift(kwargs, show_name, message):
     assert invoice.show_name is show_name and send_form.form_id == 5
     assert getattr(invoice.message, "text", None) == message
     assert sent.id == 9 and sent.chat.id == 7
+
+
+def test_send_gift_with_a_text_without_markup():
+    # A text without markup has no entities: they used to reach TextWithEntities as None, failing with TypeError
+    from tests.test_layer_roundtrip import PEERS, call, offline_client
+
+    def respond(query):
+        if isinstance(query, raw.functions.payments.GetPaymentForm):
+            return raw.types.payments.PaymentFormStarGift(form_id=1, invoice=raw.types.Invoice(
+                currency="XTR", prices=[raw.types.LabeledPrice(label="g", amount=10)]
+            ))
+
+        return raw.types.payments.PaymentResult(updates=raw.types.Updates(updates=[], users=[], chats=[], date=0, seq=0))
+
+    client = offline_client(PEERS, respond)
+
+    assert call(lambda: client.send_gift(7, 5, text="plain text"))
+
+    form_request = client.sent[0]
+    assert form_request.invoice.message.text == "plain text" and form_request.invoice.message.entities == []

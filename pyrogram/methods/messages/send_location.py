@@ -155,7 +155,7 @@ class SendLocation:
                 geo_point=raw.types.InputGeoPoint(
                     lat=latitude,
                     long=longitude,
-                    accuracy_radius=horizontal_accuracy
+                    accuracy_radius=utils.get_accuracy_radius(horizontal_accuracy)
                 )
             ),
             message="",

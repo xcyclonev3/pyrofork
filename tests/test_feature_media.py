@@ -1860,3 +1860,13 @@ def test_a_live_location_is_parsed_and_copied_where_it_is():
     assert isinstance(request.media, raw.types.InputMediaGeoPoint)
     assert (request.media.geo_point.lat, request.media.geo_point.long) == (2.5, 1.5)
     assert request.media.geo_point.accuracy_radius == 30
+
+
+@pytest.mark.parametrize("accuracy, radius", [(10.5, 11), (30, 30), (2000.0, 1500), (0, None), (None, None)])
+def test_the_horizontal_accuracy_of_a_location_is_sent_in_whole_meters(accuracy, radius):
+    # A float accuracy used to fail with AttributeError: 'float' object has no attribute 'to_bytes'
+    client = offline_client(PEERS, lambda q: empty_updates())
+
+    call(lambda: client.send_location(7, 1.5, 2.5, horizontal_accuracy=accuracy))
+
+    assert client.sent[0].media.geo_point.accuracy_radius == radius

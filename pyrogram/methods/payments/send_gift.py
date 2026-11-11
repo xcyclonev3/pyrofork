@@ -84,7 +84,7 @@ class SendGift:
             gift_id=gift_id,
             hide_name=hide_my_name,
             include_upgrade=pay_for_upgrade,
-            message=raw.types.TextWithEntities(text=text, entities=entities) if text else None
+            message=raw.types.TextWithEntities(text=text, entities=entities or []) if text else None
         )
 
         form = await self.invoke(
