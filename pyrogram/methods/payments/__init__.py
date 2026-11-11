@@ -22,11 +22,14 @@ from .check_giftcode import CheckGiftCode
 from .convert_gift import ConvertGift
 from .craft_gift import CraftGift
 from .create_invoice_link import CreateInvoiceLink
+from .edit_user_star_subscription import EditUserStarSubscription
 from .get_currency_exchange_rates import GetCurrencyExchangeRates
 from .get_gifts_for_crafting import GetGiftsForCrafting
 from .get_payment_form import GetPaymentForm
 from .get_stars_balance import GetStarsBalance
 from .get_upgraded_gift import GetUpgradedGift
+from .get_user_chat_boosts import GetUserChatBoosts
+from .gift_premium_subscription import GiftPremiumSubscription
 from .get_available_gifts import GetAvailableGifts
 from .get_stars_transactions import GetStarsTransactions
 from .get_stars_transactions_by_id import GetStarsTransactionsById
@@ -76,6 +79,9 @@ class Payments(
     UpgradeGift,
     GetGiftsForCrafting,
     CraftGift,
-    GetCurrencyExchangeRates
+    GetCurrencyExchangeRates,
+    GetUserChatBoosts,
+    EditUserStarSubscription,
+    GiftPremiumSubscription
 ):
     pass

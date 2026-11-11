@@ -52,6 +52,7 @@ from .menu_button import MenuButton
 from .menu_button_commands import MenuButtonCommands
 from .menu_button_default import MenuButtonDefault
 from .menu_button_web_app import MenuButtonWebApp
+from .prepared_inline_message import PreparedInlineMessage
 from .reply_keyboard_markup import ReplyKeyboardMarkup
 from .reply_keyboard_remove import ReplyKeyboardRemove
 from .request_peer_type_channel import RequestPeerTypeChannel
@@ -112,5 +113,6 @@ __all__ = [
     "LoginUrlInfo",
     "LoginUrlInfoOpen",
     "LoginUrlInfoRequestConfirmation",
-    "UserSubscriptionUpdated"
+    "UserSubscriptionUpdated",
+    "PreparedInlineMessage"
 ]

@@ -27,6 +27,11 @@ from .business_working_hours import BusinessWorkingHours
 from .chat import Chat
 from .chat_share_theme import ChatShareTheme, ChatShareThemeBackdrop, ChatShareThemeEmoji, ChatShareThemeUniqueGift
 from .chat_admin_with_invite_links import ChatAdminWithInviteLinks
+from .chat_boost import ChatBoost
+from .chat_boost_source import ChatBoostSource
+from .chat_boost_source_gift_code import ChatBoostSourceGiftCode
+from .chat_boost_source_giveaway import ChatBoostSourceGiveaway
+from .chat_boost_source_premium import ChatBoostSourcePremium
 from .chat_color import ChatColor
 from .chat_event import ChatEvent
 from .chat_event_filter import ChatEventFilter
@@ -135,5 +140,10 @@ __all__ = [
     "ChatOwnerLeft",
     "ChatOwnerChanged",
     "ChatHasProtectedContentToggled",
-    "ChatHasProtectedContentDisableRequested"
+    "ChatHasProtectedContentDisableRequested",
+    "ChatBoost",
+    "ChatBoostSource",
+    "ChatBoostSourcePremium",
+    "ChatBoostSourceGiftCode",
+    "ChatBoostSourceGiveaway"
 ]

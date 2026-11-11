@@ -39,7 +39,10 @@ from .get_login_url_info import GetLoginUrlInfo
 from .get_managed_bot_access_settings import GetManagedBotAccessSettings
 from .get_managed_bot_token import GetManagedBotToken
 from .get_prepared_keyboard_button import GetPreparedKeyboardButton
+from .remove_chat_verification import RemoveChatVerification
+from .remove_user_verification import RemoveUserVerification
 from .request_callback_answer import RequestCallbackAnswer
+from .save_prepared_inline_message import SavePreparedInlineMessage
 from .save_prepared_keyboard_button import SavePreparedKeyboardButton
 from .send_game import SendGame
 from .send_inline_bot_result import SendInlineBotResult
@@ -51,9 +54,12 @@ from .set_game_score import SetGameScore
 from .get_owned_bots import GetOwnedBots
 from .get_similar_bots import GetSimilarBots
 from .set_managed_bot_access_settings import SetManagedBotAccessSettings
+from .set_user_emoji_status import SetUserEmojiStatus
 from .share_chat_with_bot import ShareChatWithBot
 from .share_users_with_bot import ShareUsersWithBot
 from .toggle_bot_username_is_active import ToggleBotUsernameIsActive
+from .verify_chat import VerifyChat
+from .verify_user import VerifyUser
 
 
 class Bots(
@@ -94,5 +100,11 @@ class Bots(
     AnswerGuestQuery,
     GetLoginUrlInfo,
     GetLoginUrl,
+    VerifyUser,
+    VerifyChat,
+    RemoveUserVerification,
+    RemoveChatVerification,
+    SetUserEmojiStatus,
+    SavePreparedInlineMessage,
 ):
     pass
