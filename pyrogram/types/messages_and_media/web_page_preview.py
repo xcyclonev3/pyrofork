@@ -38,6 +38,9 @@ class WebPagePreview(Object):
 
         is_safe (``bool``, *optional*):
             True, If the webpage is considered safe by telegram.
+
+        is_manual (``bool``, *optional*):
+            True, if the sender chose the address of the preview, instead of the first address of the text.
     """
 
     def __init__(
@@ -47,7 +50,8 @@ class WebPagePreview(Object):
         force_large_media: bool = None,
         force_small_media: bool = None,
         invert_media: bool = None,
-        is_safe: bool = None
+        is_safe: bool = None,
+        is_manual: bool = None
     ):
         super().__init__()
 
@@ -56,6 +60,7 @@ class WebPagePreview(Object):
         self.force_small_media = force_small_media
         self.invert_media = invert_media
         self.is_safe = is_safe
+        self.is_manual = is_manual
 
     @staticmethod
     def _parse(
@@ -72,5 +77,6 @@ class WebPagePreview(Object):
             force_large_media=web_page_preview.force_large_media,
             force_small_media=web_page_preview.force_small_media,
             invert_media=invert_media,
-            is_safe=web_page_preview.safe
+            is_safe=web_page_preview.safe,
+            is_manual=web_page_preview.manual
         )

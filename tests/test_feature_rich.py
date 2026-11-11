@@ -1017,12 +1017,12 @@ def raw_rich_with_everything():
     )
 
 
-def received_rich_message(rich_message=None, reply_markup=None):
+def received_rich_message(rich_message=None, reply_markup=None, outgoing=None):
     from tests.test_layer_roundtrip import parse_message
 
     return parse_message(raw.types.Message(
         id=1, peer_id=raw.types.PeerUser(user_id=7), from_id=raw.types.PeerUser(user_id=7), date=1, message="",
-        rich_message=rich_message or raw_rich(), reply_markup=reply_markup
+        rich_message=rich_message or raw_rich(), reply_markup=reply_markup, out=outgoing
     ), users=[RAW_USER])
 
 
@@ -1067,14 +1067,37 @@ def answer_with_a_rich_copy(message, reply_to=None, errors=(), full=None, is_bot
     async def storage_is_bot():
         return is_bot
 
+    async def get_peer_by_id(peer_id):
+        # Unknown to the session: user 9, and those of 100 and more
+        if peer_id == 9 or peer_id >= 100:
+            raise KeyError(peer_id)
+
+        return await resolve_peer(peer_id)
+
+    async def fetch_peers(peers):
+        return False
+
+    real_invoke = invoke
+
+    async def invoke_and_find_users(query, *args, **kwargs):
+        # The users the session doesn't know are asked for once: user 9 isn't found
+        if isinstance(query, raw.functions.users.GetUsers):
+            return []
+
+        return await real_invoke(query, *args, **kwargs)
+
     message._client.resolve_peer = resolve_peer
-    message._client.invoke = invoke
+    message._client.invoke = invoke_and_find_users
     message._client.storage.is_bot = storage_is_bot
+    message._client.storage.get_peer_by_id = get_peer_by_id
+    message._client.fetch_peers = fetch_peers
+    message._client.is_connected = True
     return sent
 
 
 def test_copy_rich_message_sends_it_again_with_its_buttons_and_reply_markup():
-    message = received_rich_message(raw_rich_with_everything(), RICH_KEYBOARD)
+    # Its own message: a bot keeps all the buttons it made
+    message = received_rich_message(raw_rich_with_everything(), RICH_KEYBOARD, outgoing=True)
     sent = answer_with_a_rich_copy(message)
 
     copied = call(lambda: message.copy(7, disable_notification=True, reply_to_message_id=3))
@@ -1123,6 +1146,27 @@ def test_copy_rich_message_sends_it_again_with_its_buttons_and_reply_markup():
     ]]
 
 
+def test_a_copy_of_a_message_of_someone_else_keeps_only_the_buttons_that_do_not_act_for_another_bot():
+    # Callback data would come to this bot from someone else, a web app would get this bot's user data
+    message = received_rich_message(raw_rich_with_everything(), RICH_KEYBOARD)
+    sent = answer_with_a_rich_copy(message)
+
+    call(lambda: message.copy(7))
+
+    [request] = sent
+    buttons = request.rich_message.blocks[-1].buttons
+    assert [b.type.write() for b in buttons] == [t.write() for t in [
+        raw.types.InlineButtonTypeDisabled(),
+        raw.types.InlineButtonTypeUrl(url="https://auth.org"),
+        raw.types.InputInlineButtonTypeUserProfile(user_id=raw.types.InputUser(user_id=8, access_hash=80)),
+        raw.types.InlineButtonTypeUrl(url="tg://user?id=9"),
+        raw.types.InlineButtonTypeUrl(url="https://u.org"),
+    ]]
+    # The reply markup too: its callback button stays, disabled, with its text
+    [[button]] = [row.buttons for row in request.reply_markup.rows]
+    assert button.text == "k" and isinstance(button.type, raw.types.InlineButtonTypeDisabled)
+
+
 def test_a_user_account_copies_the_buttons_it_can_send():
     message = received_rich_message(raw_rich_with_everything())
     sent = answer_with_a_rich_copy(message, is_bot=False)
@@ -1139,7 +1183,7 @@ def test_a_user_account_copies_the_buttons_it_can_send():
 
 
 def test_the_reply_markup_of_a_rich_copy_can_be_replaced_or_removed():
-    message = received_rich_message(reply_markup=RICH_KEYBOARD)
+    message = received_rich_message(reply_markup=RICH_KEYBOARD, outgoing=True)
     sent = answer_with_a_rich_copy(message)
     other = types.InlineKeyboardMarkup([[types.InlineKeyboardButton("other", url="https://o.org")]])
 
@@ -1203,7 +1247,7 @@ def test_copy_rich_message_to_a_topic_does_not_read_the_topic():
 
 
 def test_copy_message_sends_rich_messages_again_with_their_reply_markup():
-    message = received_rich_message(reply_markup=RICH_KEYBOARD)
+    message = received_rich_message(reply_markup=RICH_KEYBOARD, outgoing=True)
     sent = answer_with_a_rich_copy(message)
 
     async def get_messages(chat_id, message_id, replies):
@@ -1275,3 +1319,38 @@ def test_compose_rich_message_with_a_style_object():
 
     [request] = client.sent  # no aicompose.getTones: the style is known
     assert request.tone == raw.types.InputAiComposeToneDefault(tone="formal")
+
+
+def test_a_reply_markup_given_for_a_rich_copy_is_not_lost_to_a_forward():
+    # Copied on the server, the message would lose the reply markup the caller asked for: the error is raised
+    message = received_rich_message(outgoing=True)
+    sent = answer_with_a_rich_copy(message, errors=[pyrogram.errors.ReplyMarkupInvalid()])
+    markup = types.InlineKeyboardMarkup([[types.InlineKeyboardButton("b", url="https://b.org")]])
+
+    with pytest.raises(pyrogram.errors.ReplyMarkupInvalid):
+        call(lambda: message.copy(7, reply_markup=markup))
+
+    assert [type(r) for r in sent] == [raw.functions.messages.SendMessage]
+
+
+def test_the_users_of_a_rich_copy_are_asked_for_at_once():
+    blocks = [raw.types.PageBlockParagraph(text=raw.types.TextConcat(texts=[
+        raw.types.TextMentionName(text=plain(f"u{i}"), user_id=100 + i) for i in range(50)
+    ]))]
+    message = received_rich_message(raw.types.RichMessage(blocks=blocks, photos=[], documents=[]))
+    sent = answer_with_a_rich_copy(message)
+    asked = []
+    invoke = message._client.invoke
+
+    async def counting_invoke(query, *args, **kwargs):
+        if isinstance(query, raw.functions.users.GetUsers):
+            asked.append(len(query.id))
+
+        return await invoke(query, *args, **kwargs)
+
+    message._client.invoke = counting_invoke
+
+    call(lambda: message.copy(7))
+
+    # One request for the 50 users, not one each
+    assert asked == [50] and len(sent) == 1

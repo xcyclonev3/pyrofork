@@ -118,7 +118,8 @@ class GetForumTopics:
                 None
             )
             date = last.date if r.order_by_create_date or top_message is None else top_message.date
-            next_key = (date, last.top_message, last.id)
+            # Without its last message, as TDLib, no message id either
+            next_key = (date, last.top_message if top_message is not None else 0, last.id)
 
             if next_key == offset_key:
                 return  # The same page again: asking for it once more would never end

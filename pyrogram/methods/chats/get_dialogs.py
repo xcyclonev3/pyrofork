@@ -70,7 +70,9 @@ class GetDialogs:
                     offset_id=offset_id,
                     offset_peer=offset_peer,
                     limit=limit,
-                    hash=0
+                    hash=0,
+                    # Pinned dialogs all come on the first page, as TDLib asks for them
+                    exclude_pinned=offset_key is not None or None
                 ),
                 sleep_threshold=60
             )
@@ -134,12 +136,9 @@ class GetDialogs:
                 if current >= total:
                     return
 
-            # Less dialogs than asked for, or all of them at once, is the end of the list
-            if (
-                not isinstance(r, raw.types.messages.DialogsSlice)
-                or len(r.dialogs) < limit
-                or last_with_message is None
-            ):
+            # All of them at once, or a page without any dialog with its top message, as TDLib, is the end of the list.
+            # A short page isn't: Telegram can send fewer dialogs than asked for before the end
+            if not isinstance(r, raw.types.messages.DialogsSlice) or last_with_message is None:
                 return
 
             peer, top_message = last_with_message

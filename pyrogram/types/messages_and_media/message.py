@@ -218,6 +218,7 @@ class Message(Object, Update):
 
         widget (:obj:`~pyrogram.types.Widget`, *optional*):
             Message is an HTML widget, information about the widget.
+            None, with *media* still :obj:`~pyrogram.enums.MessageMediaType.WIDGET`, if its HTML isn't valid.
 
         sticker (:obj:`~pyrogram.types.Sticker`, *optional*):
             Message is a sticker, information about the sticker.
@@ -5121,8 +5122,9 @@ class Message(Object, Update):
                 instructions to remove reply keyboard or to force a reply from the user.
                 If not specified, the original reply markup is kept.
                 Pass None to remove the reply markup.
-                Bots copying a message they didn't send also copy its callback buttons, whose data then comes
-                back to them: handle it as untrusted input, or pass None.
+                Of a message this account didn't send (or that wasn't sent via this bot), only the buttons that
+                don't act on behalf of the bot that sent it are kept: links, copy buttons and user profiles, and
+                login buttons as links. Callbacks, web apps, inline queries, games and payments are disabled.
 
         Returns:
             :obj:`~pyrogram.types.Message`: On success, the copied message is returned.
@@ -5143,8 +5145,17 @@ class Message(Object, Update):
         if invert_media is None:
             invert_media = self.invert_media
 
-        if reply_markup is object:
+        # The buttons of the original message, as they can be copied: those of a message this account didn't
+        # send act on behalf of another bot (see copied_reply_markup)
+        keeps_reply_markup = reply_markup is object
+
+        if keeps_reply_markup:
             reply_markup = self.reply_markup
+
+            if reply_markup is not None and not self._sent_by_this_account():
+                from pyrogram.types.bots_and_keyboards.copied_reply_markup import copied_reply_markup
+
+                reply_markup = await copied_reply_markup(self._client, reply_markup)
 
         # What is kept from the original message isn't parsed, but the quote always follows parse_mode
         quote_parse_mode = parse_mode or self._client.parse_mode
@@ -5172,12 +5183,8 @@ class Message(Object, Update):
             preview_url = getattr(getattr(preview, "webpage", None), "url", None)
 
             # send_message can only show the preview of the first address of the text, in the size Telegram
-            # chooses: the preview of another address, or of a size chosen by the sender, needs send_web_page
-            if preview_url and (
-                preview.force_large_media
-                or preview.force_small_media
-                or preview_url != utils.get_first_url(self.text)
-            ):
+            # chooses: as TDLib does, a preview of an address or a size chosen by the sender needs send_web_page
+            if preview_url and (preview.is_manual or preview.force_large_media or preview.force_small_media):
                 return await self._client.send_web_page(
                     chat_id,
                     url=preview_url,
@@ -5352,27 +5359,45 @@ class Message(Object, Update):
                 quote_parse_mode=quote_parse_mode
             )
         elif self.rich_message:
-            return await self._copy_rich_message(chat_id, quote_parse_mode=quote_parse_mode, **send_options)
+            return await self._copy_rich_message(
+                chat_id, quote_parse_mode=quote_parse_mode, keeps_reply_markup=keeps_reply_markup, **send_options
+            )
         else:
             raise ValueError("Can't copy this message")
+
+    def _sent_by_this_account(self) -> bool:
+        """True if the buttons of this message were made by this account: it sent the message, not via another bot,
+        or the message was sent via this bot."""
+        me = self._client.me if self._client else None
+
+        if self.via_bot is not None:
+            return me is not None and self.via_bot.id == me.id
+
+        if self.outgoing:
+            return True
+
+        return me is not None and self.from_user is not None and self.from_user.id == me.id
 
     async def _copy_rich_message(
         self,
         chat_id: Union[int, str],
         *,
         quote_parse_mode: "enums.ParseMode",
+        keeps_reply_markup: bool,
         parse_mode: Optional["enums.ParseMode"],
         reply_markup,
         **send_options
     ) -> "types.Message":
         """Send the rich message again with its blocks, media, mentions and buttons, and the reply markup, as TDLib
         copies it. If Telegram refuses what its blocks became, the message is copied on the server instead, as a
-        forward without the author, which keeps the content but not its buttons."""
+        forward without the author, which keeps the content but not its buttons: unless the caller gave the reply
+        markup, which the forward would lose."""
         from pyrogram.types.rich_messages.rich_message_copy import RichMessageCopy
 
         client = self._client
         rich_message = getattr(self.rich_message, "_raw", None)
-        is_bot = await client.storage.is_bot()
+        # Bots keep the buttons of the blocks of their own messages: those of others act on behalf of another bot
+        keeps_bot_buttons = await client.storage.is_bot() and self._sent_by_this_account()
 
         for attempt in range(2):
             # The full message: only part of it came along, or the references to its files are too old
@@ -5385,7 +5410,7 @@ class Message(Object, Update):
             try:
                 return await client.send_rich_message(
                     chat_id,
-                    RichMessageCopy(rich_message, is_bot=is_bot),
+                    RichMessageCopy(rich_message, keeps_bot_buttons=keeps_bot_buttons),
                     parse_mode=quote_parse_mode,
                     reply_markup=reply_markup,
                     **send_options
@@ -5393,6 +5418,9 @@ class Message(Object, Update):
             except (FileReferenceExpired, FileReferenceInvalid):
                 continue
             except BadRequest as e:
+                if not keeps_reply_markup:
+                    raise
+
                 log.warning("The rich message %s of %s can't be sent again (%s): it's copied on the server, without "
                             "its buttons", self.id, self.chat.id, e)
                 break

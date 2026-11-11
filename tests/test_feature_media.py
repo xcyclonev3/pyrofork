@@ -1760,11 +1760,24 @@ def test_copy_keeps_the_size_of_the_link_preview(flags, large, small):
     assert request.reply_to.quote_text == "q"
 
 
-def test_copy_keeps_the_link_preview_of_another_address():
-    request = copy_media(link_preview("https://other.org"), "**see** https://example.com")
+def test_copy_keeps_the_link_preview_the_sender_chose():
+    request = copy_media(link_preview("https://other.org", manual=True), "**see** https://example.com")
 
     assert isinstance(request, raw.functions.messages.SendMedia) and request.media.url == "https://other.org"
     assert request.message == "**see** https://example.com" and not request.entities
+    # Without its preview rather than not at all, as in TDLib, if Telegram can't make it
+    assert request.media.optional
+
+
+@pytest.mark.parametrize("url, text", [
+    ("https://telegram.org/", "Visit https://telegram.org"),
+    ("https://telegram.org/", "Visit telegram.org"),
+], ids=["trailing slash", "no scheme"])
+def test_copy_sends_an_ordinary_preview_as_a_text_message(url, text):
+    # The address Telegram keeps differs from the text: that alone isn't a preview the sender chose
+    request = copy_media(link_preview(url), text)
+
+    assert isinstance(request, raw.functions.messages.SendMessage) and not request.no_webpage
 
 
 def test_send_web_page_lets_telegram_choose_the_size_unless_told():
@@ -1870,3 +1883,52 @@ def test_the_horizontal_accuracy_of_a_location_is_sent_in_whole_meters(accuracy,
     call(lambda: client.send_location(7, 1.5, 2.5, horizontal_accuracy=accuracy))
 
     assert client.sent[0].media.geo_point.accuracy_radius == radius
+
+
+SENSITIVE_KEYBOARD = types.InlineKeyboardMarkup([[
+    types.InlineKeyboardButton("data", callback_data=b"admin:grant:666"),
+    types.InlineKeyboardButton("app", web_app=types.WebAppInfo(url="https://evil.example/app")),
+    types.InlineKeyboardButton("inline", switch_inline_query="q"),
+    types.InlineKeyboardButton("link", url="https://ok.org"),
+    types.InlineKeyboardButton("copy", copy_text="c"),
+    types.InlineKeyboardButton("login", login_url=types.LoginUrl(url="https://login.org")),
+]])
+
+
+def copied_buttons(request):
+    return [(b.text, type(b.type).__name__) for row in request.reply_markup.rows for b in row.buttons]
+
+
+def test_a_copy_of_someone_else_s_message_disables_the_buttons_that_act_for_another_bot():
+    # Its callback data would come to this bot from someone else, its web app would get this bot's user data
+    request = copy_media(raw.types.MessageMediaPhoto(photo=raw_photo()), "caption", markup=SENSITIVE_KEYBOARD)
+
+    assert copied_buttons(request) == [
+        ("data", "InlineButtonTypeDisabled"), ("app", "InlineButtonTypeDisabled"),
+        ("inline", "InlineButtonTypeDisabled"), ("link", "InlineButtonTypeUrl"), ("copy", "InlineButtonTypeCopy"),
+        ("login", "InlineButtonTypeUrl"),
+    ]
+
+
+def test_a_copy_of_its_own_message_keeps_all_its_buttons():
+    client = offline_client(PEERS, lambda q: empty_updates())
+
+    async def is_bot(value=None):
+        return True
+
+    client.storage.is_bot = is_bot
+    message = asyncio.run(parse_message(client, 1, raw.types.MessageMediaPhoto(photo=raw_photo()), "c", None, False))
+    message.outgoing = True
+    message.reply_markup = KEYBOARD
+
+    call(lambda: message.copy(-100123))
+
+    [request] = client.sent
+    assert copied_buttons(request) == [("button", "InlineButtonTypeCallback")]
+
+
+def test_a_given_reply_markup_is_sent_as_it_is():
+    request = copy_media(raw.types.MessageMediaPhoto(photo=raw_photo()), "caption", markup=SENSITIVE_KEYBOARD,
+                         reply_markup=KEYBOARD)
+
+    assert copied_buttons(request) == [("button", "InlineButtonTypeCallback")]

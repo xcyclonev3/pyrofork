@@ -15,11 +15,12 @@
 #  You should have received a copy of the GNU Lesser General Public License
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
-from typing import Dict, List, Optional, Union
+from typing import Dict, List, Optional, Set, Union
 
 import pyrogram
 from pyrogram import raw
-from pyrogram.errors import RPCError
+from pyrogram.parser.utils import get_reachable_users
+from pyrogram.raw.core import TLObject
 from .input_rich_message import get_input_user
 
 # Rich texts Telegram finds by itself in what is sent (mentions, hashtags, links, ...): only their text is sent again
@@ -41,7 +42,7 @@ WEB_PAGE_BLOCKS = (
     raw.types.PageBlockChannel, raw.types.PageBlockRelatedArticles
 )
 
-# Buttons that only bots can send: user accounts send them disabled, with their text, as TDLib copies them
+# Buttons that act on behalf of the bot that sends them: they stay in copies only of a bot's own messages
 BOT_BUTTONS = (
     raw.types.InlineButtonTypeCallback, raw.types.InlineButtonTypeGame, raw.types.InlineButtonTypeBuy,
     raw.types.InlineButtonTypeSwitchInline, raw.types.InlineButtonTypeWebView
@@ -54,19 +55,21 @@ class RichMessageCopy:
 
     Blocks of web pages, which rich messages can't have, become dividers. Mentions, hashtags, links and other texts
     Telegram finds by itself are sent as plain text, which it finds again. A mentioned user who can't be reached is
-    left as text. Login buttons become links. User accounts, which can't send bot buttons, send them disabled.
+    left as text. As TDLib copies them, links, copy buttons and user profiles stay, login buttons become links and the
+    other buttons, which act on behalf of the bot that sent them (callbacks, web apps, inline queries, games,
+    payments), are disabled: a bot copying its own message keeps them all.
 
     Parameters:
         rich_message (:obj:`~pyrogram.raw.types.RichMessage`):
             The full rich message, as Telegram sent it.
 
-        is_bot (``bool``):
-            True, if the message is sent by a bot, which can send any button.
+        keeps_bot_buttons (``bool``):
+            True, if a bot copies its own message, whose buttons it made.
     """
 
-    def __init__(self, rich_message: "raw.types.RichMessage", is_bot: bool):
+    def __init__(self, rich_message: "raw.types.RichMessage", keeps_bot_buttons: bool):
         self.rich_message = rich_message
-        self.is_bot = is_bot
+        self.keeps_bot_buttons = keeps_bot_buttons
 
     async def write(
         self,
@@ -74,7 +77,9 @@ class RichMessageCopy:
         chat_id: Union[int, str] = None,
         business_connection_id: str = None
     ) -> "raw.types.InputRichMessage":
-        writer = RichMessageCopyWriter(client, self.rich_message, self.is_bot)
+        # The users the session doesn't know are asked for all at once, as for the mentions of other messages
+        reachable = await get_reachable_users(client, mentioned_user_ids(self.rich_message.blocks))
+        writer = RichMessageCopyWriter(client, self.rich_message, self.keeps_bot_buttons, reachable)
         blocks = [await writer.block(block) for block in self.rich_message.blocks]
 
         return raw.types.InputRichMessage(
@@ -82,22 +87,52 @@ class RichMessageCopy:
             rtl=self.rich_message.rtl or None,
             photos=writer.photos or None,
             documents=writer.documents or None,
-            users=writer.users or None
+            users=list(writer.users.values()) or None
         )
+
+
+def mentioned_user_ids(value) -> Set[int]:
+    """The users mentioned in blocks or rich texts, or whose profile their buttons open."""
+    found = set()
+    stack = [value]
+
+    while stack:
+        item = stack.pop()
+
+        if isinstance(item, list):
+            stack.extend(item)
+        elif isinstance(item, TLObject):
+            if isinstance(item, (raw.types.TextMentionName, raw.types.InlineButtonTypeUserProfile)):
+                found.add(item.user_id)
+
+            stack.extend(
+                getattr(item, slot) for slot in item.__slots__
+                if isinstance(getattr(item, slot, None), (TLObject, list))
+            )
+
+    return found
 
 
 class RichMessageCopyWriter:
     """Writes the blocks of a received rich message as blocks to send, collecting the photos, documents and users they
     refer to. Not a public type: :class:`RichMessageCopy` uses it."""
 
-    def __init__(self, client: "pyrogram.Client", rich_message: "raw.types.RichMessage", is_bot: bool):
+    def __init__(
+        self,
+        client: "pyrogram.Client",
+        rich_message: "raw.types.RichMessage",
+        keeps_bot_buttons: bool,
+        reachable: Set[int] = frozenset()
+    ):
         self.client = client
-        self.is_bot = is_bot
+        self.keeps_bot_buttons = keeps_bot_buttons
+        self.reachable = reachable
         self.all_photos = {p.id: p for p in rich_message.photos if isinstance(p, raw.types.Photo)}
         self.all_documents = {d.id: d for d in rich_message.documents if isinstance(d, raw.types.Document)}
         self.photos: List["raw.types.InputPhoto"] = []
         self.documents: List["raw.types.InputDocument"] = []
-        self.users: List["raw.base.InputUser"] = []
+        # The mentioned users sent along, by id
+        self.users: Dict[int, "raw.base.InputUser"] = {}
         self.user_ids: Dict[int, Optional["raw.base.InputUser"]] = {}
 
     def add_photo(self, photo_id: int) -> bool:
@@ -127,12 +162,15 @@ class RichMessageCopyWriter:
         return True
 
     async def input_user(self, user_id: int) -> Optional["raw.base.InputUser"]:
-        """The user, or None if this account can't reach it."""
+        """The user, or None if this account can't reach it. Reachable users are known by the session already."""
         if user_id not in self.user_ids:
-            try:
-                self.user_ids[user_id] = get_input_user(await self.client.resolve_peer(user_id))
-            except (KeyError, ValueError, RPCError):
-                self.user_ids[user_id] = None
+            self.user_ids[user_id] = None
+
+            if user_id in self.reachable:
+                try:
+                    self.user_ids[user_id] = get_input_user(await self.client.resolve_peer(user_id))
+                except (KeyError, ValueError):
+                    pass
 
         return self.user_ids[user_id]
 
@@ -156,8 +194,7 @@ class RichMessageCopyWriter:
             if user is None:
                 return inner
 
-            if all(u.write() != user.write() for u in self.users):
-                self.users.append(user)
+            self.users[text.user_id] = user
 
             return raw.types.TextMentionName(text=inner, user_id=text.user_id)
 
@@ -193,7 +230,7 @@ class RichMessageCopyWriter:
 
     async def button_type(self, button_type: "raw.base.InlineButtonType") -> "raw.base.InlineButtonType":
         if isinstance(button_type, raw.types.InlineButtonTypeUrlAuth):
-            if not self.is_bot:
+            if not self.keeps_bot_buttons:
                 return raw.types.InlineButtonTypeUrl(url=button_type.url)
 
             # Without a bot, Telegram uses the one sending it
@@ -207,7 +244,7 @@ class RichMessageCopyWriter:
 
             return raw.types.InputInlineButtonTypeUserProfile(user_id=user)
 
-        if not self.is_bot and isinstance(button_type, BOT_BUTTONS):
+        if not self.keeps_bot_buttons and isinstance(button_type, BOT_BUTTONS):
             return raw.types.InlineButtonTypeDisabled()
 
         return button_type

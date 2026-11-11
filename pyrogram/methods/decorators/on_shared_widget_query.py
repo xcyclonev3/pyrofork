@@ -44,7 +44,7 @@ class OnSharedWidgetQuery:
             .. code-block:: python
 
                 @app.on_shared_widget_query()
-                async def handle(shared_widget_query):
+                async def handle(client, shared_widget_query):
                     await shared_widget_query.answer("received")
         """
 

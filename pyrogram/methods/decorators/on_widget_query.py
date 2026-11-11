@@ -44,7 +44,7 @@ class OnWidgetQuery:
             .. code-block:: python
 
                 @app.on_widget_query()
-                async def handle(widget_query):
+                async def handle(client, widget_query):
                     await widget_query.answer("received")
         """
 

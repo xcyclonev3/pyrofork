@@ -21,7 +21,7 @@ from typing import Dict, Iterable, List, Optional, Union
 
 import pyrogram
 from pyrogram import types, raw, utils
-from pyrogram.errors import BadRequest, Forbidden
+from pyrogram.errors import BadRequest, Forbidden, NotAcceptable
 
 
 def folder_peer_id(client: "pyrogram.Client", peer: "raw.base.InputPeer") -> Optional[int]:
@@ -55,7 +55,7 @@ async def read_peer_dialogs(
                 peers=[raw.types.InputDialogPeer(peer=peer) for peer in peers]
             )
         )
-    except (BadRequest, Forbidden):
+    except (BadRequest, Forbidden, NotAcceptable):
         if len(peers) > 1:
             middle = len(peers) // 2
             await read_peer_dialogs(client, peers[:middle], users, chats)

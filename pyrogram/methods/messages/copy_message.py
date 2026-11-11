@@ -126,8 +126,9 @@ class CopyMessage:
                 instructions to remove reply keyboard or to force a reply from the user.
                 If not specified, the original reply markup is kept, as all the content of the message.
                 Pass None to remove the reply markup.
-                Bots copying a message they didn't send also copy its callback buttons, whose data then comes
-                back to them: handle it as untrusted input, or pass None.
+                Of a message this account didn't send (or that wasn't sent via this bot), only the buttons that
+                don't act on behalf of the bot that sent it are kept: links, copy buttons and user profiles, and
+                login buttons as links. Callbacks, web apps, inline queries, games and payments are disabled.
 
         Returns:
             :obj:`~pyrogram.types.Message`: On success, the copied message is returned.

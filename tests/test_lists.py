@@ -123,16 +123,18 @@ def test_a_last_dialog_without_its_top_message_does_not_stop_the_list():
         messages=[message(raw.types.PeerChat(chat_id=300), 30, 900)],
         chats=[group(300)], users=[]
     )
-    telegram = Telegram(first, second)
+    empty = raw.types.messages.DialogsSlice(count=101, dialogs=[], messages=[], chats=[], users=[])
+    telegram = Telegram(first, second, empty)
 
     dialogs = all_dialogs(telegram)
 
     assert [d.chat.id for d in dialogs] == [*range(1, 101), -300]
     assert dialogs[99].top_message is None and dialogs[98].top_message.id == 99
-    # The next page starts after the last dialog that had its message
+    # The next page starts after the last dialog that had its message, without the pinned dialogs again
     request = telegram.requests[1]
     assert (request.offset_date, request.offset_id) == (2000 - 99, 99)
     assert request.offset_peer == raw.types.InputPeerUser(user_id=99, access_hash=990)
+    assert not telegram.requests[0].exclude_pinned and request.exclude_pinned
 
 
 @pytest.mark.parametrize("users", [[], [raw.types.UserEmpty(id=2)]], ids=["missing", "empty"])
@@ -174,17 +176,20 @@ def test_a_top_message_that_cannot_be_read_leaves_the_dialog_without_it(monkeypa
     assert [(d.chat.id, d.top_message and d.top_message.id) for d in dialogs] == [(1, 10), (2, None)]
 
 
-def test_a_short_page_ends_the_list_without_another_request():
-    page = raw.types.messages.DialogsSlice(
-        count=500,
-        dialogs=[dialog(raw.types.PeerUser(user_id=1), 10)],
-        messages=[message(raw.types.PeerUser(user_id=1), 10, 1000)],
-        chats=[], users=[user(1)]
-    )
-    telegram = Telegram(page)
+def test_a_short_page_does_not_end_the_list_but_an_empty_one_does():
+    # Telegram can send fewer dialogs than asked for before the end: as TDLib, only an empty page ends the list
+    def page(*user_ids):
+        return raw.types.messages.DialogsSlice(
+            count=500,
+            dialogs=[dialog(raw.types.PeerUser(user_id=i), i) for i in user_ids],
+            messages=[message(raw.types.PeerUser(user_id=i), i, 2000 - i) for i in user_ids],
+            chats=[], users=[user(i) for i in user_ids]
+        )
 
-    assert [d.chat.id for d in all_dialogs(telegram)] == [1]
-    assert len(telegram.requests) == 1
+    telegram = Telegram(page(1), page(2), page())
+
+    assert [d.chat.id for d in all_dialogs(telegram)] == [1, 2]
+    assert len(telegram.requests) == 3
 
 
 def test_dialogs_that_come_again_are_given_once_and_the_same_page_ends_the_list():
@@ -483,3 +488,18 @@ def test_new_members_that_did_not_come_along_are_left_out():
     message = asyncio.run(types.Message._parse(client, service, {1: wire(user(1))}, {3: wire(group(3))}, replies=0))
 
     assert [u.id for u in message.new_chat_members] == [1]
+
+
+def test_the_offset_of_a_topic_without_its_last_message_has_no_message_id():
+    first = topics_page([topic(i, i * 10, date=i) for i in range(2, 102)], messages=[])
+    telegram = Telegram(first, topics_page([]))
+
+    async def scenario(client):
+        await client.fetch_peers([channel(5)])
+        return [t async for t in client.get_forum_topics(utils.get_channel_id(5))]
+
+    run(telegram, scenario)
+
+    request = telegram.requests[1]
+    # As TDLib: the creation date, and no message id, when the last message didn't come along
+    assert (request.offset_date, request.offset_id, request.offset_topic) == (101, 0, 101)

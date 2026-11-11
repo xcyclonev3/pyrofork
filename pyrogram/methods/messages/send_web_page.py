@@ -71,6 +71,7 @@ class SendWebPage:
             url (``str``, *optional*):
                 Link that will be previewed.
                 If url not specified, the first URL found in the text will be used.
+                If Telegram can't make the preview, the text is sent without it.
 
             parse_mode (:obj:`~pyrogram.enums.ParseMode`, *optional*):
                 By default, texts are parsed using both Markdown and HTML styles.
@@ -179,7 +180,9 @@ class SendWebPage:
         media = raw.types.InputMediaWebPage(
             url=url,
             force_large_media=large_media or None,
-            force_small_media=large_media is False or None
+            force_small_media=large_media is False or None,
+            # As in TDLib and the Bot API, a text is sent without the preview if Telegram can't make it
+            optional=bool(message) or None
         )
         rpc = raw.functions.messages.SendMedia(
             peer=await self.resolve_peer(chat_id),
