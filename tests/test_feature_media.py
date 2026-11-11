@@ -26,7 +26,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from pyrogram import Client, enums, raw, types, utils
+from pyrogram import Client, enums, errors, raw, types, utils
 from pyrogram.errors import BroadcastPublicVotersForbidden, FloodWait, PeerIdInvalid, UserIdInvalid
 from pyrogram.file_id import FileId, FileType, ThumbnailSource
 from tests.test_layer_roundtrip import offline_client, call, roundtrip, empty_updates, PEERS, RAW_CHANNEL
@@ -1728,3 +1728,115 @@ def test_a_photo_with_only_previews_is_not_a_photo_and_does_not_stop_its_message
         media=raw.types.MessageMediaPhoto(photo=photo)
     ), users=[raw.types.User(id=7, access_hash=2, first_name="A")])
     assert message.id == 1 and message.photo is None
+
+
+def link_preview(url, **flags):
+    return raw.types.MessageMediaWebPage(
+        webpage=raw.types.WebPage(id=1, url=url, display_url=url, hash=0), **flags
+    )
+
+
+def test_copy_sends_the_preview_of_the_first_address_as_a_text_message():
+    request = copy_media(link_preview("https://example.com"), "see https://example.com")
+
+    assert isinstance(request, raw.functions.messages.SendMessage) and not request.no_webpage
+
+
+@pytest.mark.parametrize("flags, large, small", [
+    ({"force_large_media": True}, True, False),
+    ({"force_small_media": True}, False, True),
+], ids=["large", "small"])
+def test_copy_keeps_the_size_of_the_link_preview(flags, large, small):
+    bold = raw.types.MessageEntityBold(offset=0, length=3)
+
+    request = copy_media(link_preview("https://example.com", **flags), "see https://example.com", [bold],
+                         reply_to_message_id=3, quote_text="**q**")
+
+    assert isinstance(request, raw.functions.messages.SendMedia)
+    assert isinstance(request.media, raw.types.InputMediaWebPage) and request.media.url == "https://example.com"
+    assert (bool(request.media.force_large_media), bool(request.media.force_small_media)) == (large, small)
+    assert request.message == "see https://example.com" and written(request.entities) == [bold.write()]
+    # The text isn't parsed again, the quote is
+    assert request.reply_to.quote_text == "q"
+
+
+def test_copy_keeps_the_link_preview_of_another_address():
+    request = copy_media(link_preview("https://other.org"), "**see** https://example.com")
+
+    assert isinstance(request, raw.functions.messages.SendMedia) and request.media.url == "https://other.org"
+    assert request.message == "**see** https://example.com" and not request.entities
+
+
+def test_send_web_page_lets_telegram_choose_the_size_unless_told():
+    client = offline_client(PEERS, lambda q: empty_updates())
+
+    call(lambda: client.send_web_page(7, "https://example.com"))
+    call(lambda: client.send_web_page(7, "https://example.com", large_media=False))
+    call(lambda: client.send_web_page(7, "https://example.com", large_media=True))
+
+    sizes = [(bool(r.media.force_large_media), bool(r.media.force_small_media)) for r in client.sent]
+    assert sizes == [(False, False), (False, True), (True, False)]
+
+
+def test_send_web_page_previews_the_text_link_or_the_first_address():
+    client = offline_client(PEERS, lambda q: empty_updates())
+    link = types.MessageEntity(type=enums.MessageEntityType.TEXT_LINK, offset=0, length=4, url="https://link.org")
+
+    # Entities used to fail with TypeError: isinstance() with an enum member
+    call(lambda: client.send_web_page(7, text="here https://example.com", entities=[link]))
+    call(lambda: client.send_web_page(7, text="see https://example.com and https://other.org"))
+
+    assert [r.media.url for r in client.sent] == ["https://link.org", "https://example.com"]
+
+
+def test_copy_of_a_dice_rolls_the_same_emoji_again():
+    request = copy_media(raw.types.MessageMediaDice(value=3, emoticon="🎯"), markup=KEYBOARD, disable_notification=True)
+
+    assert isinstance(request.media, raw.types.InputMediaDice) and request.media.emoticon == "🎯"
+    assert request.silent and request.reply_markup
+
+
+def test_copy_of_a_checklist():
+    media = raw.types.MessageMediaToDo(todo=raw.types.TodoList(
+        title=raw.types.TextWithEntities(text="**title**", entities=[]),
+        list=[raw.types.TodoItem(id=7, title=raw.types.TextWithEntities(
+            text="task", entities=[raw.types.MessageEntityItalic(offset=0, length=4)]
+        ))],
+        others_can_append=True
+    ))
+
+    request = copy_media(media, markup=KEYBOARD, reply_to_message_id=3, schedule_date=utils.timestamp_to_datetime(9))
+
+    todo = request.media.todo
+    assert isinstance(request.media, raw.types.InputMediaTodo) and todo.title.text == "**title**"
+    assert todo.others_can_append and not todo.others_can_complete
+    assert [(i.title.text, written(i.title.entities)) for i in todo.list] == [
+        ("task", [raw.types.MessageEntityItalic(offset=0, length=4).write()])
+    ]
+    assert request.reply_markup and request.reply_to.reply_to_msg_id == 3 and request.schedule_date == 9
+
+
+def test_copy_of_a_story_message_sends_the_story():
+    request = copy_media(raw.types.MessageMediaStory(peer=raw.types.PeerUser(user_id=7), id=5), markup=KEYBOARD)
+
+    assert isinstance(request, raw.functions.messages.SendMedia)
+    assert isinstance(request.media, raw.types.InputMediaStory) and request.media.id == 5
+    assert request.media.peer == PEERS[7] and request.reply_markup
+
+
+@pytest.mark.parametrize("is_bot", [True, False], ids=["bot", "user"])
+def test_a_story_message_is_kept_when_its_story_cannot_be_read(is_bot):
+    def respond(query):
+        # The story is gone: a user account can't read it
+        raise errors.StoryIdInvalid()
+
+    client = offline_client(PEERS, respond)
+    client.me = types.User(id=999, is_bot=is_bot)
+
+    message = asyncio.run(parse_message(client, 1, raw.types.MessageMediaStory(peer=raw.types.PeerUser(user_id=7), id=5),
+                                        "", None, False))
+
+    # The owner came with the message: nothing else is asked for by bots
+    assert isinstance(message.story, types.MessageStory) and message.story.story_id == 5
+    assert message.story.from_user.id == 7
+    assert len(client.sent) == (0 if is_bot else 1)

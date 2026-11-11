@@ -34,6 +34,18 @@ from ..update import Update
 log = logging.getLogger(__name__)
 
 
+def web_page_large_media(preview: "types.WebPagePreview") -> Optional[bool]:
+    """The size of the media of a link preview as send_web_page takes it: True if large, False if small, None if
+    chosen by Telegram."""
+    if preview.force_large_media:
+        return True
+
+    if preview.force_small_media:
+        return False
+
+    return None
+
+
 class Str(str):
     def __init__(self, *args):
         super().__init__()
@@ -1311,7 +1323,7 @@ class Message(Object, Update):
                     giveaway_result = await types.GiveawayResult._parse(client, message.media, users=users, chats=chats)
                     media_type = enums.MessageMediaType.GIVEAWAY_RESULT
                 elif isinstance(media, raw.types.MessageMediaStory):
-                    story = await types.MessageStory._parse(client, media)
+                    story = await types.MessageStory._parse(client, media, users, chats)
                     media_type = enums.MessageMediaType.STORY
                 elif isinstance(media, raw.types.MessageMediaDocument):
                     doc = media.document
@@ -5132,11 +5144,32 @@ class Message(Object, Update):
             log.warning("Users cannot send messages with Game media type. chat_id: %s, message_id: %s",
                         self.chat.id, self.id)
         elif self.text:
+            entities = await utils.reachable_entities(self._client, self.entities)
+            preview = self.web_page_preview
+            preview_url = getattr(getattr(preview, "webpage", None), "url", None)
+
+            # send_message can only show the preview of the first address of the text, in the size Telegram
+            # chooses: the preview of another address, or of a size chosen by the sender, needs send_web_page
+            if preview_url and (
+                preview.force_large_media
+                or preview.force_small_media
+                or preview_url != utils.get_first_url(self.text)
+            ):
+                return await self._client.send_web_page(
+                    chat_id,
+                    url=preview_url,
+                    text=self.text,
+                    entities=entities,
+                    large_media=web_page_large_media(preview),
+                    invert_media=invert_media,
+                    **dict(send_options, parse_mode=enums.ParseMode.DISABLED, quote_parse_mode=quote_parse_mode)
+                )
+
             return await self._client.send_message(
                 chat_id,
                 text=self.text,
-                entities=await utils.reachable_entities(self._client, self.entities),
-                disable_web_page_preview=not self.web_page_preview,
+                entities=entities,
+                disable_web_page_preview=not preview,
                 invert_media=invert_media,
                 **dict(send_options, parse_mode=enums.ParseMode.DISABLED, quote_parse_mode=quote_parse_mode)
             )
@@ -5253,10 +5286,31 @@ class Message(Object, Update):
                 return await self._client.send_web_page(
                     chat_id,
                     url=self.web_page_preview.webpage.url,
-                    large_media=self.web_page_preview.force_large_media,
+                    large_media=web_page_large_media(self.web_page_preview),
                     invert_media=invert_media,
                     **send_options
                 )
+            elif self.dice:
+                # Telegram rolls it again: only the emoji can be the same
+                return await self._client.send_dice(chat_id, emoji=self.dice.emoji, **send_options)
+            elif self.todo:
+                return await self._client.send_todo(
+                    chat_id,
+                    title=self.todo.title,
+                    entities=await utils.reachable_entities(self._client, self.todo.entities),
+                    tasks=[
+                        types.InputTodoTask(
+                            title=task.title,
+                            entities=await utils.reachable_entities(self._client, task.entities)
+                        )
+                        for task in self.todo.tasks or []
+                    ],
+                    can_append=self.todo.can_append,
+                    can_complete=self.todo.can_complete,
+                    **dict(send_options, parse_mode=enums.ParseMode.DISABLED, quote_parse_mode=quote_parse_mode)
+                )
+            elif self.story:
+                return await self._copy_story(chat_id, **send_options)
             else:
                 raise ValueError("Unknown media type")
 
@@ -5317,6 +5371,68 @@ class Message(Object, Update):
                 break
 
         return await self._forward_rich_message(chat_id, parse_mode=parse_mode, **send_options)
+
+    async def _copy_story(
+        self,
+        chat_id: Union[int, str],
+        *,
+        parse_mode: Optional["enums.ParseMode"],
+        disable_notification: bool = None,
+        message_thread_id: int = None,
+        reply_to_message_id: int = None,
+        reply_to_chat_id: int = None,
+        quote_text: str = None,
+        quote_entities: List["types.MessageEntity"] = None,
+        schedule_date: datetime = None,
+        protect_content: bool = None,
+        allow_paid_broadcast: bool = None,
+        reply_markup=None
+    ) -> "types.Message":
+        """Send the story of this message as the media of a new message."""
+        client = self._client
+        story = self.story
+
+        # A MessageStory (bots), or the whole Story (user accounts)
+        if isinstance(story, types.MessageStory):
+            owner, story_id = story.sender_chat or story.from_user, story.story_id
+        else:
+            owner, story_id = story.chat or story.sender_chat or story.from_user, story.id
+
+        if owner is None:
+            raise ValueError("The story of this message has no known owner")
+
+        r = await client.invoke(
+            raw.functions.messages.SendMedia(
+                peer=await client.resolve_peer(chat_id),
+                media=raw.types.InputMediaStory(peer=await client.resolve_peer(owner.id), id=story_id),
+                message="",
+                random_id=client.rnd_id(),
+                silent=disable_notification or None,
+                reply_to=await utils.get_reply_to(
+                    client=client,
+                    chat_id=chat_id,
+                    reply_to_message_id=reply_to_message_id,
+                    message_thread_id=message_thread_id,
+                    reply_to_chat_id=reply_to_chat_id,
+                    quote_text=quote_text,
+                    quote_entities=quote_entities,
+                    parse_mode=parse_mode
+                ),
+                schedule_date=utils.datetime_to_timestamp(schedule_date),
+                noforwards=protect_content,
+                allow_paid_floodskip=allow_paid_broadcast,
+                reply_markup=await reply_markup.write(client) if reply_markup else None
+            )
+        )
+
+        for update in r.updates:
+            if isinstance(update, (raw.types.UpdateNewMessage,
+                                   raw.types.UpdateNewChannelMessage,
+                                   raw.types.UpdateNewScheduledMessage)):
+                return await types.Message._parse(
+                    client, update.message, {i.id: i for i in r.users}, {i.id: i for i in r.chats},
+                    is_scheduled=isinstance(update, raw.types.UpdateNewScheduledMessage)
+                )
 
     async def _read_rich_message(self) -> Optional["raw.types.RichMessage"]:
         """The full rich message of this message as Telegram has it now, or None if it can't be read."""

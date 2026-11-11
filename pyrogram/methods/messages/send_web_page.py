@@ -51,7 +51,8 @@ class SendWebPage:
             "types.ReplyKeyboardMarkup",
             "types.ReplyKeyboardRemove",
             "types.ForceReply"
-        ] = None
+        ] = None,
+        quote_parse_mode: Optional["enums.ParseMode"] = None
     ) -> "types.Message":
         """Send Web Page Preview.
 
@@ -79,7 +80,8 @@ class SendWebPage:
                 List of special entities that appear in message text, which can be specified instead of *parse_mode*.
 
             large_media (``bool``, *optional*):
-                Make web page preview image larger.
+                Pass True to make the media of the preview larger, False to make it smaller.
+                By default, Telegram chooses its size.
 
             invert_media (``bool``, *optional*):
                 Move web page preview to above the message.
@@ -136,6 +138,9 @@ class SendWebPage:
                 Additional interface options. An object for an inline keyboard, custom reply keyboard,
                 instructions to remove reply keyboard or to force a reply from the user.
 
+            quote_parse_mode (:obj:`~pyrogram.enums.ParseMode`, *optional*):
+                How to parse *quote_text*, if it isn't like *parse_mode*.
+
         Returns:
             :obj:`~pyrogram.types.Message`: On success, the sent message is returned.
             Its topic isn't read, so *topic* isn't set, only *message_thread_id* and *is_topic_message*.
@@ -149,14 +154,11 @@ class SendWebPage:
 
         message, entities = (await utils.parse_text_entities(self, text, parse_mode, entities)).values()
         if not url:
-            if entities:
-                for entity in entities:
-                    if isinstance(entity, enums.MessageEntityType.URL):
-                        url = entity.url
-                        break
+            # A text link first, as its address isn't in the text, otherwise the first address of the text
+            url = next((e.url for e in entities or [] if isinstance(e, raw.types.MessageEntityTextUrl)), None)
 
-                if not url:
-                    url = utils.get_first_url(message)
+            if not url:
+                url = utils.get_first_url(message)
 
         if not url:
             raise ValueError("URL not specified")
@@ -171,13 +173,13 @@ class SendWebPage:
             reply_to_monoforum_id=reply_to_monoforum_id,
             quote_text=quote_text,
             quote_entities=quote_entities,
-            parse_mode=parse_mode
+            parse_mode=parse_mode if quote_parse_mode is None else quote_parse_mode
         )
 
         media = raw.types.InputMediaWebPage(
             url=url,
-            force_large_media=large_media,
-            force_small_media=not large_media
+            force_large_media=large_media or None,
+            force_small_media=large_media is False or None
         )
         rpc = raw.functions.messages.SendMedia(
             peer=await self.resolve_peer(chat_id),
