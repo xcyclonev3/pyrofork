@@ -16,6 +16,7 @@
 #  You should have received a copy of the GNU Lesser General Public License
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
+from .accepted_gift_types import AcceptedGiftTypes
 from .business_connected_bot import BusinessConnectedBot
 from .pre_checkout_query import PreCheckoutQuery
 from .shipping_address import ShippingAddress
@@ -23,6 +24,7 @@ from .shipping_option import ShippingOption
 from .shipping_query import ShippingQuery
 
 __all__ = [
+    "AcceptedGiftTypes",
     "PreCheckoutQuery",
     "ShippingAddress",
     "ShippingOption",

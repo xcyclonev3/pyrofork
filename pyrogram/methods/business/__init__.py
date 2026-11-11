@@ -20,10 +20,18 @@
 from .answer_pre_checkout_query import AnswerPreCheckoutQuery
 from .answer_shipping_query import AnswerShippingQuery
 from .confirm_business_connected_bot import ConfirmBusinessConnectedBot
+from .delete_business_account_gift import DeleteBusinessAccountGift
 from .delete_business_messages import DeleteBusinessMessages
 from .get_business_connection import GetBusinessConnection
 from .get_business_account_gifts import GetBusinessAccountGifts
 from .get_business_account_star_balance import GetBusinessAccountStarBalance
+from .read_business_message import ReadBusinessMessage
+from .remove_business_account_profile_photo import RemoveBusinessAccountProfilePhoto
+from .set_business_account_bio import SetBusinessAccountBio
+from .set_business_account_gift_settings import SetBusinessAccountGiftSettings
+from .set_business_account_name import SetBusinessAccountName
+from .set_business_account_profile_photo import SetBusinessAccountProfilePhoto
+from .set_business_account_username import SetBusinessAccountUsername
 from .transfer_business_account_stars import TransferBusinessAccountStars
 
 
@@ -36,5 +44,13 @@ class TelegramBusiness(
     GetBusinessAccountStarBalance,
     TransferBusinessAccountStars,
     ConfirmBusinessConnectedBot,
+    ReadBusinessMessage,
+    SetBusinessAccountName,
+    SetBusinessAccountUsername,
+    SetBusinessAccountBio,
+    SetBusinessAccountProfilePhoto,
+    RemoveBusinessAccountProfilePhoto,
+    SetBusinessAccountGiftSettings,
+    DeleteBusinessAccountGift,
 ):
     pass
