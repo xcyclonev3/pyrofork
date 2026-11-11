@@ -20,6 +20,10 @@
   - [Constructor](#constructor-3)
   - [Details](#details-3)
   - [Parameters](#parameters-3)
+- [BotWidgetQueryAnswer](#botwidgetqueryanswer)
+  - [Constructor](#constructor-4)
+  - [Details](#details-4)
+  - [Parameters](#parameters-4)
 
 ## BotApp
 
@@ -44,7 +48,7 @@ Constructor of [`BotApp`](../base/messages-b.md#botapp).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EB50ADF5`
 
 ### Parameters
@@ -91,7 +95,7 @@ Constructor of [`BotCallbackAnswer`](../base/messages-b.md#botcallbackanswer).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `36585EA4`
 
 ### Parameters
@@ -140,7 +144,7 @@ Constructor of [`BotPreparedInlineMessage`](../base/messages-b.md#botpreparedinl
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8ECF0511`
 
 ### Parameters
@@ -183,7 +187,7 @@ Constructor of [`BotResults`](../base/messages-b.md#botresults).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E021F2F6`
 
 ### Parameters
@@ -210,6 +214,36 @@ Constructor of [`BotResults`](../base/messages-b.md#botresults).
   N/A
 
 - **`switch_webview`** ([`InlineBotWebView`](../base/root-i.md#inlinebotwebview), *optional*)
+  N/A
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## BotWidgetQueryAnswer
+
+**Qualified name:** `pyrogram.raw.types.messages.BotWidgetQueryAnswer`  
+**Constructor ID:** `0x95b73023`
+
+### Constructor
+
+```python
+def __init__(*, result: Optional[str] = None) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`BotWidgetQueryAnswer`](../base/messages-b.md#botwidgetqueryanswer).
+
+### Details
+
+- Layer: `233`
+- ID: `95B73023`
+
+### Parameters
+
+- **`result`** (`str`, *optional*)
   N/A
 
 Functions:

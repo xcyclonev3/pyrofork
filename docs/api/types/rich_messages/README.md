@@ -73,6 +73,8 @@
 - [PageBlockVideo](PageBlockVideo.md)
 - [PageBlockVoiceNote](PageBlockVoiceNote.md)
 - [RichMessage](RichMessage.md)
+- [RichMessageCopy](RichMessageCopy.md)
+- [RichMessageCopyWriter](RichMessageCopyWriter.md)
 - [RichMessageParseContext](RichMessageParseContext.md)
 - [RichMessageSource](RichMessageSource.md)
 - [RichMessageSourceBlocks](RichMessageSourceBlocks.md)

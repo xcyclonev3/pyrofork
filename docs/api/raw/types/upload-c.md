@@ -19,7 +19,7 @@ Constructor of [`CdnFile`](../base/upload-c.md#cdnfile).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A99FCA4F`
 
 ### Parameters
@@ -49,7 +49,7 @@ Constructor of [`CdnFile`](../base/upload-c.md#cdnfile).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EEA8E46E`
 
 ### Parameters

@@ -19,7 +19,7 @@ Constructor of [`SuggestedShortName`](../base/stickers-s.md#suggestedshortname).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `85FEA03F`
 
 ### Parameters

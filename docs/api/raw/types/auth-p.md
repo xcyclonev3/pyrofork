@@ -19,7 +19,7 @@ Constructor of [`PasskeyLoginOptions`](../base/auth-p.md#passkeyloginoptions).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E2037789`
 
 ### Parameters
@@ -49,7 +49,7 @@ Constructor of [`PasswordRecovery`](../base/auth-p.md#passwordrecovery).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `137948A5`
 
 ### Parameters

@@ -29,7 +29,7 @@ Constructor of [`Status`](../base/smsjobs-s.md#status).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2AEE9191`
 
 ### Parameters

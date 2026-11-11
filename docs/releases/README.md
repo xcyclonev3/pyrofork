@@ -1,5 +1,47 @@
 # Release Notes
 
+## Pyrofork 2.3.71+layer233
+
+This release updates Pyrogram to Telegram API Layer 233 and covers the methods of Bot API 10.4. Compared with 2.3.70
+(Layer 230), it adds 42 methods, 24 types, and 2 update handlers.
+
+### Highlights
+
+- Widgets: sending them, their data and the queries they send to bots (`on_widget_query`, `on_shared_widget_query`).
+- All the sticker methods of the Bot API, from uploading a file to deleting a set.
+- Business accounts: reading messages, name, username, bio, profile photo, gift settings, and deleting gifts.
+- Verification of users and chats, user emoji statuses, prepared inline messages, chat boosts, and Premium gifts.
+- Live locations, checklists, and suggested posts can be edited; live locations are read.
+- Share themes and TON wallet cards of chats.
+- Rich messages are copied with their buttons and reply markup; dice, checklists, and stories can be copied.
+
+### Fixes
+
+- Lists read page by page (`get_dialogs`, `search_global`, `search_global_hashtag_messages`, `get_forum_topics`,
+  `get_folders`) no longer fail on a dialog without its top message or chat, an empty message, a deleted topic,
+  Saved Messages in a folder, or a chat that can't be opened anymore.
+- Vectors of small objects at the end of an answer are no longer read as numbers.
+- Updates and messages are no longer lost for users Telegram doesn't send along, or for a story that can't be read.
+- Business methods that always failed (`delete_business_messages`, `get_business_account_star_balance`,
+  `get_business_account_gifts`, `transfer_business_account_stars`, `get_business_connection`, and pinning through a
+  business connection) work, and their queries go to the data center of the connection.
+- `send_location` with a fractional accuracy, `send_gift` with a plain text, and `send_web_page` with entities no longer
+  fail.
+
+### Upgrade notes
+
+No public method, parameter, attribute, or enum was removed or renamed. A few behaviors changed:
+
+- `copy_message` keeps the reply markup of the original message unless another one, or None, is given.
+- Rich messages are copied by sending their blocks again rather than as forwards without their author.
+- Copies of messages the account didn't send keep only buttons that don't act on behalf of the copying bot: links,
+  copy buttons, user profiles, and login buttons as links. Other buttons are disabled.
+- `send_web_page` lets Telegram choose the size of the preview unless `large_media` is given, and sends a text without
+  the preview if Telegram can't make it.
+- `get_dialogs` leaves out dialogs whose chat Telegram doesn't send.
+- Users and chats missing from an answer are known by id only instead of raising KeyError.
+- Queries through a business connection go to the data center of the connection, as in TDLib.
+
 ## Pyrofork 2.3.70+layer230
 
 This repository updates Pyrogram to Telegram API Layer 230. Compared with 2.3.69 (Layer 220), the update adds 139

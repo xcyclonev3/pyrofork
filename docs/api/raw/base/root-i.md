@@ -69,7 +69,9 @@
 - [`InputStorePaymentPurpose`](#inputstorepaymentpurpose)
 - [`InputTheme`](#inputtheme)
 - [`InputThemeSettings`](#inputthemesettings)
+- [`InputTonConnectOauthSession`](#inputtonconnectoauthsession)
 - [`InputUser`](#inputuser)
+- [`InputWalletCardSticker`](#inputwalletcardsticker)
 - [`InputWalletReplacement`](#inputwalletreplacement)
 - [`InputWallPaper`](#inputwallpaper)
 - [`InputWebDocument`](#inputwebdocument)
@@ -226,7 +228,7 @@ def __init__(): ...
 Telegram API base type.
 
 Constructors:
-    This base type has 9 constructors available.
+    This base type has 11 constructors available.
 
 ---
 
@@ -705,7 +707,7 @@ def __init__(): ...
 Telegram API base type.
 
 Constructors:
-    This base type has 20 constructors available.
+    This base type has 22 constructors available.
 
 ---
 
@@ -1185,6 +1187,23 @@ Constructors:
 
 ---
 
+## InputTonConnectOauthSession
+
+**Qualified name:** `pyrogram.raw.base.InputTonConnectOauthSession`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+---
+
 ## InputUser
 
 **Qualified name:** `pyrogram.raw.base.InputUser`
@@ -1199,6 +1218,23 @@ Telegram API base type.
 
 Constructors:
     This base type has 4 constructors available.
+
+---
+
+## InputWalletCardSticker
+
+**Qualified name:** `pyrogram.raw.base.InputWalletCardSticker`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
 
 ---
 

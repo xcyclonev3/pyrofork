@@ -19,7 +19,7 @@ Constructor of [`ApiResponse`](../base/toncenter-a.md#apiresponse).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AC8DFE19`
 
 ### Parameters

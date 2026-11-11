@@ -24,7 +24,7 @@ Constructor of [`Blocked`](../base/contacts-b.md#blocked).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `ADE1591`
 
 ### Parameters
@@ -66,7 +66,7 @@ Constructor of [`Blocked`](../base/contacts-b.md#blocked).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E1664194`
 
 ### Parameters

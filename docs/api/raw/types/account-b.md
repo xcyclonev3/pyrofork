@@ -24,7 +24,7 @@ Constructor of [`BusinessChatLinks`](../base/account-b.md#businesschatlinks).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EC43A2D1`
 
 ### Parameters

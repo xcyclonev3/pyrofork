@@ -123,6 +123,9 @@ await message.copy(chat_id)
   instructions to remove reply keyboard or to force a reply from the user.
   If not specified, the original reply markup is kept.
   Pass None to remove the reply markup.
+  Of a message this account didn't send (or that wasn't sent via this bot), only the buttons that
+  don't act on behalf of the bot that sent it are kept: links, copy buttons and user profiles, and
+  login buttons as links. Callbacks, web apps, inline queries, games and payments are disabled.
 
 ### Returns
 

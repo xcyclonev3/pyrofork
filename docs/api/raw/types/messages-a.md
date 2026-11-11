@@ -38,7 +38,7 @@ Constructor of [`AffectedFoundMessages`](../base/messages-a.md#affectedfoundmess
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EF8D3E6C`
 
 ### Parameters
@@ -82,7 +82,7 @@ Constructor of [`AffectedHistory`](../base/messages-a.md#affectedhistory).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B45C69D1`
 
 ### Parameters
@@ -122,7 +122,7 @@ Constructor of [`AffectedMessages`](../base/messages-a.md#affectedmessages).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `84D19185`
 
 ### Parameters
@@ -159,7 +159,7 @@ Constructor of [`AllStickers`](../base/messages-a.md#allstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CDBBCEBB`
 
 ### Parameters
@@ -192,7 +192,7 @@ Constructor of [`AllStickers`](../base/messages-a.md#allstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E86602C3`
 
 ### Parameters
@@ -225,7 +225,7 @@ Constructor of [`ArchivedStickers`](../base/messages-a.md#archivedstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4FCBA9C8`
 
 ### Parameters
@@ -263,7 +263,7 @@ Constructor of [`AvailableEffects`](../base/messages-a.md#availableeffects).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BDDB616E`
 
 ### Parameters
@@ -299,7 +299,7 @@ Constructor of [`AvailableEffects`](../base/messages-a.md#availableeffects).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D1ED9A5B`
 
 ### Parameters
@@ -332,7 +332,7 @@ Constructor of [`AvailableReactions`](../base/messages-a.md#availablereactions).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `768E3AAD`
 
 ### Parameters
@@ -365,7 +365,7 @@ Constructor of [`AvailableReactions`](../base/messages-a.md#availablereactions).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9F071957`
 
 ### Parameters

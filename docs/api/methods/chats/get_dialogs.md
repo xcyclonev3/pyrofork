@@ -16,6 +16,9 @@ Get a user's dialogs sequentially.
 
 **Available to:** User accounts.
 
+A dialog whose chat Telegram doesn't send along is left out. *top_message* is None when the dialog has no
+message, or when its message can't be read.
+
 ### Parameters
 
 - **`limit`** (`int`, *optional*)

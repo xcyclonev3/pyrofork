@@ -2,6 +2,14 @@
 
 # send_todo()
 
+## Contents
+
+- [Signature](#signature)
+- [Documentation](#documentation)
+  - [Parameters](#parameters)
+  - [Returns](#returns)
+  - [Example](#example)
+
 **Qualified name:** `pyrogram.Client.send_todo`
 
 ## Signature
@@ -14,13 +22,28 @@ async def send_todo(
     entities: List['types.MessageEntity'] = None,
     can_append: bool = False,
     can_complete: bool = False,
-    parse_mode: Union[str, None] = None
-): ...
+    parse_mode: Optional['enums.ParseMode'] = None,
+    disable_notification: bool = None,
+    message_thread_id: int = None,
+    business_connection_id: str = None,
+    reply_to_message_id: int = None,
+    reply_to_chat_id: Union[int, str] = None,
+    quote_text: str = None,
+    quote_entities: List['types.MessageEntity'] = None,
+    schedule_date: datetime = None,
+    protect_content: bool = None,
+    allow_paid_broadcast: bool = None,
+    message_effect_id: int = None,
+    reply_markup: Union['types.InlineKeyboardMarkup', 'types.ReplyKeyboardMarkup', 'types.ReplyKeyboardRemove', 'types.ForceReply'] = None,
+    quote_parse_mode: Optional['enums.ParseMode'] = None
+) -> Optional['types.Message']: ...
 ```
 
 ## Documentation
 
-Send a todo list to a chat.
+Send a todo list (a checklist) to a chat.
+
+**Available to:** User accounts and bots.
 
 ### Parameters
 
@@ -30,7 +53,7 @@ Send a todo list to a chat.
 - **`title`** (`str`)
   Title of the todo list.
 
-- **`tasks`** (List of [`TodoTask`](../../types/messages_and_media/TodoTask.md))
+- **`tasks`** (List of [`InputTodoTask`](../../types/input_message_content/InputTodoTask.md))
   List of tasks in the todo list.
 
 - **`entities`** (List of [`MessageEntity`](../../types/messages_and_media/MessageEntity.md), *optional*)
@@ -41,5 +64,71 @@ Send a todo list to a chat.
 
 - **`can_complete`** (`bool`, *optional*)
   True, if other users can complete tasks in this todo list.
+
+- **`parse_mode`** ([`ParseMode`](../../enums/ParseMode.md), *optional*)
+  By default, the title and the tasks are parsed using both Markdown and HTML styles.
+  You can combine both syntaxes together.
+
+- **`disable_notification`** (`bool`, *optional*)
+  Sends the message silently.
+  Users will receive a notification with no sound.
+
+- **`message_thread_id`** (`int`, *optional*)
+  Unique identifier for the target message thread (topic) of the forum.
+  for forum supergroups only.
+
+- **`business_connection_id`** (`str`, *optional*)
+  Unique identifier of the business connection on behalf of which the message will be sent;
+  for business bots only.
+
+- **`reply_to_message_id`** (`int`, *optional*)
+  If the message is a reply, ID of the original message.
+
+- **`reply_to_chat_id`** (`int` | `str`, *optional*)
+  Unique identifier for the origin chat.
+  for reply to message from another chat.
+
+- **`quote_text`** (`str`, *optional*)
+  Text to quote.
+  for reply_to_message only.
+
+- **`quote_entities`** (List of [`MessageEntity`](../../types/messages_and_media/MessageEntity.md), *optional*)
+  List of special entities that appear in quote_text, which can be specified instead of *parse_mode*.
+  for reply_to_message only.
+
+- **`schedule_date`** (`datetime`, *optional*)
+  Date when the message will be automatically sent.
+
+- **`protect_content`** (`bool`, *optional*)
+  Protects the contents of the sent message from forwarding and saving.
+
+- **`allow_paid_broadcast`** (`bool`, *optional*)
+  Pass True to allow the message to ignore regular broadcast limits for a small fee; for bots
+
+- **`message_effect_id`** (`int` `64-bit`, *optional*)
+  Unique identifier of the message effect to be added to the message; for private chats only.
+
+- **`reply_markup`** ([`InlineKeyboardMarkup`](../../types/bots_and_keyboards/InlineKeyboardMarkup.md) | [`ReplyKeyboardMarkup`](../../types/bots_and_keyboards/ReplyKeyboardMarkup.md) | [`ReplyKeyboardRemove`](../../types/bots_and_keyboards/ReplyKeyboardRemove.md) | [`ForceReply`](../../types/bots_and_keyboards/ForceReply.md), *optional*)
+  Additional interface options. An object for an inline keyboard, custom reply keyboard,
+  instructions to remove reply keyboard or to force a reply from the user.
+
+- **`quote_parse_mode`** ([`ParseMode`](../../enums/ParseMode.md), *optional*)
+  How to parse *quote_text*, if it isn't like *parse_mode*.
+
+### Returns
+
+[`Message`](../../types/messages_and_media/Message.md): On success, the sent message is returned.
+
+### Example
+
+```python
+from pyrogram import types
+
+await app.send_todo(
+    chat_id, "Groceries",
+    [types.InputTodoTask(title="Milk"), types.InputTodoTask(title="Bread")],
+    can_complete=True
+)
+```
 
 _Source: `pyrogram/methods/messages/send_todo.py`._

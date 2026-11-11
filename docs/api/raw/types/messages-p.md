@@ -41,7 +41,7 @@ Constructor of [`PeerDialogs`](../base/messages-p.md#peerdialogs).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3371C354`
 
 ### Parameters
@@ -88,7 +88,7 @@ Constructor of [`PeerSettings`](../base/messages-p.md#peersettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6880B94D`
 
 ### Parameters
@@ -131,7 +131,7 @@ Constructor of [`PreparedInlineMessage`](../base/messages-p.md#preparedinlinemes
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FF57708D`
 
 ### Parameters

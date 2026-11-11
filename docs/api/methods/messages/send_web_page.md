@@ -36,7 +36,8 @@ async def send_web_page(
     protect_content: bool = None,
     allow_paid_broadcast: bool = None,
     message_effect_id: int = None,
-    reply_markup: Union['types.InlineKeyboardMarkup', 'types.ReplyKeyboardMarkup', 'types.ReplyKeyboardRemove', 'types.ForceReply'] = None
+    reply_markup: Union['types.InlineKeyboardMarkup', 'types.ReplyKeyboardMarkup', 'types.ReplyKeyboardRemove', 'types.ForceReply'] = None,
+    quote_parse_mode: Optional['enums.ParseMode'] = None
 ) -> 'types.Message': ...
 ```
 
@@ -60,6 +61,7 @@ Send Web Page Preview.
 - **`url`** (`str`, *optional*)
   Link that will be previewed.
   If url not specified, the first URL found in the text will be used.
+  If Telegram can't make the preview, the text is sent without it.
 
 - **`parse_mode`** ([`ParseMode`](../../enums/ParseMode.md), *optional*)
   By default, texts are parsed using both Markdown and HTML styles.
@@ -69,7 +71,8 @@ Send Web Page Preview.
   List of special entities that appear in message text, which can be specified instead of *parse_mode*.
 
 - **`large_media`** (`bool`, *optional*)
-  Make web page preview image larger.
+  Pass True to make the media of the preview larger, False to make it smaller.
+  By default, Telegram chooses its size.
 
 - **`invert_media`** (`bool`, *optional*)
   Move web page preview to above the message.
@@ -125,6 +128,9 @@ Send Web Page Preview.
 - **`reply_markup`** ([`InlineKeyboardMarkup`](../../types/bots_and_keyboards/InlineKeyboardMarkup.md) | [`ReplyKeyboardMarkup`](../../types/bots_and_keyboards/ReplyKeyboardMarkup.md) | [`ReplyKeyboardRemove`](../../types/bots_and_keyboards/ReplyKeyboardRemove.md) | [`ForceReply`](../../types/bots_and_keyboards/ForceReply.md), *optional*)
   Additional interface options. An object for an inline keyboard, custom reply keyboard,
   instructions to remove reply keyboard or to force a reply from the user.
+
+- **`quote_parse_mode`** ([`ParseMode`](../../enums/ParseMode.md), *optional*)
+  How to parse *quote_text*, if it isn't like *parse_mode*.
 
 ### Returns
 

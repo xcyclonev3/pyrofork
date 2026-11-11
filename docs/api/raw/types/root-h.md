@@ -24,7 +24,7 @@ Constructor of [`HighScore`](../base/root-h.md#highscore).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `73A379EB`
 
 ### Parameters
@@ -62,7 +62,7 @@ Constructor of [`HttpWait`](../base/root-h.md#httpwait).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9299359F`
 
 ### Parameters

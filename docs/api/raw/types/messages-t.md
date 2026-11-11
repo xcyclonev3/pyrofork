@@ -41,7 +41,7 @@ Constructor of [`TranscribedAudio`](../base/messages-t.md#transcribedaudio).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CFB9D957`
 
 ### Parameters
@@ -62,7 +62,7 @@ Constructor of [`TranscribedAudio`](../base/messages-t.md#transcribedaudio).
   N/A
 
 Functions:
-    This object can be returned by 1 function.
+    This object can be returned by 2 functions.
 
 ---
 
@@ -83,7 +83,7 @@ Constructor of [`TranslatedRichMessage`](../base/messages-t.md#translatedrichmes
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4203998F`
 
 ### Parameters
@@ -113,7 +113,7 @@ Constructor of [`TranslatedText`](../base/messages-t.md#translatedtext).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `33DB32F8`
 
 ### Parameters

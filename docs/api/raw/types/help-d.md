@@ -24,7 +24,7 @@ Constructor of [`DeepLinkInfo`](../base/help-d.md#deeplinkinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6A4EE832`
 
 ### Parameters
@@ -60,7 +60,7 @@ Constructor of [`DeepLinkInfo`](../base/help-d.md#deeplinkinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `66AFA166`
 
 ### Parameters

@@ -43,7 +43,7 @@ Constructor of [`Messages`](../base/messages-m.md#messages).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C776BA4E`
 
 ### Parameters
@@ -98,7 +98,7 @@ Constructor of [`ChatAdminsWithInvites`](../base/messages-c.md#chatadminswithinv
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B69B72D7`
 
 ### Parameters
@@ -136,7 +136,7 @@ Constructor of [`ChatFull`](../base/messages-c.md#chatfull).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E5D7D19C`
 
 ### Parameters
@@ -177,7 +177,7 @@ Constructor of [`ChatInviteImporters`](../base/messages-c.md#chatinviteimporters
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `81B6B00A`
 
 ### Parameters
@@ -213,7 +213,7 @@ Constructor of [`ChatInviteJoinResult`](../base/messages-c.md#chatinvitejoinresu
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `445663A7`
 
 ### Parameters
@@ -248,7 +248,7 @@ Constructor of [`ChatInviteJoinResult`](../base/messages-c.md#chatinvitejoinresu
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `61CA29D3`
 
 ### Parameters
@@ -284,7 +284,7 @@ Constructor of [`Chats`](../base/messages-c.md#chats).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `64FF9FD5`
 
 ### Parameters
@@ -318,7 +318,7 @@ Constructor of [`Chats`](../base/messages-c.md#chats).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9CD81144`
 
 ### Parameters
@@ -351,7 +351,7 @@ Constructor of [`CheckedHistoryImportPeer`](../base/messages-c.md#checkedhistory
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A24DE717`
 
 ### Parameters
@@ -385,7 +385,7 @@ Constructor of [`ComposedMessageWithAI`](../base/messages-c.md#composedmessagewi
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `90D7ADFA`
 
 ### Parameters
@@ -418,7 +418,7 @@ Constructor of [`ComposedRichMessageWithAI`](../base/messages-c.md#composedrichm
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4C4537C8`
 
 ### Parameters

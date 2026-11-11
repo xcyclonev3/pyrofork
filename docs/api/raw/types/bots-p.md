@@ -23,7 +23,7 @@ Constructor of [`PopularAppBots`](../base/bots-p.md#popularappbots).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1991B13B`
 
 ### Parameters
@@ -60,7 +60,7 @@ Constructor of [`PreviewInfo`](../base/bots-p.md#previewinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CA71D64`
 
 ### Parameters

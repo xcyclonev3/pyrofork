@@ -23,7 +23,7 @@ Constructor of [`EligibilityToJoin`](../base/smsjobs-e.md#eligibilitytojoin).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DC8B44CF`
 
 ### Parameters

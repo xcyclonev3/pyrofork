@@ -11,7 +11,11 @@ def __init__(
     *,
     client: 'pyrogram.Client' = None,
     longitude: float,
-    latitude: float
+    latitude: float,
+    horizontal_accuracy: int = None,
+    live_period: int = None,
+    heading: int = None,
+    proximity_alert_radius: int = None
 ): ...
 ```
 
@@ -26,5 +30,19 @@ A point on the map.
 
 - **`latitude`** (`float`)
   Latitude as defined by sender.
+
+- **`horizontal_accuracy`** (`int`, *optional*)
+  The radius of uncertainty for the location, measured in meters; 0-1500.
+
+- **`live_period`** (`int`, *optional*)
+  Time relative to the message sending date, during which the location can be updated; in seconds.
+  For live locations only.
+
+- **`heading`** (`int`, *optional*)
+  The direction in which user is moving, in degrees; 1-360. For active live locations only.
+
+- **`proximity_alert_radius`** (`int`, *optional*)
+  The maximum distance for proximity alerts about approaching another chat member, in meters.
+  For sent live locations only.
 
 _Source: `pyrogram/types/messages_and_media/location.py`._

@@ -35,7 +35,7 @@ Constructor of [`UniqueStarGift`](../base/payments-u.md#uniquestargift).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `416C56E8`
 
 ### Parameters
@@ -87,7 +87,7 @@ Constructor of [`UniqueStarGiftValueInfo`](../base/payments-u.md#uniquestargiftv
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `512FE446`
 
 ### Parameters

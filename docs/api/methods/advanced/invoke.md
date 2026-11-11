@@ -11,7 +11,8 @@ async def invoke(
     query: TLObject,
     retries: int = Session.MAX_RETRIES,
     timeout: float = Session.WAIT_TIMEOUT,
-    sleep_threshold: float = None
+    sleep_threshold: float = None,
+    business_connection_id: str = None
 ): ...
 ```
 
@@ -42,6 +43,10 @@ data types from `types` as well as bare types such as `int`, `str`, etc...
 
 - **`sleep_threshold`** (`float`)
   Sleep threshold in seconds.
+
+- **`business_connection_id`** (`str`, *optional*)
+  Unique identifier of a business connection: the query is then invoked on behalf of the business
+  account, wrapped in [`InvokeWithBusinessConnection`](../../raw/functions/root-i.md#invokewithbusinessconnection). For bots only.
 
 ### Returns
 

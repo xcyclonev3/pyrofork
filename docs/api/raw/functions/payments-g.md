@@ -59,7 +59,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2E79D779`
 
 ### Parameters
@@ -92,7 +92,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B7D998F0`
 
 ### Parameters
@@ -130,7 +130,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5869A553`
 
 ### Parameters
@@ -173,7 +173,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FD05DD00`
 
 ### Parameters
@@ -208,7 +208,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D35983E8`
 
 ### Parameters
@@ -240,7 +240,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F4239425`
 
 ### Parameters
@@ -277,7 +277,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2EC29951`
 
 ### Parameters
@@ -316,7 +316,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1C8BEDF3`
 
 ### Parameters
@@ -354,7 +354,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `80E851FD`
 
 ### Parameters
@@ -392,7 +392,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3F3E00DC`
 
 ### Parameters
@@ -429,7 +429,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E06645FA`
 
 ### Parameters
@@ -477,7 +477,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `37148DBB`
 
 ### Parameters
@@ -513,7 +513,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2478D1CC`
 
 ### Parameters
@@ -545,7 +545,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2757BA54`
 
 ### Parameters
@@ -585,7 +585,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7A5FA236`
 
 ### Parameters
@@ -638,7 +638,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `227D824B`
 
 ### Parameters
@@ -666,7 +666,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B455A106`
 
 ### Parameters
@@ -710,7 +710,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A319E569`
 
 ### Parameters
@@ -775,7 +775,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A5D0514D`
 
 ### Parameters
@@ -804,7 +804,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6BA2CBEC`
 
 ### Parameters
@@ -837,7 +837,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5C9FF4D6`
 
 ### Parameters
@@ -873,7 +873,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `981B91DD`
 
 ### Parameters
@@ -905,7 +905,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C4563590`
 
 ### Parameters
@@ -934,7 +934,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6D038B58`
 
 ### Parameters
@@ -963,7 +963,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9C9ABCB1`
 
 ### Parameters
@@ -980,7 +980,7 @@ Telegram API function.
 ## GetStarGiftWithdrawalUrl
 
 **Qualified name:** `pyrogram.raw.functions.payments.GetStarGiftWithdrawalUrl`  
-**Constructor ID:** `0xd06e93a8`
+**Constructor ID:** `0xc8ca817b`
 
 ### Constructor
 
@@ -988,7 +988,7 @@ Telegram API function.
 def __init__(
     *,
     stargift: 'raw.base.InputSavedStarGift',
-    password: 'raw.base.InputCheckPasswordSRP'
+    tmp_password: bytes
 ) -> None: ...
 ```
 
@@ -996,15 +996,15 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
-- ID: `D06E93A8`
+- Layer: `233`
+- ID: `C8CA817B`
 
 ### Parameters
 
 - **`stargift`** ([`InputSavedStarGift`](../base/root-i.md#inputsavedstargift))
   N/A
 
-- **`password`** ([`InputCheckPasswordSRP`](../base/root-i.md#inputcheckpasswordsrp))
+- **`tmp_password`** (`bytes`)
   N/A
 
 ### Returns
@@ -1028,7 +1028,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D3C96BC8`
 
 ### Parameters
@@ -1057,7 +1057,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BD1EFD3E`
 
 ### Parameters
@@ -1085,7 +1085,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D1D7EFC5`
 
 ### Parameters
@@ -1119,7 +1119,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D91FFAD6`
 
 ### Parameters
@@ -1160,7 +1160,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2433DC92`
 
 ### Parameters
@@ -1202,7 +1202,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4EA9B3BF`
 
 ### Parameters
@@ -1239,7 +1239,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `32512C5`
 
 ### Parameters
@@ -1274,7 +1274,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C00EC7D3`
 
 ### Parameters
@@ -1312,7 +1312,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `69DA4557`
 
 ### Parameters
@@ -1367,7 +1367,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2DCA16B8`
 
 ### Parameters
@@ -1409,7 +1409,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D6B48F7`
 
 ### Parameters
@@ -1450,7 +1450,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A1974D72`
 
 ### Parameters
@@ -1479,7 +1479,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4365AF6B`
 
 ### Parameters

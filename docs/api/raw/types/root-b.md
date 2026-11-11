@@ -37,6 +37,7 @@
 - [`BotInlineMessageMediaWebPage`](#botinlinemessagemediawebpage)
 - [`BotInlineMessageRichMessage`](#botinlinemessagerichmessage)
 - [`BotInlineMessageText`](#botinlinemessagetext)
+- [`BotInlineMessageWidget`](#botinlinemessagewidget)
 - [`BotInlineResult`](#botinlineresult)
 - [`BotMenuButton`](#botmenubutton)
 - [`BotMenuButtonCommands`](#botmenubuttoncommands)
@@ -86,7 +87,7 @@ Constructor of [`BadMsgNotification`](../base/root-b.md#badmsgnotification).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A7EFF811`
 
 ### Parameters
@@ -125,7 +126,7 @@ Constructor of [`BadMsgNotification`](../base/root-b.md#badmsgnotification).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EDAB447B`
 
 ### Parameters
@@ -165,7 +166,7 @@ Constructor of [`BankCardOpenUrl`](../base/root-b.md#bankcardopenurl).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F568028A`
 
 ### Parameters
@@ -195,7 +196,7 @@ Constructor of [`BaseTheme`](../base/root-b.md#basetheme).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5B11125A`
 
 ### Parameters
@@ -221,7 +222,7 @@ Constructor of [`BaseTheme`](../base/root-b.md#basetheme).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C3A12462`
 
 ### Parameters
@@ -247,7 +248,7 @@ Constructor of [`BaseTheme`](../base/root-b.md#basetheme).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FBD81688`
 
 ### Parameters
@@ -273,7 +274,7 @@ Constructor of [`BaseTheme`](../base/root-b.md#basetheme).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B7B31EA8`
 
 ### Parameters
@@ -299,7 +300,7 @@ Constructor of [`BaseTheme`](../base/root-b.md#basetheme).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6D5F77EE`
 
 ### Parameters
@@ -332,7 +333,7 @@ Constructor of [`BindAuthKeyInner`](../base/root-b.md#bindauthkeyinner).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `75A3F765`
 
 ### Parameters
@@ -376,7 +377,7 @@ Constructor of [`Birthday`](../base/root-b.md#birthday).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6C8E1E06`
 
 ### Parameters
@@ -422,7 +423,7 @@ Constructor of [`Boost`](../base/root-b.md#boost).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4B3E14D6`
 
 ### Parameters
@@ -489,7 +490,7 @@ Constructor of [`BotApp`](../base/messages-b.md#botapp).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `95FCD1D6`
 
 ### Parameters
@@ -537,7 +538,7 @@ Constructor of [`BotApp`](../base/messages-b.md#botapp).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5DA674B7`
 
 ### Parameters
@@ -570,7 +571,7 @@ Constructor of [`BotAppSettings`](../base/root-b.md#botappsettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C99B1950`
 
 ### Parameters
@@ -617,7 +618,7 @@ Constructor of [`BotBusinessConnection`](../base/root-b.md#botbusinessconnection
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8F34B2F5`
 
 ### Parameters
@@ -664,7 +665,7 @@ Constructor of [`BotCommand`](../base/root-b.md#botcommand).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9852D6D2`
 
 ### Parameters
@@ -700,7 +701,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B9AA606A`
 
 ### Parameters
@@ -726,7 +727,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6FE1A881`
 
 ### Parameters
@@ -752,7 +753,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2F6CB2AB`
 
 ### Parameters
@@ -778,7 +779,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DB9D897D`
 
 ### Parameters
@@ -805,7 +806,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3FD863D1`
 
 ### Parameters
@@ -836,7 +837,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A1321F3`
 
 ### Parameters
@@ -866,7 +867,7 @@ Constructor of [`BotCommandScope`](../base/root-b.md#botcommandscope).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3C4F04D8`
 
 ### Parameters
@@ -904,7 +905,7 @@ Constructor of [`BotInfo`](../base/bots-b.md#botinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4D8A0299`
 
 ### Parameters
@@ -967,7 +968,7 @@ Constructor of [`BotInlineResult`](../base/root-b.md#botinlineresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `17DB940B`
 
 ### Parameters
@@ -1018,7 +1019,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `764CF810`
 
 ### Parameters
@@ -1061,7 +1062,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `18D1CDC2`
 
 ### Parameters
@@ -1107,7 +1108,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `51846FD`
 
 ### Parameters
@@ -1156,7 +1157,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `354A9B09`
 
 ### Parameters
@@ -1213,7 +1214,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8A86659C`
 
 ### Parameters
@@ -1269,7 +1270,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `809AD9A6`
 
 ### Parameters
@@ -1324,7 +1325,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A617E7B`
 
 ### Parameters
@@ -1361,7 +1362,7 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C7F65E2`
 
 ### Parameters
@@ -1379,6 +1380,76 @@ Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
   N/A
 
 - **`reply_markup`** ([`ReplyMarkup`](../base/root-r.md#replymarkup), *optional*)
+  N/A
+
+---
+
+## BotInlineMessageWidget
+
+**Qualified name:** `pyrogram.raw.types.BotInlineMessageWidget`  
+**Constructor ID:** `0xbaa17834`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    width: int,
+    height: int,
+    payload: bytes,
+    message: str,
+    invert_media: Optional[bool] = None,
+    public_data: Optional[str] = None,
+    public_data_hash: Optional[int] = None,
+    chat_data: Optional[str] = None,
+    reply_markup: 'raw.base.ReplyMarkup' = None,
+    widget_id: Optional[int] = None,
+    entities: Optional[List['raw.base.MessageEntity']] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`BotInlineMessage`](../base/root-b.md#botinlinemessage).
+
+### Details
+
+- Layer: `233`
+- ID: `BAA17834`
+
+### Parameters
+
+- **`width`** (`int` `32-bit`)
+  N/A
+
+- **`height`** (`int` `32-bit`)
+  N/A
+
+- **`payload`** (`bytes`)
+  N/A
+
+- **`message`** (`str`)
+  N/A
+
+- **`invert_media`** (`bool`, *optional*)
+  N/A
+
+- **`public_data`** (`str`, *optional*)
+  N/A
+
+- **`public_data_hash`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`chat_data`** (`str`, *optional*)
+  N/A
+
+- **`reply_markup`** ([`ReplyMarkup`](../base/root-r.md#replymarkup), *optional*)
+  N/A
+
+- **`widget_id`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`entities`** (List of [`MessageEntity`](../base/root-m.md#messageentity), *optional*)
   N/A
 
 ---
@@ -1410,7 +1481,7 @@ Constructor of [`BotInlineResult`](../base/root-b.md#botinlineresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `11965F3A`
 
 ### Parameters
@@ -1462,7 +1533,7 @@ Constructor of [`BotMenuButton`](../base/root-b.md#botmenubutton).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C7B57CE6`
 
 ### Parameters
@@ -1495,7 +1566,7 @@ Constructor of [`BotMenuButton`](../base/root-b.md#botmenubutton).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4258C205`
 
 ### Parameters
@@ -1524,7 +1595,7 @@ Constructor of [`BotMenuButton`](../base/root-b.md#botmenubutton).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7533A588`
 
 ### Parameters
@@ -1557,7 +1628,7 @@ Constructor of [`BotPreviewMedia`](../base/root-b.md#botpreviewmedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `23E91BA3`
 
 ### Parameters
@@ -1595,7 +1666,7 @@ Constructor of [`BotVerification`](../base/root-b.md#botverification).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F72E0ED9`
 
 ### Parameters
@@ -1634,7 +1705,7 @@ Constructor of [`BotVerifierSettings`](../base/root-b.md#botverifiersettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A12AEFFF`
 
 ### Parameters
@@ -1676,7 +1747,7 @@ Constructor of [`BusinessAwayMessage`](../base/root-b.md#businessawaymessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EF156A5C`
 
 ### Parameters
@@ -1712,7 +1783,7 @@ Constructor of [`BusinessAwayMessageSchedule`](../base/root-b.md#businessawaymes
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C9B9E2B9`
 
 ### Parameters
@@ -1742,7 +1813,7 @@ Constructor of [`BusinessAwayMessageSchedule`](../base/root-b.md#businessawaymes
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CC4D9ECC`
 
 ### Parameters
@@ -1772,7 +1843,7 @@ Constructor of [`BusinessAwayMessageSchedule`](../base/root-b.md#businessawaymes
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C3F2F501`
 
 ### Parameters
@@ -1807,7 +1878,7 @@ Constructor of [`BusinessBotRecipients`](../base/root-b.md#businessbotrecipients
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B88CF373`
 
 ### Parameters
@@ -1868,7 +1939,7 @@ Constructor of [`BusinessBotRights`](../base/root-b.md#businessbotrights).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A0624CF7`
 
 ### Parameters
@@ -1941,7 +2012,7 @@ Constructor of [`BusinessChatLink`](../base/root-b.md#businesschatlink).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B4AE666F`
 
 ### Parameters
@@ -1988,7 +2059,7 @@ Constructor of [`BusinessGreetingMessage`](../base/root-b.md#businessgreetingmes
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E519ABAB`
 
 ### Parameters
@@ -2026,7 +2097,7 @@ Constructor of [`BusinessIntro`](../base/root-b.md#businessintro).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5A0A066D`
 
 ### Parameters
@@ -2063,7 +2134,7 @@ Constructor of [`BusinessLocation`](../base/root-b.md#businesslocation).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AC5C1AF7`
 
 ### Parameters
@@ -2101,7 +2172,7 @@ Constructor of [`BusinessRecipients`](../base/root-b.md#businessrecipients).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `21108FF7`
 
 ### Parameters
@@ -2147,7 +2218,7 @@ Constructor of [`BusinessWeeklyOpen`](../base/root-b.md#businessweeklyopen).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `120B1AB9`
 
 ### Parameters
@@ -2182,7 +2253,7 @@ Constructor of [`BusinessWorkHours`](../base/root-b.md#businessworkhours).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C92B098`
 
 ### Parameters
@@ -2215,7 +2286,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C9DD90E9`
 
 ### Parameters
@@ -2241,7 +2312,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9BEEE140`
 
 ### Parameters
@@ -2272,7 +2343,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4F58A237`
 
 ### Parameters
@@ -2305,7 +2376,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DF3D36F9`
 
 ### Parameters
@@ -2331,7 +2402,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AACFFF84`
 
 ### Parameters
@@ -2358,7 +2429,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C01A597A`
 
 ### Parameters

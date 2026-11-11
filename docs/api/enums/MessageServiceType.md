@@ -58,5 +58,6 @@
 | `CHAT_HAS_PROTECTED_CONTENT_DISABLE_REQUESTED` | `auto()` |
 | `TON_WALLET_TRANSFER` | `auto()` |
 | `TON_CONNECT_REQUEST` | `auto()` |
+| `PAID_MESSAGES_WAIVED` | `auto()` |
 
 _Source: `pyrogram/enums/message_service_type.py`._

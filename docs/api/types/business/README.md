@@ -2,6 +2,7 @@
 
 # Types — Business
 
+- [AcceptedGiftTypes](AcceptedGiftTypes.md)
 - [BusinessConnectedBot](BusinessConnectedBot.md)
 - [PreCheckoutQuery](PreCheckoutQuery.md)
 - [ShippingAddress](ShippingAddress.md)

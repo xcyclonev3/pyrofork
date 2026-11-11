@@ -23,7 +23,7 @@ Constructor of [`SavedMusic`](../base/users-s.md#savedmusic).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `34A2F297`
 
 ### Parameters
@@ -56,7 +56,7 @@ Constructor of [`SavedMusic`](../base/users-s.md#savedmusic).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E3878AA4`
 
 ### Parameters

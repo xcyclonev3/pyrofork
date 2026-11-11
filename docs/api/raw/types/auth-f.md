@@ -23,7 +23,7 @@ Constructor of [`FirebasePnvIntent`](../base/auth-f.md#firebasepnvintent).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DF5AC00C`
 
 ### Parameters

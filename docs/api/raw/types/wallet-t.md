@@ -42,7 +42,7 @@ Constructor of [`TonConnectChallenge`](../base/wallet-t.md#tonconnectchallenge).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4BC89693`
 
 ### Parameters
@@ -79,7 +79,7 @@ Constructor of [`TonConnectPending`](../base/wallet-t.md#tonconnectpending).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `85C0F124`
 
 ### Parameters
@@ -112,7 +112,7 @@ Constructor of [`TonConnectSessions`](../base/wallet-t.md#tonconnectsessions).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E1F6896`
 
 ### Parameters
@@ -149,7 +149,7 @@ Constructor of [`Transactions`](../base/wallet-t.md#transactions).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4322D5A5`
 
 ### Parameters

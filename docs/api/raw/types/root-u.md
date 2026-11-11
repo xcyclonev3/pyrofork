@@ -28,6 +28,8 @@
 - [`UpdateBotStopped`](#updatebotstopped)
 - [`UpdateBotWebhookJSON`](#updatebotwebhookjson)
 - [`UpdateBotWebhookJSONQuery`](#updatebotwebhookjsonquery)
+- [`UpdateBotWidgetCopyQuery`](#updatebotwidgetcopyquery)
+- [`UpdateBotWidgetQuery`](#updatebotwidgetquery)
 - [`UpdateBusinessBotCallbackQuery`](#updatebusinessbotcallbackquery)
 - [`UpdateChannel`](#updatechannel)
 - [`UpdateChannelAvailableMessages`](#updatechannelavailablemessages)
@@ -66,6 +68,7 @@
 - [`UpdateDraftMessage`](#updatedraftmessage)
 - [`UpdateEditChannelMessage`](#updateeditchannelmessage)
 - [`UpdateEditEphemeralMessage`](#updateeditephemeralmessage)
+- [`UpdateEditForumTopic`](#updateeditforumtopic)
 - [`UpdateEditMessage`](#updateeditmessage)
 - [`UpdateEmojiGameInfo`](#updateemojigameinfo)
 - [`UpdateEncryptedChatTyping`](#updateencryptedchattyping)
@@ -82,6 +85,7 @@
 - [`UpdateGroupCallMessage`](#updategroupcallmessage)
 - [`UpdateGroupCallParticipants`](#updategroupcallparticipants)
 - [`UpdateInlineBotCallbackQuery`](#updateinlinebotcallbackquery)
+- [`UpdateInlineBotWidgetQuery`](#updateinlinebotwidgetquery)
 - [`UpdateJoinChatWebViewDecision`](#updatejoinchatwebviewdecision)
 - [`UpdateLangPack`](#updatelangpack)
 - [`UpdateLangPackTooLong`](#updatelangpacktoolong)
@@ -92,6 +96,7 @@
 - [`UpdateMessagePoll`](#updatemessagepoll)
 - [`UpdateMessagePollVote`](#updatemessagepollvote)
 - [`UpdateMessageReactions`](#updatemessagereactions)
+- [`UpdateMessageWidgetData`](#updatemessagewidgetdata)
 - [`UpdateMonoForumNoPaidException`](#updatemonoforumnopaidexception)
 - [`UpdateMoveStickerSetToTop`](#updatemovestickersettotop)
 - [`UpdateNewAuthorization`](#updatenewauthorization)
@@ -167,6 +172,7 @@
 - [`UpdateStoryID`](#updatestoryid)
 - [`UpdateTheme`](#updatetheme)
 - [`UpdateTranscribedAudio`](#updatetranscribedaudio)
+- [`UpdateTranscribedAudioFile`](#updatetranscribedaudiofile)
 - [`UpdateUser`](#updateuser)
 - [`UpdateUserEmojiStatus`](#updateuseremojistatus)
 - [`UpdateUserName`](#updateusername)
@@ -196,6 +202,7 @@
 - [`UserStatusOffline`](#userstatusoffline)
 - [`UserStatusOnline`](#userstatusonline)
 - [`UserStatusRecently`](#userstatusrecently)
+- [`UserWallet`](#userwallet)
 
 ## UpdateAiComposeTones
 
@@ -214,7 +221,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C0F91FB`
 
 ### Parameters
@@ -240,7 +247,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `17B7A20B`
 
 ### Parameters
@@ -266,7 +273,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EC05B097`
 
 ### Parameters
@@ -296,7 +303,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8AE5C97A`
 
 ### Parameters
@@ -335,7 +342,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B9CFC48D`
 
 ### Parameters
@@ -385,7 +392,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `904DD49C`
 
 ### Parameters
@@ -427,7 +434,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7CB34D79`
 
 ### Parameters
@@ -477,7 +484,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4D712F2E`
 
 ### Parameters
@@ -516,7 +523,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A02A982E`
 
 ### Parameters
@@ -558,7 +565,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7DF587C`
 
 ### Parameters
@@ -600,7 +607,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CDD4093D`
 
 ### Parameters
@@ -644,7 +651,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `496F379C`
 
 ### Parameters
@@ -693,7 +700,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `12F12A07`
 
 ### Parameters
@@ -736,7 +743,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `14B85813`
 
 ### Parameters
@@ -775,7 +782,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AC21D3CE`
 
 ### Parameters
@@ -827,7 +834,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9CB7759`
 
 ### Parameters
@@ -872,7 +879,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9DDB347C`
 
 ### Parameters
@@ -917,7 +924,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8CAA9A96`
 
 ### Parameters
@@ -967,7 +974,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `283BD312`
 
 ### Parameters
@@ -1006,7 +1013,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B5AEFD7D`
 
 ### Parameters
@@ -1050,7 +1057,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6C0D8E23`
 
 ### Parameters
@@ -1098,7 +1105,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C4870A49`
 
 ### Parameters
@@ -1134,7 +1141,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8317C0C3`
 
 ### Parameters
@@ -1166,7 +1173,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9B9240A6`
 
 ### Parameters
@@ -1178,6 +1185,122 @@ Constructor of [`Update`](../base/root-u.md#update).
   N/A
 
 - **`timeout`** (`int` `32-bit`)
+  N/A
+
+---
+
+## UpdateBotWidgetCopyQuery
+
+**Qualified name:** `pyrogram.raw.types.UpdateBotWidgetCopyQuery`  
+**Constructor ID:** `0xfa89bef7`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    query_id: int,
+    query_type: 'raw.base.WidgetQueryType',
+    user_id: int,
+    data: bytes,
+    widget_id: int,
+    wallet_card: 'raw.base.wallet.Card' = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`Update`](../base/root-u.md#update).
+
+### Details
+
+- Layer: `233`
+- ID: `FA89BEF7`
+
+### Parameters
+
+- **`query_id`** (`int` `64-bit`)
+  N/A
+
+- **`query_type`** ([`WidgetQueryType`](../base/root-w.md#widgetquerytype))
+  N/A
+
+- **`user_id`** (`int` `64-bit`)
+  N/A
+
+- **`data`** (`bytes`)
+  N/A
+
+- **`widget_id`** (`int` `64-bit`)
+  N/A
+
+- **`wallet_card`** ([`wallet.Card`](../base/wallet-c.md#card), *optional*)
+  N/A
+
+---
+
+## UpdateBotWidgetQuery
+
+**Qualified name:** `pyrogram.raw.types.UpdateBotWidgetQuery`  
+**Constructor ID:** `0xb373fe68`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    query_id: int,
+    query_type: 'raw.base.WidgetQueryType',
+    user_id: int,
+    peer: 'raw.base.Peer',
+    msg_id: int,
+    chat_instance: int,
+    chat_type: str,
+    data: bytes,
+    widget_id: Optional[int] = None,
+    wallet_card: 'raw.base.wallet.Card' = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`Update`](../base/root-u.md#update).
+
+### Details
+
+- Layer: `233`
+- ID: `B373FE68`
+
+### Parameters
+
+- **`query_id`** (`int` `64-bit`)
+  N/A
+
+- **`query_type`** ([`WidgetQueryType`](../base/root-w.md#widgetquerytype))
+  N/A
+
+- **`user_id`** (`int` `64-bit`)
+  N/A
+
+- **`peer`** ([`Peer`](../base/root-p.md#peer))
+  N/A
+
+- **`msg_id`** (`int` `32-bit`)
+  N/A
+
+- **`chat_instance`** (`int` `64-bit`)
+  N/A
+
+- **`chat_type`** (`str`)
+  N/A
+
+- **`data`** (`bytes`)
+  N/A
+
+- **`widget_id`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`wallet_card`** ([`wallet.Card`](../base/wallet-c.md#card), *optional*)
   N/A
 
 ---
@@ -1208,7 +1331,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1EA2FDA7`
 
 ### Parameters
@@ -1253,7 +1376,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `635B4C09`
 
 ### Parameters
@@ -1284,7 +1407,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B23FC698`
 
 ### Parameters
@@ -1319,7 +1442,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D29A27F4`
 
 ### Parameters
@@ -1357,7 +1480,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F226AC08`
 
 ### Parameters
@@ -1401,7 +1524,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `985D3ABB`
 
 ### Parameters
@@ -1458,7 +1581,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `25F324F7`
 
 ### Parameters
@@ -1498,7 +1621,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `108D941F`
 
 ### Parameters
@@ -1534,7 +1657,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C88C923`
 
 ### Parameters
@@ -1574,7 +1697,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7B68920`
 
 ### Parameters
@@ -1610,7 +1733,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2F2BA99F`
 
 ### Parameters
@@ -1646,7 +1769,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F89A6A4E`
 
 ### Parameters
@@ -1678,7 +1801,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `54C01850`
 
 ### Parameters
@@ -1721,7 +1844,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D087663A`
 
 ### Parameters
@@ -1776,7 +1899,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3DDA5451`
 
 ### Parameters
@@ -1821,7 +1944,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D7CA61A2`
 
 ### Parameters
@@ -1862,7 +1985,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E32F3D77`
 
 ### Parameters
@@ -1901,7 +2024,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BD8367B9`
 
 ### Parameters
@@ -1937,7 +2060,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7761198`
 
 ### Parameters
@@ -1969,7 +2092,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `83487AF0`
 
 ### Parameters
@@ -2002,7 +2125,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A229DD06`
 
 ### Parameters
@@ -2028,7 +2151,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7084A7BE`
 
 ### Parameters
@@ -2054,7 +2177,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8E5E9873`
 
 ### Parameters
@@ -2087,7 +2210,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C32D5B12`
 
 ### Parameters
@@ -2127,7 +2250,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `56DBFCF8`
 
 ### Parameters
@@ -2161,7 +2284,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3E85E92C`
 
 ### Parameters
@@ -2196,7 +2319,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A20DB0E5`
 
 ### Parameters
@@ -2229,7 +2352,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `53E6F1EC`
 
 ### Parameters
@@ -2260,7 +2383,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `566FE7CD`
 
 ### Parameters
@@ -2295,7 +2418,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F2A71983`
 
 ### Parameters
@@ -2332,7 +2455,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `26FFDE7D`
 
 ### Parameters
@@ -2362,7 +2485,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A5D72105`
 
 ### Parameters
@@ -2389,7 +2512,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3504914F`
 
 ### Parameters
@@ -2420,7 +2543,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6E6FE51C`
 
 ### Parameters
@@ -2458,7 +2581,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B658F23E`
 
 ### Parameters
@@ -2497,7 +2620,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EDFC111E`
 
 ### Parameters
@@ -2538,7 +2661,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1B3F4DF7`
 
 ### Parameters
@@ -2571,12 +2694,62 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4BBB8F01`
 
 ### Parameters
 
 - **`message`** ([`EphemeralMessage`](../base/root-e.md#ephemeralmessage))
+  N/A
+
+---
+
+## UpdateEditForumTopic
+
+**Qualified name:** `pyrogram.raw.types.UpdateEditForumTopic`  
+**Constructor ID:** `0x2366665c`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    peer: 'raw.base.Peer',
+    topic_id: int,
+    title: Optional[str] = None,
+    icon_emoji_id: Optional[int] = None,
+    closed: Optional[bool] = None,
+    hidden: Optional[bool] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`Update`](../base/root-u.md#update).
+
+### Details
+
+- Layer: `233`
+- ID: `2366665C`
+
+### Parameters
+
+- **`peer`** ([`Peer`](../base/root-p.md#peer))
+  N/A
+
+- **`topic_id`** (`int` `32-bit`)
+  N/A
+
+- **`title`** (`str`, *optional*)
+  N/A
+
+- **`icon_emoji_id`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`closed`** (`bool`, *optional*)
+  N/A
+
+- **`hidden`** (`bool`, *optional*)
   N/A
 
 ---
@@ -2603,7 +2776,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E40370A3`
 
 ### Parameters
@@ -2636,7 +2809,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FB9C547A`
 
 ### Parameters
@@ -2663,7 +2836,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1710F156`
 
 ### Parameters
@@ -2695,7 +2868,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `38FE25B7`
 
 ### Parameters
@@ -2732,7 +2905,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B4A2E88D`
 
 ### Parameters
@@ -2771,7 +2944,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7C1079D6`
 
 ### Parameters
@@ -2816,7 +2989,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E511996D`
 
 ### Parameters
@@ -2847,7 +3020,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `19360DC0`
 
 ### Parameters
@@ -2884,7 +3057,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `871FB939`
 
 ### Parameters
@@ -2919,7 +3092,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9D2216E0`
 
 ### Parameters
@@ -2958,7 +3131,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A477288F`
 
 ### Parameters
@@ -2998,7 +3171,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B783982`
 
 ### Parameters
@@ -3033,7 +3206,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C957A766`
 
 ### Parameters
@@ -3070,7 +3243,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D8326F0D`
 
 ### Parameters
@@ -3105,7 +3278,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F2EBDB4E`
 
 ### Parameters
@@ -3146,7 +3319,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `691E9052`
 
 ### Parameters
@@ -3167,6 +3340,68 @@ Constructor of [`Update`](../base/root-u.md#update).
   N/A
 
 - **`game_short_name`** (`str`, *optional*)
+  N/A
+
+---
+
+## UpdateInlineBotWidgetQuery
+
+**Qualified name:** `pyrogram.raw.types.UpdateInlineBotWidgetQuery`  
+**Constructor ID:** `0xa5f07e08`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    query_id: int,
+    query_type: 'raw.base.WidgetQueryType',
+    user_id: int,
+    inline_message_id: 'raw.base.InputBotInlineMessageID',
+    chat_instance: int,
+    chat_type: str,
+    data: bytes,
+    widget_id: Optional[int] = None,
+    wallet_card: 'raw.base.wallet.Card' = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`Update`](../base/root-u.md#update).
+
+### Details
+
+- Layer: `233`
+- ID: `A5F07E08`
+
+### Parameters
+
+- **`query_id`** (`int` `64-bit`)
+  N/A
+
+- **`query_type`** ([`WidgetQueryType`](../base/root-w.md#widgetquerytype))
+  N/A
+
+- **`user_id`** (`int` `64-bit`)
+  N/A
+
+- **`inline_message_id`** ([`InputBotInlineMessageID`](../base/root-i.md#inputbotinlinemessageid))
+  N/A
+
+- **`chat_instance`** (`int` `64-bit`)
+  N/A
+
+- **`chat_type`** (`str`)
+  N/A
+
+- **`data`** (`bytes`)
+  N/A
+
+- **`widget_id`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`wallet_card`** ([`wallet.Card`](../base/wallet-c.md#card), *optional*)
   N/A
 
 ---
@@ -3193,7 +3428,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BDAC7E70`
 
 ### Parameters
@@ -3226,7 +3461,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `56022F4D`
 
 ### Parameters
@@ -3253,7 +3488,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `46560264`
 
 ### Parameters
@@ -3280,7 +3515,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `564FE691`
 
 ### Parameters
@@ -3311,7 +3546,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4880ED9A`
 
 ### Parameters
@@ -3349,7 +3584,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D5A41724`
 
 ### Parameters
@@ -3386,7 +3621,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4E90BFD6`
 
 ### Parameters
@@ -3424,7 +3659,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D64C522B`
 
 ### Parameters
@@ -3473,7 +3708,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7699F014`
 
 ### Parameters
@@ -3519,7 +3754,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1E297BFA`
 
 ### Parameters
@@ -3537,6 +3772,60 @@ Constructor of [`Update`](../base/root-u.md#update).
   N/A
 
 - **`saved_peer_id`** ([`Peer`](../base/root-p.md#peer), *optional*)
+  N/A
+
+---
+
+## UpdateMessageWidgetData
+
+**Qualified name:** `pyrogram.raw.types.UpdateMessageWidgetData`  
+**Constructor ID:** `0xbbb078dd`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    peer: 'raw.base.Peer',
+    msg_id: int,
+    pts: int,
+    pts_count: int,
+    public_data: Optional[str] = None,
+    public_data_hash: Optional[int] = None,
+    chat_data: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`Update`](../base/root-u.md#update).
+
+### Details
+
+- Layer: `233`
+- ID: `BBB078DD`
+
+### Parameters
+
+- **`peer`** ([`Peer`](../base/root-p.md#peer))
+  N/A
+
+- **`msg_id`** (`int` `32-bit`)
+  N/A
+
+- **`pts`** (`int` `32-bit`)
+  N/A
+
+- **`pts_count`** (`int` `32-bit`)
+  N/A
+
+- **`public_data`** (`str`, *optional*)
+  N/A
+
+- **`public_data_hash`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`chat_data`** (`str`, *optional*)
   N/A
 
 ---
@@ -3563,7 +3852,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9F812B08`
 
 ### Parameters
@@ -3601,7 +3890,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `86FCCF85`
 
 ### Parameters
@@ -3641,7 +3930,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8951ABEF`
 
 ### Parameters
@@ -3687,7 +3976,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B22083A6`
 
 ### Parameters
@@ -3731,7 +4020,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `62BA04D9`
 
 ### Parameters
@@ -3768,7 +4057,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `12BCBD9A`
 
 ### Parameters
@@ -3798,7 +4087,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `20BCBBA1`
 
 ### Parameters
@@ -3830,7 +4119,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1F2B0AFD`
 
 ### Parameters
@@ -3863,7 +4152,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F53DA717`
 
 ### Parameters
@@ -3890,7 +4179,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `39A51DFB`
 
 ### Parameters
@@ -3917,7 +4206,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `688A30AA`
 
 ### Parameters
@@ -3949,7 +4238,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1824E40B`
 
 ### Parameters
@@ -3986,7 +4275,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BEC268EF`
 
 ### Parameters
@@ -4016,7 +4305,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8B725FCE`
 
 ### Parameters
@@ -4048,7 +4337,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EBE07752`
 
 ### Parameters
@@ -4085,7 +4374,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BB9BB9A5`
 
 ### Parameters
@@ -4115,7 +4404,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B4AFCFB0`
 
 ### Parameters
@@ -4146,7 +4435,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6A7E7366`
 
 ### Parameters
@@ -4181,7 +4470,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AE3F101D`
 
 ### Parameters
@@ -4219,7 +4508,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7063C3DB`
 
 ### Parameters
@@ -4252,7 +4541,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AB0F6B1E`
 
 ### Parameters
@@ -4283,7 +4572,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2661BF09`
 
 ### Parameters
@@ -4320,7 +4609,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5BB98608`
 
 ### Parameters
@@ -4363,7 +4652,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FA0F3CA2`
 
 ### Parameters
@@ -4398,7 +4687,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `683B2C52`
 
 ### Parameters
@@ -4435,7 +4724,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DEF143D0`
 
 ### Parameters
@@ -4472,7 +4761,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `ED85EAB5`
 
 ### Parameters
@@ -4511,7 +4800,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `686C85A6`
 
 ### Parameters
@@ -4542,7 +4831,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EE3B272A`
 
 ### Parameters
@@ -4572,7 +4861,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3354678F`
 
 ### Parameters
@@ -4598,7 +4887,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F9470AB2`
 
 ### Parameters
@@ -4625,7 +4914,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3E050D0F`
 
 ### Parameters
@@ -4659,7 +4948,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D6B19546`
 
 ### Parameters
@@ -4703,7 +4992,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `695C9E7C`
 
 ### Parameters
@@ -4743,7 +5032,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `922E6E10`
 
 ### Parameters
@@ -4786,7 +5075,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B75F99A9`
 
 ### Parameters
@@ -4816,7 +5105,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FB4C496C`
 
 ### Parameters
@@ -4842,7 +5131,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `571D2742`
 
 ### Parameters
@@ -4877,7 +5166,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9E84BC99`
 
 ### Parameters
@@ -4928,7 +5217,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2F2F21BF`
 
 ### Parameters
@@ -4970,7 +5259,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F8227181`
 
 ### Parameters
@@ -5011,7 +5300,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `77B0E372`
 
 ### Parameters
@@ -5049,7 +5338,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A4A79376`
 
 ### Parameters
@@ -5086,7 +5375,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F74E932B`
 
 ### Parameters
@@ -5116,7 +5405,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `30F443DB`
 
 ### Parameters
@@ -5142,7 +5431,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6F7863F4`
 
 ### Parameters
@@ -5168,7 +5457,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9A422C20`
 
 ### Parameters
@@ -5201,7 +5490,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `74AE4240`
 
 ### Parameters
@@ -5222,7 +5511,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -5247,7 +5536,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AEAF9E74`
 
 ### Parameters
@@ -5277,7 +5566,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9375341E`
 
 ### Parameters
@@ -5303,7 +5592,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `39C67432`
 
 ### Parameters
@@ -5329,7 +5618,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `74D8BE99`
 
 ### Parameters
@@ -5363,7 +5652,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `725B04C3`
 
 ### Parameters
@@ -5387,7 +5676,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -5408,7 +5697,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `504AA18F`
 
 ### Parameters
@@ -5440,7 +5729,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7D627683`
 
 ### Parameters
@@ -5478,7 +5767,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B1434D4A`
 
 ### Parameters
@@ -5520,7 +5809,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EBE46819`
 
 ### Parameters
@@ -5569,7 +5858,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `78D4DEC1`
 
 ### Parameters
@@ -5581,7 +5870,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -5620,7 +5909,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4D6DEEA5`
 
 ### Parameters
@@ -5674,7 +5963,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -5712,7 +6001,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `313BC7F8`
 
 ### Parameters
@@ -5763,7 +6052,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -5794,7 +6083,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9015E101`
 
 ### Parameters
@@ -5824,7 +6113,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -5845,7 +6134,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F16269D4`
 
 ### Parameters
@@ -5876,7 +6165,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `48E246C2`
 
 ### Parameters
@@ -5910,7 +6199,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DC58F31E`
 
 ### Parameters
@@ -5940,7 +6229,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AC072444`
 
 ### Parameters
@@ -5966,7 +6255,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4E80A379`
 
 ### Parameters
@@ -5997,7 +6286,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A584B019`
 
 ### Parameters
@@ -6031,7 +6320,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `31C24808`
 
 ### Parameters
@@ -6066,7 +6355,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BB2D201`
 
 ### Parameters
@@ -6099,7 +6388,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E317AF7E`
 
 ### Parameters
@@ -6107,7 +6396,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 No parameters required.
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -6128,7 +6417,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2C084DC1`
 
 ### Parameters
@@ -6159,7 +6448,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `75B3B798`
 
 ### Parameters
@@ -6193,7 +6482,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1BF335B9`
 
 ### Parameters
@@ -6223,7 +6512,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8216FBA3`
 
 ### Parameters
@@ -6257,7 +6546,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `84CD5A`
 
 ### Parameters
@@ -6267,6 +6556,44 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 - **`msg_id`** (`int` `32-bit`)
   N/A
+
+- **`transcription_id`** (`int` `64-bit`)
+  N/A
+
+- **`text`** (`str`)
+  N/A
+
+- **`pending`** (`bool`, *optional*)
+  N/A
+
+---
+
+## UpdateTranscribedAudioFile
+
+**Qualified name:** `pyrogram.raw.types.UpdateTranscribedAudioFile`  
+**Constructor ID:** `0x734c2e7b`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    transcription_id: int,
+    text: str,
+    pending: Optional[bool] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`Update`](../base/root-u.md#update).
+
+### Details
+
+- Layer: `233`
+- ID: `734C2E7B`
+
+### Parameters
 
 - **`transcription_id`** (`int` `64-bit`)
   N/A
@@ -6296,7 +6623,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `20529438`
 
 ### Parameters
@@ -6327,7 +6654,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `28373599`
 
 ### Parameters
@@ -6363,7 +6690,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A7848924`
 
 ### Parameters
@@ -6403,7 +6730,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5492A13`
 
 ### Parameters
@@ -6437,7 +6764,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E5BDF8DE`
 
 ### Parameters
@@ -6472,7 +6799,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2A17BF5C`
 
 ### Parameters
@@ -6512,7 +6839,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A8AE1CAC`
 
 ### Parameters
@@ -6551,7 +6878,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6AC3F2AA`
 
 ### Parameters
@@ -6578,7 +6905,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D1EE8199`
 
 ### Parameters
@@ -6605,7 +6932,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `50A38E0E`
 
 ### Parameters
@@ -6637,7 +6964,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `140502D1`
 
 ### Parameters
@@ -6674,7 +7001,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C39A2ADE`
 
 ### Parameters
@@ -6709,7 +7036,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7F891213`
 
 ### Parameters
@@ -6742,7 +7069,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1592B79D`
 
 ### Parameters
@@ -6769,7 +7096,7 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `623A8FA0`
 
 ### Parameters
@@ -6799,7 +7126,7 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A9D6DB1F`
 
 ### Parameters
@@ -6814,7 +7141,7 @@ Functions:
 ## UrlAuthResultRequest
 
 **Qualified name:** `pyrogram.raw.types.UrlAuthResultRequest`  
-**Constructor ID:** `0x3cd623ec`
+**Constructor ID:** `0xbdca6167`
 
 ### Constructor
 
@@ -6827,13 +7154,16 @@ def __init__(
     request_phone_number: Optional[bool] = None,
     match_codes_first: Optional[bool] = None,
     is_app: Optional[bool] = None,
+    request_wallet: Optional[bool] = None,
     browser: Optional[str] = None,
     platform: Optional[str] = None,
     ip: Optional[str] = None,
     region: Optional[str] = None,
     match_codes: Optional[List[str]] = None,
     user_id_hint: Optional[int] = None,
-    verified_app_name: Optional[str] = None
+    verified_app_name: Optional[str] = None,
+    tc_session_id: Optional[int] = None,
+    tc_client_id: Optional[str] = None
 ) -> None: ...
 ```
 
@@ -6843,8 +7173,8 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 
 ### Details
 
-- Layer: `230`
-- ID: `3CD623EC`
+- Layer: `233`
+- ID: `BDCA6167`
 
 ### Parameters
 
@@ -6866,6 +7196,9 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 - **`is_app`** (`bool`, *optional*)
   N/A
 
+- **`request_wallet`** (`bool`, *optional*)
+  N/A
+
 - **`browser`** (`str`, *optional*)
   N/A
 
@@ -6885,6 +7218,12 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
   N/A
 
 - **`verified_app_name`** (`str`, *optional*)
+  N/A
+
+- **`tc_session_id`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`tc_client_id`** (`str`, *optional*)
   N/A
 
 Functions:
@@ -6933,6 +7272,7 @@ def __init__(
     bot_can_manage_bots: Optional[bool] = None,
     bot_guestchat: Optional[bool] = None,
     bot_guard: Optional[bool] = None,
+    bot_forum_sidebar: Optional[bool] = None,
     access_hash: Optional[int] = None,
     first_name: Optional[str] = None,
     last_name: Optional[str] = None,
@@ -6962,7 +7302,7 @@ Constructor of [`User`](../base/root-u.md#user).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B1B8CC83`
 
 ### Parameters
@@ -7060,6 +7400,9 @@ Constructor of [`User`](../base/root-u.md#user).
 - **`bot_guard`** (`bool`, *optional*)
   N/A
 
+- **`bot_forum_sidebar`** (`bool`, *optional*)
+  N/A
+
 - **`access_hash`** (`int` `64-bit`, *optional*)
   N/A
 
@@ -7121,7 +7464,7 @@ Constructor of [`User`](../base/root-u.md#user).
   N/A
 
 Functions:
-    This object can be returned by 9 functions.
+    This object can be returned by 10 functions.
 
 ---
 
@@ -7142,7 +7485,7 @@ Constructor of [`User`](../base/root-u.md#user).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D3BC4B7A`
 
 ### Parameters
@@ -7151,14 +7494,14 @@ Constructor of [`User`](../base/root-u.md#user).
   N/A
 
 Functions:
-    This object can be returned by 9 functions.
+    This object can be returned by 10 functions.
 
 ---
 
 ## UserFull
 
 **Qualified name:** `pyrogram.raw.types.UserFull`  
-**Constructor ID:** `0x06cbe645`
+**Constructor ID:** `0xb90c2afd`
 
 ### Constructor
 
@@ -7222,7 +7565,9 @@ def __init__(
     main_tab: 'raw.base.ProfileTab' = None,
     saved_music: 'raw.base.Document' = None,
     note: 'raw.base.TextWithEntities' = None,
-    bot_manager_id: Optional[int] = None
+    bot_manager_id: Optional[int] = None,
+    wallet_card: 'raw.base.wallet.Card' = None,
+    share_theme: 'raw.base.ShareTheme' = None
 ) -> None: ...
 ```
 
@@ -7232,8 +7577,8 @@ Constructor of [`UserFull`](../base/users-u.md#userfull).
 
 ### Details
 
-- Layer: `230`
-- ID: `6CBE645`
+- Layer: `233`
+- ID: `B90C2AFD`
 
 ### Parameters
 
@@ -7411,6 +7756,12 @@ Constructor of [`UserFull`](../base/users-u.md#userfull).
 - **`bot_manager_id`** (`int` `64-bit`, *optional*)
   N/A
 
+- **`wallet_card`** ([`wallet.Card`](../base/wallet-c.md#card), *optional*)
+  N/A
+
+- **`share_theme`** ([`ShareTheme`](../base/root-s.md#sharetheme), *optional*)
+  N/A
+
 ---
 
 ## Username
@@ -7437,7 +7788,7 @@ Constructor of [`Username`](../base/root-u.md#username).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B4073647`
 
 ### Parameters
@@ -7483,7 +7834,7 @@ Constructor of [`UserProfilePhoto`](../base/root-u.md#userprofilephoto).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `82D1F706`
 
 ### Parameters
@@ -7522,7 +7873,7 @@ Constructor of [`UserProfilePhoto`](../base/root-u.md#userprofilephoto).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4F11BAE1`
 
 ### Parameters
@@ -7548,7 +7899,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9D05049`
 
 ### Parameters
@@ -7574,7 +7925,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `65899777`
 
 ### Parameters
@@ -7601,7 +7952,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `541A1D1A`
 
 ### Parameters
@@ -7628,7 +7979,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C703F`
 
 ### Parameters
@@ -7655,7 +8006,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EDB93949`
 
 ### Parameters
@@ -7682,10 +8033,52 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7B197DC8`
 
 ### Parameters
 
 - **`by_me`** (`bool`, *optional*)
+  N/A
+
+---
+
+## UserWallet
+
+**Qualified name:** `pyrogram.raw.types.UserWallet`  
+**Constructor ID:** `0x454d2737`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    address: str,
+    balance: int,
+    public_key: Optional[bytes] = None,
+    state_init: Optional[bytes] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`UserWallet`](../base/root-u.md#userwallet).
+
+### Details
+
+- Layer: `233`
+- ID: `454D2737`
+
+### Parameters
+
+- **`address`** (`str`)
+  N/A
+
+- **`balance`** (`int` `64-bit`)
+  N/A
+
+- **`public_key`** (`bytes`, *optional*)
+  N/A
+
+- **`state_init`** (`bytes`, *optional*)
   N/A

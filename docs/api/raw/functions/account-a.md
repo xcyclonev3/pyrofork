@@ -24,7 +24,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F3ED4C73`
 
 ### Parameters

@@ -25,6 +25,7 @@
 - [get_chat_members_count()](get_chat_members_count.md)
 - [get_chat_online_count()](get_chat_online_count.md)
 - [get_chat_owner_after_leaving()](get_chat_owner_after_leaving.md)
+- [get_chat_share_theme_backdrops()](get_chat_share_theme_backdrops.md)
 - [get_chat_welcome_messages()](get_chat_welcome_messages.md)
 - [get_dialogs()](get_dialogs.md)
 - [get_dialogs_count()](get_dialogs_count.md)

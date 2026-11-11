@@ -71,7 +71,9 @@ def __init__(
     has_welcome_messages: bool = None,
     guard_bot: 'types.User' = None,
     uses_unofficial_app: bool = None,
-    manager_bot: 'types.User' = None
+    manager_bot: 'types.User' = None,
+    share_theme: 'types.ChatShareTheme' = None,
+    ton_wallet_card: 'types.TonWalletCard' = None
 ): ...
 ```
 
@@ -301,6 +303,14 @@ A chat.
 
 - **`uses_unofficial_app`** (`bool`, *optional*)
   True, if the user uses an unofficial application that poses a security risk.
+  For private chats. Returned only in [`get_chat`](../../methods/chats/get_chat.md).
+
+- **`share_theme`** ([`ChatShareTheme`](ChatShareTheme.md), *optional*)
+  The theme of the screen for sharing a link to the chat; None if it's the default theme.
+  For private chats and channels. Returned only in [`get_chat`](../../methods/chats/get_chat.md).
+
+- **`ton_wallet_card`** ([`TonWalletCard`](../wallet/TonWalletCard.md), *optional*)
+  The TON wallet card shown on the profile page of the user.
   For private chats. Returned only in [`get_chat`](../../methods/chats/get_chat.md).
 
 - **`manager_bot`** ([`User`](User.md), *optional*)

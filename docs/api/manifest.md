@@ -4,7 +4,7 @@
 
 Generated from the Python source tree. The generator's `--check` mode compares this manifest and every generated page with the current source.
 
-**Qualified API symbols:** 6643.
+**Qualified API symbols:** 6825.
 
 | Qualified symbol | Reference |
 | --- | --- |
@@ -29,11 +29,13 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.answer_shipping_query` | [api/methods/business/answer_shipping_query.md](methods/business/answer_shipping_query.md) |
 | `pyrogram.Client.answer_ton_connect_request` | [api/methods/wallet/answer_ton_connect_request.md](methods/wallet/answer_ton_connect_request.md) |
 | `pyrogram.Client.answer_web_app_query` | [api/methods/bots/answer_web_app_query.md](methods/bots/answer_web_app_query.md) |
+| `pyrogram.Client.answer_widget_query` | [api/methods/widgets/answer_widget_query.md](methods/widgets/answer_widget_query.md) |
 | `pyrogram.Client.apply_gift_code` | [api/methods/payments/apply_gift_code.md](methods/payments/apply_gift_code.md) |
 | `pyrogram.Client.approve_all_chat_join_requests` | [api/methods/invite_links/approve_all_chat_join_requests.md](methods/invite_links/approve_all_chat_join_requests.md) |
 | `pyrogram.Client.approve_all_community_chat_requests` | [api/methods/communities/approve_all_community_chat_requests.md](methods/communities/approve_all_community_chat_requests.md) |
 | `pyrogram.Client.approve_chat_join_request` | [api/methods/invite_links/approve_chat_join_request.md](methods/invite_links/approve_chat_join_request.md) |
 | `pyrogram.Client.approve_community_chat_request` | [api/methods/communities/approve_community_chat_request.md](methods/communities/approve_community_chat_request.md) |
+| `pyrogram.Client.approve_suggested_post` | [api/methods/messages/approve_suggested_post.md](methods/messages/approve_suggested_post.md) |
 | `pyrogram.Client.archive_chats` | [api/methods/chats/archive_chats.md](methods/chats/archive_chats.md) |
 | `pyrogram.Client.ask` | [api/methods/pyromod/ask.md](methods/pyromod/ask.md) |
 | `pyrogram.Client.ban_chat_member` | [api/methods/chats/ban_chat_member.md](methods/chats/ban_chat_member.md) |
@@ -76,16 +78,19 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.decline_chat_join_request` | [api/methods/invite_links/decline_chat_join_request.md](methods/invite_links/decline_chat_join_request.md) |
 | `pyrogram.Client.decline_community_chat_request` | [api/methods/communities/decline_community_chat_request.md](methods/communities/decline_community_chat_request.md) |
 | `pyrogram.Client.decline_oauth_request` | [api/methods/auth/decline_oauth_request.md](methods/auth/decline_oauth_request.md) |
+| `pyrogram.Client.decline_suggested_post` | [api/methods/messages/decline_suggested_post.md](methods/messages/decline_suggested_post.md) |
 | `pyrogram.Client.delete_all_chat_welcome_messages` | [api/methods/chats/delete_all_chat_welcome_messages.md](methods/chats/delete_all_chat_welcome_messages.md) |
 | `pyrogram.Client.delete_all_recent_message_reactions_from_sender` | [api/methods/messages/delete_all_recent_message_reactions_from_sender.md](methods/messages/delete_all_recent_message_reactions_from_sender.md) |
 | `pyrogram.Client.delete_bot_commands` | [api/methods/bots/delete_bot_commands.md](methods/bots/delete_bot_commands.md) |
 | `pyrogram.Client.delete_bot_secondary_username` | [api/methods/bots/delete_bot_secondary_username.md](methods/bots/delete_bot_secondary_username.md) |
+| `pyrogram.Client.delete_business_account_gift` | [api/methods/business/delete_business_account_gift.md](methods/business/delete_business_account_gift.md) |
 | `pyrogram.Client.delete_business_messages` | [api/methods/business/delete_business_messages.md](methods/business/delete_business_messages.md) |
 | `pyrogram.Client.delete_channel` | [api/methods/chats/delete_channel.md](methods/chats/delete_channel.md) |
 | `pyrogram.Client.delete_chat_admin_invite_links` | [api/methods/invite_links/delete_chat_admin_invite_links.md](methods/invite_links/delete_chat_admin_invite_links.md) |
 | `pyrogram.Client.delete_chat_history` | [api/methods/messages/delete_chat_history.md](methods/messages/delete_chat_history.md) |
 | `pyrogram.Client.delete_chat_invite_link` | [api/methods/invite_links/delete_chat_invite_link.md](methods/invite_links/delete_chat_invite_link.md) |
 | `pyrogram.Client.delete_chat_photo` | [api/methods/chats/delete_chat_photo.md](methods/chats/delete_chat_photo.md) |
+| `pyrogram.Client.delete_chat_sticker_set` | [api/methods/stickers/delete_chat_sticker_set.md](methods/stickers/delete_chat_sticker_set.md) |
 | `pyrogram.Client.delete_chat_welcome_message` | [api/methods/chats/delete_chat_welcome_message.md](methods/chats/delete_chat_welcome_message.md) |
 | `pyrogram.Client.delete_contacts` | [api/methods/contacts/delete_contacts.md](methods/contacts/delete_contacts.md) |
 | `pyrogram.Client.delete_ephemeral_message` | [api/methods/messages/delete_ephemeral_message.md](methods/messages/delete_ephemeral_message.md) |
@@ -96,6 +101,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.delete_poll_option` | [api/methods/messages/delete_poll_option.md](methods/messages/delete_poll_option.md) |
 | `pyrogram.Client.delete_profile_photos` | [api/methods/users/delete_profile_photos.md](methods/users/delete_profile_photos.md) |
 | `pyrogram.Client.delete_scheduled_messages` | [api/methods/messages/delete_scheduled_messages.md](methods/messages/delete_scheduled_messages.md) |
+| `pyrogram.Client.delete_sticker_from_set` | [api/methods/stickers/delete_sticker_from_set.md](methods/stickers/delete_sticker_from_set.md) |
+| `pyrogram.Client.delete_sticker_set` | [api/methods/stickers/delete_sticker_set.md](methods/stickers/delete_sticker_set.md) |
 | `pyrogram.Client.delete_stories` | [api/methods/users/delete_stories.md](methods/users/delete_stories.md) |
 | `pyrogram.Client.delete_supergroup` | [api/methods/chats/delete_supergroup.md](methods/chats/delete_supergroup.md) |
 | `pyrogram.Client.delete_text_composition_style` | [api/methods/messages/delete_text_composition_style.md](methods/messages/delete_text_composition_style.md) |
@@ -119,12 +126,17 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.edit_inline_rich_message` | [api/methods/messages/edit_inline_rich_message.md](methods/messages/edit_inline_rich_message.md) |
 | `pyrogram.Client.edit_inline_text` | [api/methods/messages/edit_inline_text.md](methods/messages/edit_inline_text.md) |
 | `pyrogram.Client.edit_message_caption` | [api/methods/messages/edit_message_caption.md](methods/messages/edit_message_caption.md) |
+| `pyrogram.Client.edit_message_checklist` | [api/methods/messages/edit_message_checklist.md](methods/messages/edit_message_checklist.md) |
+| `pyrogram.Client.edit_message_live_location` | [api/methods/messages/edit_message_live_location.md](methods/messages/edit_message_live_location.md) |
 | `pyrogram.Client.edit_message_media` | [api/methods/messages/edit_message_media.md](methods/messages/edit_message_media.md) |
 | `pyrogram.Client.edit_message_reply_markup` | [api/methods/messages/edit_message_reply_markup.md](methods/messages/edit_message_reply_markup.md) |
 | `pyrogram.Client.edit_message_rich_message` | [api/methods/messages/edit_message_rich_message.md](methods/messages/edit_message_rich_message.md) |
 | `pyrogram.Client.edit_message_text` | [api/methods/messages/edit_message_text.md](methods/messages/edit_message_text.md) |
+| `pyrogram.Client.edit_message_widget_data` | [api/methods/widgets/edit_message_widget_data.md](methods/widgets/edit_message_widget_data.md) |
+| `pyrogram.Client.edit_shared_widget_data` | [api/methods/widgets/edit_shared_widget_data.md](methods/widgets/edit_shared_widget_data.md) |
 | `pyrogram.Client.edit_story` | [api/methods/users/edit_story.md](methods/users/edit_story.md) |
 | `pyrogram.Client.edit_text_composition_style` | [api/methods/messages/edit_text_composition_style.md](methods/messages/edit_text_composition_style.md) |
+| `pyrogram.Client.edit_user_star_subscription` | [api/methods/payments/edit_user_star_subscription.md](methods/payments/edit_user_star_subscription.md) |
 | `pyrogram.Client.enable_cloud_password` | [api/methods/password/enable_cloud_password.md](methods/password/enable_cloud_password.md) |
 | `pyrogram.Client.enable_ton_wallet_backup` | [api/methods/wallet/enable_ton_wallet_backup.md](methods/wallet/enable_ton_wallet_backup.md) |
 | `pyrogram.Client.export_chat_invite_link` | [api/methods/invite_links/export_chat_invite_link.md](methods/invite_links/export_chat_invite_link.md) |
@@ -172,6 +184,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.get_chat_owner_after_leaving` | [api/methods/chats/get_chat_owner_after_leaving.md](methods/chats/get_chat_owner_after_leaving.md) |
 | `pyrogram.Client.get_chat_photos` | [api/methods/users/get_chat_photos.md](methods/users/get_chat_photos.md) |
 | `pyrogram.Client.get_chat_photos_count` | [api/methods/users/get_chat_photos_count.md](methods/users/get_chat_photos_count.md) |
+| `pyrogram.Client.get_chat_share_theme_backdrops` | [api/methods/chats/get_chat_share_theme_backdrops.md](methods/chats/get_chat_share_theme_backdrops.md) |
 | `pyrogram.Client.get_chat_welcome_messages` | [api/methods/chats/get_chat_welcome_messages.md](methods/chats/get_chat_welcome_messages.md) |
 | `pyrogram.Client.get_collectible_item_info` | [api/methods/bots/get_collectible_item_info.md](methods/bots/get_collectible_item_info.md) |
 | `pyrogram.Client.get_common_chats` | [api/methods/users/get_common_chats.md](methods/users/get_common_chats.md) |
@@ -190,6 +203,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.get_external_link` | [api/methods/auth/get_external_link.md](methods/auth/get_external_link.md) |
 | `pyrogram.Client.get_external_link_info` | [api/methods/auth/get_external_link_info.md](methods/auth/get_external_link_info.md) |
 | `pyrogram.Client.get_folders` | [api/methods/chats/get_folders.md](methods/chats/get_folders.md) |
+| `pyrogram.Client.get_forum_topic_icon_stickers` | [api/methods/stickers/get_forum_topic_icon_stickers.md](methods/stickers/get_forum_topic_icon_stickers.md) |
 | `pyrogram.Client.get_forum_topics` | [api/methods/forums/get_forum_topics.md](methods/forums/get_forum_topics.md) |
 | `pyrogram.Client.get_forum_topics_by_id` | [api/methods/forums/get_forum_topics_by_id.md](methods/forums/get_forum_topics_by_id.md) |
 | `pyrogram.Client.get_forum_topics_count` | [api/methods/forums/get_forum_topics_count.md](methods/forums/get_forum_topics_count.md) |
@@ -253,9 +267,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.get_ton_wallet_transactions` | [api/methods/wallet/get_ton_wallet_transactions.md](methods/wallet/get_ton_wallet_transactions.md) |
 | `pyrogram.Client.get_unread_poll_votes` | [api/methods/messages/get_unread_poll_votes.md](methods/messages/get_unread_poll_votes.md) |
 | `pyrogram.Client.get_upgraded_gift` | [api/methods/payments/get_upgraded_gift.md](methods/payments/get_upgraded_gift.md) |
+| `pyrogram.Client.get_user_chat_boosts` | [api/methods/payments/get_user_chat_boosts.md](methods/payments/get_user_chat_boosts.md) |
 | `pyrogram.Client.get_user_ton_wallet_addresses` | [api/methods/wallet/get_user_ton_wallet_addresses.md](methods/wallet/get_user_ton_wallet_addresses.md) |
 | `pyrogram.Client.get_users` | [api/methods/users/get_users.md](methods/users/get_users.md) |
 | `pyrogram.Client.get_web_browser_settings` | [api/methods/users/get_web_browser_settings.md](methods/users/get_web_browser_settings.md) |
+| `pyrogram.Client.gift_premium_subscription` | [api/methods/payments/gift_premium_subscription.md](methods/payments/gift_premium_subscription.md) |
 | `pyrogram.Client.hide_general_topic` | [api/methods/forums/hide_general_topic.md](methods/forums/hide_general_topic.md) |
 | `pyrogram.Client.hide_gift` | [api/methods/payments/hide_gift.md](methods/payments/hide_gift.md) |
 | `pyrogram.Client.import_contacts` | [api/methods/contacts/import_contacts.md](methods/contacts/import_contacts.md) |
@@ -297,6 +313,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.on_pre_checkout_query` | [api/decorators/on_pre_checkout_query.md](decorators/on_pre_checkout_query.md) |
 | `pyrogram.Client.on_purchased_paid_media` | [api/decorators/on_purchased_paid_media.md](decorators/on_purchased_paid_media.md) |
 | `pyrogram.Client.on_raw_update` | [api/decorators/on_raw_update.md](decorators/on_raw_update.md) |
+| `pyrogram.Client.on_shared_widget_query` | [api/decorators/on_shared_widget_query.md](decorators/on_shared_widget_query.md) |
 | `pyrogram.Client.on_shipping_query` | [api/decorators/on_shipping_query.md](decorators/on_shipping_query.md) |
 | `pyrogram.Client.on_story` | [api/decorators/on_story.md](decorators/on_story.md) |
 | `pyrogram.Client.on_ton_connect_pending_disconnect` | [api/decorators/on_ton_connect_pending_disconnect.md](decorators/on_ton_connect_pending_disconnect.md) |
@@ -305,25 +322,31 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.on_ton_wallet_state` | [api/decorators/on_ton_wallet_state.md](decorators/on_ton_wallet_state.md) |
 | `pyrogram.Client.on_user_status` | [api/decorators/on_user_status.md](decorators/on_user_status.md) |
 | `pyrogram.Client.on_user_subscription_updated` | [api/decorators/on_user_subscription_updated.md](decorators/on_user_subscription_updated.md) |
+| `pyrogram.Client.on_widget_query` | [api/decorators/on_widget_query.md](decorators/on_widget_query.md) |
 | `pyrogram.Client.pin_chat_message` | [api/methods/chats/pin_chat_message.md](methods/chats/pin_chat_message.md) |
 | `pyrogram.Client.ping` | [api/methods/utilities/ping.md](methods/utilities/ping.md) |
 | `pyrogram.Client.process_chat_protected_content_disable_request` | [api/methods/chats/process_chat_protected_content_disable_request.md](methods/chats/process_chat_protected_content_disable_request.md) |
 | `pyrogram.Client.promote_chat_member` | [api/methods/chats/promote_chat_member.md](methods/chats/promote_chat_member.md) |
 | `pyrogram.Client.read_all_chat_poll_votes` | [api/methods/messages/read_all_chat_poll_votes.md](methods/messages/read_all_chat_poll_votes.md) |
+| `pyrogram.Client.read_business_message` | [api/methods/business/read_business_message.md](methods/business/read_business_message.md) |
 | `pyrogram.Client.read_chat_history` | [api/methods/messages/read_chat_history.md](methods/messages/read_chat_history.md) |
 | `pyrogram.Client.recover_password` | [api/methods/auth/recover_password.md](methods/auth/recover_password.md) |
 | `pyrogram.Client.refund_star_payment` | [api/methods/payments/refund_star_payment.md](methods/payments/refund_star_payment.md) |
 | `pyrogram.Client.register_next_step_handler` | [api/methods/pyromod/register_next_step_handler.md](methods/pyromod/register_next_step_handler.md) |
 | `pyrogram.Client.remove_all_web_browser_settings_exceptions` | [api/methods/users/remove_all_web_browser_settings_exceptions.md](methods/users/remove_all_web_browser_settings_exceptions.md) |
+| `pyrogram.Client.remove_business_account_profile_photo` | [api/methods/business/remove_business_account_profile_photo.md](methods/business/remove_business_account_profile_photo.md) |
 | `pyrogram.Client.remove_chat_from_community` | [api/methods/communities/remove_chat_from_community.md](methods/communities/remove_chat_from_community.md) |
+| `pyrogram.Client.remove_chat_verification` | [api/methods/bots/remove_chat_verification.md](methods/bots/remove_chat_verification.md) |
 | `pyrogram.Client.remove_cloud_password` | [api/methods/password/remove_cloud_password.md](methods/password/remove_cloud_password.md) |
 | `pyrogram.Client.remove_error_handler` | [api/methods/utilities/remove_error_handler.md](methods/utilities/remove_error_handler.md) |
 | `pyrogram.Client.remove_handler` | [api/methods/utilities/remove_handler.md](methods/utilities/remove_handler.md) |
 | `pyrogram.Client.remove_listener` | [api/methods/pyromod/remove_listener.md](methods/pyromod/remove_listener.md) |
 | `pyrogram.Client.remove_text_composition_style` | [api/methods/messages/remove_text_composition_style.md](methods/messages/remove_text_composition_style.md) |
+| `pyrogram.Client.remove_user_verification` | [api/methods/bots/remove_user_verification.md](methods/bots/remove_user_verification.md) |
 | `pyrogram.Client.remove_web_browser_settings_exception` | [api/methods/users/remove_web_browser_settings_exception.md](methods/users/remove_web_browser_settings_exception.md) |
 | `pyrogram.Client.reopen_forum_topic` | [api/methods/forums/reopen_forum_topic.md](methods/forums/reopen_forum_topic.md) |
 | `pyrogram.Client.reopen_general_topic` | [api/methods/forums/reopen_general_topic.md](methods/forums/reopen_general_topic.md) |
+| `pyrogram.Client.replace_sticker_in_set` | [api/methods/stickers/replace_sticker_in_set.md](methods/stickers/replace_sticker_in_set.md) |
 | `pyrogram.Client.replace_ton_wallet` | [api/methods/wallet/replace_ton_wallet.md](methods/wallet/replace_ton_wallet.md) |
 | `pyrogram.Client.report_ephemeral_message` | [api/methods/messages/report_ephemeral_message.md](methods/messages/report_ephemeral_message.md) |
 | `pyrogram.Client.request_callback_answer` | [api/methods/bots/request_callback_answer.md](methods/bots/request_callback_answer.md) |
@@ -337,6 +360,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.run` | [api/methods/utilities/run.md](methods/utilities/run.md) |
 | `pyrogram.Client.run_sync` | [api/methods/utilities/run_sync.md](methods/utilities/run_sync.md) |
 | `pyrogram.Client.save_file` | [api/methods/advanced/save_file.md](methods/advanced/save_file.md) |
+| `pyrogram.Client.save_prepared_inline_message` | [api/methods/bots/save_prepared_inline_message.md](methods/bots/save_prepared_inline_message.md) |
 | `pyrogram.Client.save_prepared_keyboard_button` | [api/methods/bots/save_prepared_keyboard_button.md](methods/bots/save_prepared_keyboard_button.md) |
 | `pyrogram.Client.search_gifts_for_resale` | [api/methods/payments/search_gifts_for_resale.md](methods/payments/search_gifts_for_resale.md) |
 | `pyrogram.Client.search_global` | [api/methods/messages/search_global.md](methods/messages/search_global.md) |
@@ -373,6 +397,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.send_resold_gift` | [api/methods/payments/send_resold_gift.md](methods/payments/send_resold_gift.md) |
 | `pyrogram.Client.send_rich_message` | [api/methods/messages/send_rich_message.md](methods/messages/send_rich_message.md) |
 | `pyrogram.Client.send_rich_message_draft` | [api/methods/messages/send_rich_message_draft.md](methods/messages/send_rich_message_draft.md) |
+| `pyrogram.Client.send_shared_widget` | [api/methods/widgets/send_shared_widget.md](methods/widgets/send_shared_widget.md) |
 | `pyrogram.Client.send_stake_dice` | [api/methods/messages/send_stake_dice.md](methods/messages/send_stake_dice.md) |
 | `pyrogram.Client.send_sticker` | [api/methods/messages/send_sticker.md](methods/messages/send_sticker.md) |
 | `pyrogram.Client.send_story` | [api/methods/users/send_story.md](methods/users/send_story.md) |
@@ -386,10 +411,16 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.send_video_note` | [api/methods/messages/send_video_note.md](methods/messages/send_video_note.md) |
 | `pyrogram.Client.send_voice` | [api/methods/messages/send_voice.md](methods/messages/send_voice.md) |
 | `pyrogram.Client.send_web_page` | [api/methods/messages/send_web_page.md](methods/messages/send_web_page.md) |
+| `pyrogram.Client.send_widget` | [api/methods/widgets/send_widget.md](methods/widgets/send_widget.md) |
 | `pyrogram.Client.set_administrator_title` | [api/methods/chats/set_administrator_title.md](methods/chats/set_administrator_title.md) |
 | `pyrogram.Client.set_bot_commands` | [api/methods/bots/set_bot_commands.md](methods/bots/set_bot_commands.md) |
 | `pyrogram.Client.set_bot_default_privileges` | [api/methods/bots/set_bot_default_privileges.md](methods/bots/set_bot_default_privileges.md) |
 | `pyrogram.Client.set_bot_info` | [api/methods/bots/set_bot_info.md](methods/bots/set_bot_info.md) |
+| `pyrogram.Client.set_business_account_bio` | [api/methods/business/set_business_account_bio.md](methods/business/set_business_account_bio.md) |
+| `pyrogram.Client.set_business_account_gift_settings` | [api/methods/business/set_business_account_gift_settings.md](methods/business/set_business_account_gift_settings.md) |
+| `pyrogram.Client.set_business_account_name` | [api/methods/business/set_business_account_name.md](methods/business/set_business_account_name.md) |
+| `pyrogram.Client.set_business_account_profile_photo` | [api/methods/business/set_business_account_profile_photo.md](methods/business/set_business_account_profile_photo.md) |
+| `pyrogram.Client.set_business_account_username` | [api/methods/business/set_business_account_username.md](methods/business/set_business_account_username.md) |
 | `pyrogram.Client.set_chat_description` | [api/methods/chats/set_chat_description.md](methods/chats/set_chat_description.md) |
 | `pyrogram.Client.set_chat_draft_message` | [api/methods/messages/set_chat_draft_message.md](methods/messages/set_chat_draft_message.md) |
 | `pyrogram.Client.set_chat_join_by_request` | [api/methods/chats/set_chat_join_by_request.md](methods/chats/set_chat_join_by_request.md) |
@@ -398,9 +429,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.set_chat_permissions` | [api/methods/chats/set_chat_permissions.md](methods/chats/set_chat_permissions.md) |
 | `pyrogram.Client.set_chat_photo` | [api/methods/chats/set_chat_photo.md](methods/chats/set_chat_photo.md) |
 | `pyrogram.Client.set_chat_protected_content` | [api/methods/chats/set_chat_protected_content.md](methods/chats/set_chat_protected_content.md) |
+| `pyrogram.Client.set_chat_sticker_set` | [api/methods/stickers/set_chat_sticker_set.md](methods/stickers/set_chat_sticker_set.md) |
 | `pyrogram.Client.set_chat_title` | [api/methods/chats/set_chat_title.md](methods/chats/set_chat_title.md) |
 | `pyrogram.Client.set_chat_username` | [api/methods/chats/set_chat_username.md](methods/chats/set_chat_username.md) |
 | `pyrogram.Client.set_community_collapsed` | [api/methods/communities/set_community_collapsed.md](methods/communities/set_community_collapsed.md) |
+| `pyrogram.Client.set_custom_emoji_sticker_set_thumbnail` | [api/methods/stickers/set_custom_emoji_sticker_set_thumbnail.md](methods/stickers/set_custom_emoji_sticker_set_thumbnail.md) |
 | `pyrogram.Client.set_emoji_status` | [api/methods/users/set_emoji_status.md](methods/users/set_emoji_status.md) |
 | `pyrogram.Client.set_game_score` | [api/methods/bots/set_game_score.md](methods/bots/set_game_score.md) |
 | `pyrogram.Client.set_gift_resale_price` | [api/methods/payments/set_gift_resale_price.md](methods/payments/set_gift_resale_price.md) |
@@ -409,8 +442,15 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.set_profile_photo` | [api/methods/users/set_profile_photo.md](methods/users/set_profile_photo.md) |
 | `pyrogram.Client.set_send_as_chat` | [api/methods/chats/set_send_as_chat.md](methods/chats/set_send_as_chat.md) |
 | `pyrogram.Client.set_slow_mode` | [api/methods/chats/set_slow_mode.md](methods/chats/set_slow_mode.md) |
+| `pyrogram.Client.set_sticker_emoji_list` | [api/methods/stickers/set_sticker_emoji_list.md](methods/stickers/set_sticker_emoji_list.md) |
+| `pyrogram.Client.set_sticker_keywords` | [api/methods/stickers/set_sticker_keywords.md](methods/stickers/set_sticker_keywords.md) |
+| `pyrogram.Client.set_sticker_mask_position` | [api/methods/stickers/set_sticker_mask_position.md](methods/stickers/set_sticker_mask_position.md) |
+| `pyrogram.Client.set_sticker_position_in_set` | [api/methods/stickers/set_sticker_position_in_set.md](methods/stickers/set_sticker_position_in_set.md) |
+| `pyrogram.Client.set_sticker_set_thumbnail` | [api/methods/stickers/set_sticker_set_thumbnail.md](methods/stickers/set_sticker_set_thumbnail.md) |
+| `pyrogram.Client.set_sticker_set_title` | [api/methods/stickers/set_sticker_set_title.md](methods/stickers/set_sticker_set_title.md) |
 | `pyrogram.Client.set_todo_tasks_completion` | [api/methods/messages/set_todo_tasks_completion.md](methods/messages/set_todo_tasks_completion.md) |
 | `pyrogram.Client.set_ton_connect_session_wallet_client_id` | [api/methods/wallet/set_ton_connect_session_wallet_client_id.md](methods/wallet/set_ton_connect_session_wallet_client_id.md) |
+| `pyrogram.Client.set_user_emoji_status` | [api/methods/bots/set_user_emoji_status.md](methods/bots/set_user_emoji_status.md) |
 | `pyrogram.Client.set_username` | [api/methods/users/set_username.md](methods/users/set_username.md) |
 | `pyrogram.Client.share_chat_with_bot` | [api/methods/bots/share_chat_with_bot.md](methods/bots/share_chat_with_bot.md) |
 | `pyrogram.Client.share_users_with_bot` | [api/methods/bots/share_users_with_bot.md](methods/bots/share_users_with_bot.md) |
@@ -423,6 +463,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.stop` | [api/methods/utilities/stop.md](methods/utilities/stop.md) |
 | `pyrogram.Client.stop_listener` | [api/methods/pyromod/stop_listener.md](methods/pyromod/stop_listener.md) |
 | `pyrogram.Client.stop_listening` | [api/methods/pyromod/stop_listening.md](methods/pyromod/stop_listening.md) |
+| `pyrogram.Client.stop_message_live_location` | [api/methods/messages/stop_message_live_location.md](methods/messages/stop_message_live_location.md) |
 | `pyrogram.Client.stop_pending_message` | [api/methods/messages/stop_pending_message.md](methods/messages/stop_pending_message.md) |
 | `pyrogram.Client.stop_poll` | [api/methods/messages/stop_poll.md](methods/messages/stop_poll.md) |
 | `pyrogram.Client.stop_transmission` | [api/methods/utilities/stop_transmission.md](methods/utilities/stop_transmission.md) |
@@ -450,6 +491,9 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.update_personal_chat` | [api/methods/users/update_personal_chat.md](methods/users/update_personal_chat.md) |
 | `pyrogram.Client.update_profile` | [api/methods/users/update_profile.md](methods/users/update_profile.md) |
 | `pyrogram.Client.upgrade_gift` | [api/methods/payments/upgrade_gift.md](methods/payments/upgrade_gift.md) |
+| `pyrogram.Client.upload_sticker_file` | [api/methods/stickers/upload_sticker_file.md](methods/stickers/upload_sticker_file.md) |
+| `pyrogram.Client.verify_chat` | [api/methods/bots/verify_chat.md](methods/bots/verify_chat.md) |
+| `pyrogram.Client.verify_user` | [api/methods/bots/verify_user.md](methods/bots/verify_user.md) |
 | `pyrogram.Client.vote_poll` | [api/methods/messages/vote_poll.md](methods/messages/vote_poll.md) |
 | `pyrogram.Client.wait_for_callback_query` | [api/methods/pyromod/wait_for_callback_query.md](methods/pyromod/wait_for_callback_query.md) |
 | `pyrogram.Client.wait_for_message` | [api/methods/pyromod/wait_for_message.md](methods/pyromod/wait_for_message.md) |
@@ -474,6 +518,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.enums.GiftAttributeType` | [api/enums/GiftAttributeType.md](enums/GiftAttributeType.md) |
 | `pyrogram.enums.GiftForResaleOrder` | [api/enums/GiftForResaleOrder.md](enums/GiftForResaleOrder.md) |
 | `pyrogram.enums.ListenerTypes` | [api/enums/ListenerTypes.md](enums/ListenerTypes.md) |
+| `pyrogram.enums.MaskPoint` | [api/enums/MaskPoint.md](enums/MaskPoint.md) |
 | `pyrogram.enums.MessageEntityType` | [api/enums/MessageEntityType.md](enums/MessageEntityType.md) |
 | `pyrogram.enums.MessageMediaType` | [api/enums/MessageMediaType.md](enums/MessageMediaType.md) |
 | `pyrogram.enums.MessageOriginType` | [api/enums/MessageOriginType.md](enums/MessageOriginType.md) |
@@ -489,6 +534,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.enums.ReplyColor` | [api/enums/ReplyColor.md](enums/ReplyColor.md) |
 | `pyrogram.enums.ReportResultType` | [api/enums/ReportResultType.md](enums/ReportResultType.md) |
 | `pyrogram.enums.SentCodeType` | [api/enums/SentCodeType.md](enums/SentCodeType.md) |
+| `pyrogram.enums.StickerFormat` | [api/enums/StickerFormat.md](enums/StickerFormat.md) |
 | `pyrogram.enums.StoriesPrivacyRules` | [api/enums/StoriesPrivacyRules.md](enums/StoriesPrivacyRules.md) |
 | `pyrogram.enums.StoryPrivacy` | [api/enums/StoryPrivacy.md](enums/StoryPrivacy.md) |
 | `pyrogram.enums.TonConnectSessionState` | [api/enums/TonConnectSessionState.md](enums/TonConnectSessionState.md) |
@@ -1309,6 +1355,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.handlers.PreCheckoutQueryHandler` | [api/handlers/PreCheckoutQueryHandler.md](handlers/PreCheckoutQueryHandler.md) |
 | `pyrogram.handlers.PurchasedPaidMediaHandler` | [api/handlers/PurchasedPaidMediaHandler.md](handlers/PurchasedPaidMediaHandler.md) |
 | `pyrogram.handlers.RawUpdateHandler` | [api/handlers/RawUpdateHandler.md](handlers/RawUpdateHandler.md) |
+| `pyrogram.handlers.SharedWidgetQueryHandler` | [api/handlers/SharedWidgetQueryHandler.md](handlers/SharedWidgetQueryHandler.md) |
 | `pyrogram.handlers.ShippingQueryHandler` | [api/handlers/ShippingQueryHandler.md](handlers/ShippingQueryHandler.md) |
 | `pyrogram.handlers.StoryHandler` | [api/handlers/StoryHandler.md](handlers/StoryHandler.md) |
 | `pyrogram.handlers.TonConnectPendingDisconnectHandler` | [api/handlers/TonConnectPendingDisconnectHandler.md](handlers/TonConnectPendingDisconnectHandler.md) |
@@ -1317,6 +1364,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.handlers.TonWalletStateHandler` | [api/handlers/TonWalletStateHandler.md](handlers/TonWalletStateHandler.md) |
 | `pyrogram.handlers.UserStatusHandler` | [api/handlers/UserStatusHandler.md](handlers/UserStatusHandler.md) |
 | `pyrogram.handlers.UserSubscriptionUpdatedHandler` | [api/handlers/UserSubscriptionUpdatedHandler.md](handlers/UserSubscriptionUpdatedHandler.md) |
+| `pyrogram.handlers.WidgetQueryHandler` | [api/handlers/WidgetQueryHandler.md](handlers/WidgetQueryHandler.md) |
 | `pyrogram.raw.base.AccessPointRule` | [api/raw/base/root-a.md](raw/base/root-a.md#accesspointrule) |
 | `pyrogram.raw.base.AccessSettings` | [api/raw/base/bots-a.md](raw/base/bots-a.md#accesssettings) |
 | `pyrogram.raw.base.AccountDaysTTL` | [api/raw/base/root-a.md](raw/base/root-a.md#accountdaysttl) |
@@ -1375,6 +1423,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.BotResults` | [api/raw/base/messages-b.md](raw/base/messages-b.md#botresults) |
 | `pyrogram.raw.base.BotVerification` | [api/raw/base/root-b.md](raw/base/root-b.md#botverification) |
 | `pyrogram.raw.base.BotVerifierSettings` | [api/raw/base/root-b.md](raw/base/root-b.md#botverifiersettings) |
+| `pyrogram.raw.base.BotWidgetQueryAnswer` | [api/raw/base/messages-b.md](raw/base/messages-b.md#botwidgetqueryanswer) |
 | `pyrogram.raw.base.BroadcastStats` | [api/raw/base/stats-b.md](raw/base/stats-b.md#broadcaststats) |
 | `pyrogram.raw.base.BusinessAwayMessage` | [api/raw/base/root-b.md](raw/base/root-b.md#businessawaymessage) |
 | `pyrogram.raw.base.BusinessAwayMessageSchedule` | [api/raw/base/root-b.md](raw/base/root-b.md#businessawaymessageschedule) |
@@ -1390,6 +1439,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.BusinessWorkHours` | [api/raw/base/root-b.md](raw/base/root-b.md#businessworkhours) |
 | `pyrogram.raw.base.ButtonType` | [api/raw/base/root-b.md](raw/base/root-b.md#buttontype) |
 | `pyrogram.raw.base.CanSendStoryCount` | [api/raw/base/stories-c.md](raw/base/stories-c.md#cansendstorycount) |
+| `pyrogram.raw.base.Card` | [api/raw/base/wallet-c.md](raw/base/wallet-c.md#card) |
+| `pyrogram.raw.base.CardSticker` | [api/raw/base/wallet-c.md](raw/base/wallet-c.md#cardsticker) |
 | `pyrogram.raw.base.CdnConfig` | [api/raw/base/root-c.md](raw/base/root-c.md#cdnconfig) |
 | `pyrogram.raw.base.CdnFile` | [api/raw/base/upload-c.md](raw/base/upload-c.md#cdnfile) |
 | `pyrogram.raw.base.CdnPublicKey` | [api/raw/base/root-c.md](raw/base/root-c.md#cdnpublickey) |
@@ -1500,6 +1551,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.ExportedInvites` | [api/raw/base/chatlists-e.md](raw/base/chatlists-e.md#exportedinvites) |
 | `pyrogram.raw.base.ExportedInvoice` | [api/raw/base/payments-e.md](raw/base/payments-e.md#exportedinvoice) |
 | `pyrogram.raw.base.ExportedMessageLink` | [api/raw/base/root-e.md](raw/base/root-e.md#exportedmessagelink) |
+| `pyrogram.raw.base.ExportedNoPaidMessagesToken` | [api/raw/base/root-e.md](raw/base/root-e.md#exportednopaidmessagestoken) |
 | `pyrogram.raw.base.ExportedStoryLink` | [api/raw/base/root-e.md](raw/base/root-e.md#exportedstorylink) |
 | `pyrogram.raw.base.FactCheck` | [api/raw/base/root-f.md](raw/base/root-f.md#factcheck) |
 | `pyrogram.raw.base.FavedStickers` | [api/raw/base/messages-f.md](raw/base/messages-f.md#favedstickers) |
@@ -1606,8 +1658,10 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.InputStorePaymentPurpose` | [api/raw/base/root-i.md](raw/base/root-i.md#inputstorepaymentpurpose) |
 | `pyrogram.raw.base.InputTheme` | [api/raw/base/root-i.md](raw/base/root-i.md#inputtheme) |
 | `pyrogram.raw.base.InputThemeSettings` | [api/raw/base/root-i.md](raw/base/root-i.md#inputthemesettings) |
+| `pyrogram.raw.base.InputTonConnectOauthSession` | [api/raw/base/root-i.md](raw/base/root-i.md#inputtonconnectoauthsession) |
 | `pyrogram.raw.base.InputUser` | [api/raw/base/root-i.md](raw/base/root-i.md#inputuser) |
 | `pyrogram.raw.base.InputWallPaper` | [api/raw/base/root-i.md](raw/base/root-i.md#inputwallpaper) |
+| `pyrogram.raw.base.InputWalletCardSticker` | [api/raw/base/root-i.md](raw/base/root-i.md#inputwalletcardsticker) |
 | `pyrogram.raw.base.InputWalletReplacement` | [api/raw/base/root-i.md](raw/base/root-i.md#inputwalletreplacement) |
 | `pyrogram.raw.base.InputWebDocument` | [api/raw/base/root-i.md](raw/base/root-i.md#inputwebdocument) |
 | `pyrogram.raw.base.InputWebFileLocation` | [api/raw/base/root-i.md](raw/base/root-i.md#inputwebfilelocation) |
@@ -1825,6 +1879,9 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.ServerDHInnerData` | [api/raw/base/root-s.md](raw/base/root-s.md#serverdhinnerdata) |
 | `pyrogram.raw.base.ServerDHParams` | [api/raw/base/root-s.md](raw/base/root-s.md#serverdhparams) |
 | `pyrogram.raw.base.SetClientDHParamsAnswer` | [api/raw/base/root-s.md](raw/base/root-s.md#setclientdhparamsanswer) |
+| `pyrogram.raw.base.ShareTheme` | [api/raw/base/root-s.md](raw/base/root-s.md#sharetheme) |
+| `pyrogram.raw.base.ShareThemeBackdropOption` | [api/raw/base/root-s.md](raw/base/root-s.md#sharethemebackdropoption) |
+| `pyrogram.raw.base.ShareThemeBackdrops` | [api/raw/base/root-s.md](raw/base/root-s.md#sharethemebackdrops) |
 | `pyrogram.raw.base.ShippingOption` | [api/raw/base/root-s.md](raw/base/root-s.md#shippingoption) |
 | `pyrogram.raw.base.SmsJob` | [api/raw/base/root-s.md](raw/base/root-s.md#smsjob) |
 | `pyrogram.raw.base.SponsoredMessage` | [api/raw/base/root-s.md](raw/base/root-s.md#sponsoredmessage) |
@@ -1848,6 +1905,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.StarGiftBackground` | [api/raw/base/root-s.md](raw/base/root-s.md#stargiftbackground) |
 | `pyrogram.raw.base.StarGiftCollection` | [api/raw/base/root-s.md](raw/base/root-s.md#stargiftcollection) |
 | `pyrogram.raw.base.StarGiftCollections` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftcollections) |
+| `pyrogram.raw.base.StarGiftDepositPayload` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftdepositpayload) |
 | `pyrogram.raw.base.StarGiftUpgradeAttributes` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.base.StarGiftUpgradePreview` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradepreview) |
 | `pyrogram.raw.base.StarGiftUpgradePrice` | [api/raw/base/root-s.md](raw/base/root-s.md#stargiftupgradeprice) |
@@ -1942,6 +2000,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.UserInfo` | [api/raw/base/help-u.md](raw/base/help-u.md#userinfo) |
 | `pyrogram.raw.base.UserProfilePhoto` | [api/raw/base/root-u.md](raw/base/root-u.md#userprofilephoto) |
 | `pyrogram.raw.base.UserStatus` | [api/raw/base/root-u.md](raw/base/root-u.md#userstatus) |
+| `pyrogram.raw.base.UserWallet` | [api/raw/base/root-u.md](raw/base/root-u.md#userwallet) |
 | `pyrogram.raw.base.Username` | [api/raw/base/root-u.md](raw/base/root-u.md#username) |
 | `pyrogram.raw.base.Users` | [api/raw/base/users-u.md](raw/base/users-u.md#users) |
 | `pyrogram.raw.base.ValidatedRequestedInfo` | [api/raw/base/payments-v.md](raw/base/payments-v.md#validatedrequestedinfo) |
@@ -1967,6 +2026,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.WebViewMessageSent` | [api/raw/base/root-w.md](raw/base/root-w.md#webviewmessagesent) |
 | `pyrogram.raw.base.WebViewResult` | [api/raw/base/root-w.md](raw/base/root-w.md#webviewresult) |
 | `pyrogram.raw.base.WelcomeMessages` | [api/raw/base/ephemeral-w.md](raw/base/ephemeral-w.md#welcomemessages) |
+| `pyrogram.raw.base.WidgetPublicData` | [api/raw/base/messages-w.md](raw/base/messages-w.md#widgetpublicdata) |
+| `pyrogram.raw.base.WidgetQueryType` | [api/raw/base/root-w.md](raw/base/root-w.md#widgetquerytype) |
 | `pyrogram.raw.base.account.AuthorizationForm` | [api/raw/base/account-a.md](raw/base/account-a.md#authorizationform) |
 | `pyrogram.raw.base.account.Authorizations` | [api/raw/base/account-a.md](raw/base/account-a.md#authorizations) |
 | `pyrogram.raw.base.account.AutoDownloadSettings` | [api/raw/base/account-a.md](raw/base/account-a.md#autodownloadsettings) |
@@ -2066,6 +2127,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.messages.BotCallbackAnswer` | [api/raw/base/messages-b.md](raw/base/messages-b.md#botcallbackanswer) |
 | `pyrogram.raw.base.messages.BotPreparedInlineMessage` | [api/raw/base/messages-b.md](raw/base/messages-b.md#botpreparedinlinemessage) |
 | `pyrogram.raw.base.messages.BotResults` | [api/raw/base/messages-b.md](raw/base/messages-b.md#botresults) |
+| `pyrogram.raw.base.messages.BotWidgetQueryAnswer` | [api/raw/base/messages-b.md](raw/base/messages-b.md#botwidgetqueryanswer) |
 | `pyrogram.raw.base.messages.ChatAdminsWithInvites` | [api/raw/base/messages-c.md](raw/base/messages-c.md#chatadminswithinvites) |
 | `pyrogram.raw.base.messages.ChatFull` | [api/raw/base/messages-c.md](raw/base/messages-c.md#chatfull) |
 | `pyrogram.raw.base.messages.ChatInviteImporters` | [api/raw/base/messages-c.md](raw/base/messages-c.md#chatinviteimporters) |
@@ -2121,6 +2183,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.messages.VotesList` | [api/raw/base/messages-v.md](raw/base/messages-v.md#voteslist) |
 | `pyrogram.raw.base.messages.WebPage` | [api/raw/base/messages-w.md](raw/base/messages-w.md#webpage) |
 | `pyrogram.raw.base.messages.WebPagePreview` | [api/raw/base/messages-w.md](raw/base/messages-w.md#webpagepreview) |
+| `pyrogram.raw.base.messages.WidgetPublicData` | [api/raw/base/messages-w.md](raw/base/messages-w.md#widgetpublicdata) |
 | `pyrogram.raw.base.payments.BankCardData` | [api/raw/base/payments-b.md](raw/base/payments-b.md#bankcarddata) |
 | `pyrogram.raw.base.payments.CheckCanSendGiftResult` | [api/raw/base/payments-c.md](raw/base/payments-c.md#checkcansendgiftresult) |
 | `pyrogram.raw.base.payments.CheckedGiftCode` | [api/raw/base/payments-c.md](raw/base/payments-c.md#checkedgiftcode) |
@@ -2138,6 +2201,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.payments.StarGiftAuctionAcquiredGifts` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftauctionacquiredgifts) |
 | `pyrogram.raw.base.payments.StarGiftAuctionState` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftauctionstate) |
 | `pyrogram.raw.base.payments.StarGiftCollections` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftcollections) |
+| `pyrogram.raw.base.payments.StarGiftDepositPayload` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftdepositpayload) |
 | `pyrogram.raw.base.payments.StarGiftUpgradeAttributes` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.base.payments.StarGiftUpgradePreview` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradepreview) |
 | `pyrogram.raw.base.payments.StarGiftWithdrawalUrl` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftwithdrawalurl) |
@@ -2193,6 +2257,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.users.SavedMusic` | [api/raw/base/users-s.md](raw/base/users-s.md#savedmusic) |
 | `pyrogram.raw.base.users.UserFull` | [api/raw/base/users-u.md](raw/base/users-u.md#userfull) |
 | `pyrogram.raw.base.users.Users` | [api/raw/base/users-u.md](raw/base/users-u.md#users) |
+| `pyrogram.raw.base.wallet.Card` | [api/raw/base/wallet-c.md](raw/base/wallet-c.md#card) |
+| `pyrogram.raw.base.wallet.CardSticker` | [api/raw/base/wallet-c.md](raw/base/wallet-c.md#cardsticker) |
 | `pyrogram.raw.base.wallet.EncryptedSecretPhrasePart` | [api/raw/base/wallet-e.md](raw/base/wallet-e.md#encryptedsecretphrasepart) |
 | `pyrogram.raw.base.wallet.ExistingBalance` | [api/raw/base/wallet-e.md](raw/base/wallet-e.md#existingbalance) |
 | `pyrogram.raw.base.wallet.HolderDc` | [api/raw/base/wallet-h.md](raw/base/wallet-h.md#holderdc) |
@@ -2354,6 +2420,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.DeleteSavedHistory` | [api/raw/functions/messages-d.md](raw/functions/messages-d.md#deletesavedhistory) |
 | `pyrogram.raw.functions.DeleteScheduledMessages` | [api/raw/functions/messages-d.md](raw/functions/messages-d.md#deletescheduledmessages) |
 | `pyrogram.raw.functions.DeleteSecureValue` | [api/raw/functions/account-d.md](raw/functions/account-d.md#deletesecurevalue) |
+| `pyrogram.raw.functions.DeleteStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#deletestargift) |
 | `pyrogram.raw.functions.DeleteStarGiftCollection` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#deletestargiftcollection) |
 | `pyrogram.raw.functions.DeleteStickerSet` | [api/raw/functions/stickers-d.md](raw/functions/stickers-d.md#deletestickerset) |
 | `pyrogram.raw.functions.DeleteStories` | [api/raw/functions/stories-d.md](raw/functions/stories-d.md#deletestories) |
@@ -2361,6 +2428,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.DeleteTopicHistory` | [api/raw/functions/messages-d.md](raw/functions/messages-d.md#deletetopichistory) |
 | `pyrogram.raw.functions.DeleteWebBrowserSettingsExceptions` | [api/raw/functions/account-d.md](raw/functions/account-d.md#deletewebbrowsersettingsexceptions) |
 | `pyrogram.raw.functions.DeleteWelcomeMessage` | [api/raw/functions/ephemeral-d.md](raw/functions/ephemeral-d.md#deletewelcomemessage) |
+| `pyrogram.raw.functions.DepositStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#depositstargift) |
 | `pyrogram.raw.functions.DestroyAuthKey` | [api/raw/functions/root-d.md](raw/functions/root-d.md#destroyauthkey) |
 | `pyrogram.raw.functions.DestroySession` | [api/raw/functions/root-d.md](raw/functions/root-d.md#destroysession) |
 | `pyrogram.raw.functions.DisableBackup` | [api/raw/functions/wallet-d.md](raw/functions/wallet-d.md#disablebackup) |
@@ -2369,6 +2437,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.DiscardEncryption` | [api/raw/functions/messages-d.md](raw/functions/messages-d.md#discardencryption) |
 | `pyrogram.raw.functions.DiscardGroupCall` | [api/raw/functions/phone-d.md](raw/functions/phone-d.md#discardgroupcall) |
 | `pyrogram.raw.functions.DismissSuggestion` | [api/raw/functions/help-d.md](raw/functions/help-d.md#dismisssuggestion) |
+| `pyrogram.raw.functions.DisplayStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#displaystargift) |
 | `pyrogram.raw.functions.DropTempAuthKeys` | [api/raw/functions/auth-d.md](raw/functions/auth-d.md#droptempauthkeys) |
 | `pyrogram.raw.functions.EditAccessSettings` | [api/raw/functions/bots-e.md](raw/functions/bots-e.md#editaccesssettings) |
 | `pyrogram.raw.functions.EditAdmin` | [api/raw/functions/channels-e.md](raw/functions/channels-e.md#editadmin) |
@@ -2390,8 +2459,10 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.EditGroupCallParticipant` | [api/raw/functions/phone-e.md](raw/functions/phone-e.md#editgroupcallparticipant) |
 | `pyrogram.raw.functions.EditGroupCallTitle` | [api/raw/functions/phone-e.md](raw/functions/phone-e.md#editgroupcalltitle) |
 | `pyrogram.raw.functions.EditInlineBotMessage` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editinlinebotmessage) |
+| `pyrogram.raw.functions.EditInlineBotMessageWidgetData` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editinlinebotmessagewidgetdata) |
 | `pyrogram.raw.functions.EditLocation` | [api/raw/functions/channels-e.md](raw/functions/channels-e.md#editlocation) |
 | `pyrogram.raw.functions.EditMessage` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editmessage) |
+| `pyrogram.raw.functions.EditMessageWidgetData` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editmessagewidgetdata) |
 | `pyrogram.raw.functions.EditPeerFolders` | [api/raw/functions/folders-e.md](raw/functions/folders-e.md#editpeerfolders) |
 | `pyrogram.raw.functions.EditPhoto` | [api/raw/functions/channels-e.md](raw/functions/channels-e.md#editphoto) |
 | `pyrogram.raw.functions.EditPreviewMedia` | [api/raw/functions/bots-e.md](raw/functions/bots-e.md#editpreviewmedia) |
@@ -2399,6 +2470,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.EditStory` | [api/raw/functions/stories-e.md](raw/functions/stories-e.md#editstory) |
 | `pyrogram.raw.functions.EditTitle` | [api/raw/functions/channels-e.md](raw/functions/channels-e.md#edittitle) |
 | `pyrogram.raw.functions.EditUserInfo` | [api/raw/functions/help-e.md](raw/functions/help-e.md#edituserinfo) |
+| `pyrogram.raw.functions.EditWidgetData` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editwidgetdata) |
 | `pyrogram.raw.functions.EnableBackup` | [api/raw/functions/wallet-e.md](raw/functions/wallet-e.md#enablebackup) |
 | `pyrogram.raw.functions.ExportAuthorization` | [api/raw/functions/auth-e.md](raw/functions/auth-e.md#exportauthorization) |
 | `pyrogram.raw.functions.ExportBotToken` | [api/raw/functions/bots-e.md](raw/functions/bots-e.md#exportbottoken) |
@@ -2409,6 +2481,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.ExportInvoice` | [api/raw/functions/payments-e.md](raw/functions/payments-e.md#exportinvoice) |
 | `pyrogram.raw.functions.ExportLoginToken` | [api/raw/functions/auth-e.md](raw/functions/auth-e.md#exportlogintoken) |
 | `pyrogram.raw.functions.ExportMessageLink` | [api/raw/functions/channels-e.md](raw/functions/channels-e.md#exportmessagelink) |
+| `pyrogram.raw.functions.ExportNoPaidMessagesToken` | [api/raw/functions/contacts-e.md](raw/functions/contacts-e.md#exportnopaidmessagestoken) |
 | `pyrogram.raw.functions.ExportSecretPhrase` | [api/raw/functions/wallet-e.md](raw/functions/wallet-e.md#exportsecretphrase) |
 | `pyrogram.raw.functions.ExportStoryLink` | [api/raw/functions/stories-e.md](raw/functions/stories-e.md#exportstorylink) |
 | `pyrogram.raw.functions.FaveSticker` | [api/raw/functions/messages-f.md](raw/functions/messages-f.md#favesticker) |
@@ -2458,6 +2531,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.GetBotInfo` | [api/raw/functions/bots-g.md](raw/functions/bots-g.md#getbotinfo) |
 | `pyrogram.raw.functions.GetBotMenuButton` | [api/raw/functions/bots-g.md](raw/functions/bots-g.md#getbotmenubutton) |
 | `pyrogram.raw.functions.GetBotRecommendations` | [api/raw/functions/bots-g.md](raw/functions/bots-g.md#getbotrecommendations) |
+| `pyrogram.raw.functions.GetBotWidgetQueryAnswer` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getbotwidgetqueryanswer) |
 | `pyrogram.raw.functions.GetBroadcastStats` | [api/raw/functions/stats-g.md](raw/functions/stats-g.md#getbroadcaststats) |
 | `pyrogram.raw.functions.GetBusinessChatLinks` | [api/raw/functions/account-g.md](raw/functions/account-g.md#getbusinesschatlinks) |
 | `pyrogram.raw.functions.GetCallConfig` | [api/raw/functions/phone-g.md](raw/functions/phone-g.md#getcallconfig) |
@@ -2649,6 +2723,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.GetSearchResultsPositions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsearchresultspositions) |
 | `pyrogram.raw.functions.GetSecureValue` | [api/raw/functions/account-g.md](raw/functions/account-g.md#getsecurevalue) |
 | `pyrogram.raw.functions.GetSendAs` | [api/raw/functions/channels-g.md](raw/functions/channels-g.md#getsendas) |
+| `pyrogram.raw.functions.GetShareThemeBackdrops` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsharethemebackdrops) |
 | `pyrogram.raw.functions.GetSmsJob` | [api/raw/functions/smsjobs-g.md](raw/functions/smsjobs-g.md#getsmsjob) |
 | `pyrogram.raw.functions.GetSplitRanges` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsplitranges) |
 | `pyrogram.raw.functions.GetSponsoredMessages` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsponsoredmessages) |
@@ -2702,6 +2777,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.GetTransactions` | [api/raw/functions/wallet-g.md](raw/functions/wallet-g.md#gettransactions) |
 | `pyrogram.raw.functions.GetTransactionsByIDs` | [api/raw/functions/wallet-g.md](raw/functions/wallet-g.md#gettransactionsbyids) |
 | `pyrogram.raw.functions.GetTransactionsByMsgHash` | [api/raw/functions/wallet-g.md](raw/functions/wallet-g.md#gettransactionsbymsghash) |
+| `pyrogram.raw.functions.GetTranscriptionLangs` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettranscriptionlangs) |
 | `pyrogram.raw.functions.GetUniqueGiftChatThemes` | [api/raw/functions/account-g.md](raw/functions/account-g.md#getuniquegiftchatthemes) |
 | `pyrogram.raw.functions.GetUniqueStarGift` | [api/raw/functions/payments-g.md](raw/functions/payments-g.md#getuniquestargift) |
 | `pyrogram.raw.functions.GetUniqueStarGiftValueInfo` | [api/raw/functions/payments-g.md](raw/functions/payments-g.md#getuniquestargiftvalueinfo) |
@@ -2721,6 +2797,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.GetWebPage` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getwebpage) |
 | `pyrogram.raw.functions.GetWebPagePreview` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getwebpagepreview) |
 | `pyrogram.raw.functions.GetWelcomeMessages` | [api/raw/functions/ephemeral-g.md](raw/functions/ephemeral-g.md#getwelcomemessages) |
+| `pyrogram.raw.functions.GetWidgetPublicData` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getwidgetpublicdata) |
 | `pyrogram.raw.functions.HideAllChatJoinRequests` | [api/raw/functions/messages-h.md](raw/functions/messages-h.md#hideallchatjoinrequests) |
 | `pyrogram.raw.functions.HideChatJoinRequest` | [api/raw/functions/messages-h.md](raw/functions/messages-h.md#hidechatjoinrequest) |
 | `pyrogram.raw.functions.HideChatlistUpdates` | [api/raw/functions/chatlists-h.md](raw/functions/chatlists-h.md#hidechatlistupdates) |
@@ -2732,6 +2809,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.ImportContactToken` | [api/raw/functions/contacts-i.md](raw/functions/contacts-i.md#importcontacttoken) |
 | `pyrogram.raw.functions.ImportContacts` | [api/raw/functions/contacts-i.md](raw/functions/contacts-i.md#importcontacts) |
 | `pyrogram.raw.functions.ImportLoginToken` | [api/raw/functions/auth-i.md](raw/functions/auth-i.md#importlogintoken) |
+| `pyrogram.raw.functions.ImportNoPaidMessagesToken` | [api/raw/functions/contacts-i.md](raw/functions/contacts-i.md#importnopaidmessagestoken) |
 | `pyrogram.raw.functions.ImportWebTokenAuthorization` | [api/raw/functions/auth-i.md](raw/functions/auth-i.md#importwebtokenauthorization) |
 | `pyrogram.raw.functions.IncrementStoryViews` | [api/raw/functions/stories-i.md](raw/functions/stories-i.md#incrementstoryviews) |
 | `pyrogram.raw.functions.InitConnection` | [api/raw/functions/root-i.md](raw/functions/root-i.md#initconnection) |
@@ -2932,7 +3010,9 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.SetBotPrecheckoutResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotprecheckoutresults) |
 | `pyrogram.raw.functions.SetBotShippingResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotshippingresults) |
 | `pyrogram.raw.functions.SetBotUpdatesStatus` | [api/raw/functions/help-s.md](raw/functions/help-s.md#setbotupdatesstatus) |
+| `pyrogram.raw.functions.SetBotWidgetQueryAnswer` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotwidgetqueryanswer) |
 | `pyrogram.raw.functions.SetCallRating` | [api/raw/functions/phone-s.md](raw/functions/phone-s.md#setcallrating) |
+| `pyrogram.raw.functions.SetCardStickers` | [api/raw/functions/wallet-s.md](raw/functions/wallet-s.md#setcardstickers) |
 | `pyrogram.raw.functions.SetChatAvailableReactions` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchatavailablereactions) |
 | `pyrogram.raw.functions.SetChatTheme` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchattheme) |
 | `pyrogram.raw.functions.SetChatWallPaper` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchatwallpaper) |
@@ -2955,6 +3035,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.SetPrivacy` | [api/raw/functions/account-s.md](raw/functions/account-s.md#setprivacy) |
 | `pyrogram.raw.functions.SetReactionsNotifySettings` | [api/raw/functions/account-s.md](raw/functions/account-s.md#setreactionsnotifysettings) |
 | `pyrogram.raw.functions.SetSecureValueErrors` | [api/raw/functions/users-s.md](raw/functions/users-s.md#setsecurevalueerrors) |
+| `pyrogram.raw.functions.SetShareTheme` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setsharetheme) |
 | `pyrogram.raw.functions.SetStickerSetThumb` | [api/raw/functions/stickers-s.md](raw/functions/stickers-s.md#setstickersetthumb) |
 | `pyrogram.raw.functions.SetStickers` | [api/raw/functions/channels-s.md](raw/functions/channels-s.md#setstickers) |
 | `pyrogram.raw.functions.SetTyping` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#settyping) |
@@ -3018,6 +3099,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.TonConnectSubmitConnectResult` | [api/raw/functions/wallet-t.md](raw/functions/wallet-t.md#tonconnectsubmitconnectresult) |
 | `pyrogram.raw.functions.TonConnectSubmitResponse` | [api/raw/functions/wallet-t.md](raw/functions/wallet-t.md#tonconnectsubmitresponse) |
 | `pyrogram.raw.functions.TranscribeAudio` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#transcribeaudio) |
+| `pyrogram.raw.functions.TranscribeAudioFile` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#transcribeaudiofile) |
 | `pyrogram.raw.functions.TransferStarGift` | [api/raw/functions/payments-t.md](raw/functions/payments-t.md#transferstargift) |
 | `pyrogram.raw.functions.TranslateRichMessage` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#translaterichmessage) |
 | `pyrogram.raw.functions.TranslateText` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#translatetext) |
@@ -3071,6 +3153,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.VerifyEmail` | [api/raw/functions/account-v.md](raw/functions/account-v.md#verifyemail) |
 | `pyrogram.raw.functions.VerifyPhone` | [api/raw/functions/account-v.md](raw/functions/account-v.md#verifyphone) |
 | `pyrogram.raw.functions.ViewSponsoredMessage` | [api/raw/functions/messages-v.md](raw/functions/messages-v.md#viewsponsoredmessage) |
+| `pyrogram.raw.functions.WithdrawStarGift` | [api/raw/functions/payments-w.md](raw/functions/payments-w.md#withdrawstargift) |
 | `pyrogram.raw.functions.account.AcceptAuthorization` | [api/raw/functions/account-a.md](raw/functions/account-a.md#acceptauthorization) |
 | `pyrogram.raw.functions.account.CancelPasswordEmail` | [api/raw/functions/account-c.md](raw/functions/account-c.md#cancelpasswordemail) |
 | `pyrogram.raw.functions.account.ChangeAuthorizationSettings` | [api/raw/functions/account-c.md](raw/functions/account-c.md#changeauthorizationsettings) |
@@ -3362,6 +3445,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.contacts.DeleteContacts` | [api/raw/functions/contacts-d.md](raw/functions/contacts-d.md#deletecontacts) |
 | `pyrogram.raw.functions.contacts.EditCloseFriends` | [api/raw/functions/contacts-e.md](raw/functions/contacts-e.md#editclosefriends) |
 | `pyrogram.raw.functions.contacts.ExportContactToken` | [api/raw/functions/contacts-e.md](raw/functions/contacts-e.md#exportcontacttoken) |
+| `pyrogram.raw.functions.contacts.ExportNoPaidMessagesToken` | [api/raw/functions/contacts-e.md](raw/functions/contacts-e.md#exportnopaidmessagestoken) |
 | `pyrogram.raw.functions.contacts.GetBirthdays` | [api/raw/functions/contacts-g.md](raw/functions/contacts-g.md#getbirthdays) |
 | `pyrogram.raw.functions.contacts.GetBlocked` | [api/raw/functions/contacts-g.md](raw/functions/contacts-g.md#getblocked) |
 | `pyrogram.raw.functions.contacts.GetContactIDs` | [api/raw/functions/contacts-g.md](raw/functions/contacts-g.md#getcontactids) |
@@ -3373,6 +3457,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.contacts.GetTopPeers` | [api/raw/functions/contacts-g.md](raw/functions/contacts-g.md#gettoppeers) |
 | `pyrogram.raw.functions.contacts.ImportContactToken` | [api/raw/functions/contacts-i.md](raw/functions/contacts-i.md#importcontacttoken) |
 | `pyrogram.raw.functions.contacts.ImportContacts` | [api/raw/functions/contacts-i.md](raw/functions/contacts-i.md#importcontacts) |
+| `pyrogram.raw.functions.contacts.ImportNoPaidMessagesToken` | [api/raw/functions/contacts-i.md](raw/functions/contacts-i.md#importnopaidmessagestoken) |
 | `pyrogram.raw.functions.contacts.ResetSaved` | [api/raw/functions/contacts-r.md](raw/functions/contacts-r.md#resetsaved) |
 | `pyrogram.raw.functions.contacts.ResetTopPeerRating` | [api/raw/functions/contacts-r.md](raw/functions/contacts-r.md#resettoppeerrating) |
 | `pyrogram.raw.functions.contacts.ResolvePhone` | [api/raw/functions/contacts-r.md](raw/functions/contacts-r.md#resolvephone) |
@@ -3470,8 +3555,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.EditFactCheck` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editfactcheck) |
 | `pyrogram.raw.functions.messages.EditForumTopic` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editforumtopic) |
 | `pyrogram.raw.functions.messages.EditInlineBotMessage` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editinlinebotmessage) |
+| `pyrogram.raw.functions.messages.EditInlineBotMessageWidgetData` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editinlinebotmessagewidgetdata) |
 | `pyrogram.raw.functions.messages.EditMessage` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editmessage) |
+| `pyrogram.raw.functions.messages.EditMessageWidgetData` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editmessagewidgetdata) |
 | `pyrogram.raw.functions.messages.EditQuickReplyShortcut` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editquickreplyshortcut) |
+| `pyrogram.raw.functions.messages.EditWidgetData` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#editwidgetdata) |
 | `pyrogram.raw.functions.messages.ExportChatInvite` | [api/raw/functions/messages-e.md](raw/functions/messages-e.md#exportchatinvite) |
 | `pyrogram.raw.functions.messages.FaveSticker` | [api/raw/functions/messages-f.md](raw/functions/messages-f.md#favesticker) |
 | `pyrogram.raw.functions.messages.ForwardMessages` | [api/raw/functions/messages-f.md](raw/functions/messages-f.md#forwardmessages) |
@@ -3486,6 +3574,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.GetAvailableReactions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getavailablereactions) |
 | `pyrogram.raw.functions.messages.GetBotApp` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getbotapp) |
 | `pyrogram.raw.functions.messages.GetBotCallbackAnswer` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getbotcallbackanswer) |
+| `pyrogram.raw.functions.messages.GetBotWidgetQueryAnswer` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getbotwidgetqueryanswer) |
 | `pyrogram.raw.functions.messages.GetChatInviteImporters` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getchatinviteimporters) |
 | `pyrogram.raw.functions.messages.GetChats` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getchats) |
 | `pyrogram.raw.functions.messages.GetCommonChats` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getcommonchats) |
@@ -3560,17 +3649,20 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.GetSearchCounters` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsearchcounters) |
 | `pyrogram.raw.functions.messages.GetSearchResultsCalendar` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsearchresultscalendar) |
 | `pyrogram.raw.functions.messages.GetSearchResultsPositions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsearchresultspositions) |
+| `pyrogram.raw.functions.messages.GetShareThemeBackdrops` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsharethemebackdrops) |
 | `pyrogram.raw.functions.messages.GetSplitRanges` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsplitranges) |
 | `pyrogram.raw.functions.messages.GetSponsoredMessages` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsponsoredmessages) |
 | `pyrogram.raw.functions.messages.GetStickerSet` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getstickerset) |
 | `pyrogram.raw.functions.messages.GetStickers` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getstickers) |
 | `pyrogram.raw.functions.messages.GetSuggestedDialogFilters` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsuggesteddialogfilters) |
 | `pyrogram.raw.functions.messages.GetTopReactions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettopreactions) |
+| `pyrogram.raw.functions.messages.GetTranscriptionLangs` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettranscriptionlangs) |
 | `pyrogram.raw.functions.messages.GetUnreadMentions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getunreadmentions) |
 | `pyrogram.raw.functions.messages.GetUnreadPollVotes` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getunreadpollvotes) |
 | `pyrogram.raw.functions.messages.GetUnreadReactions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getunreadreactions) |
 | `pyrogram.raw.functions.messages.GetWebPage` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getwebpage) |
 | `pyrogram.raw.functions.messages.GetWebPagePreview` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getwebpagepreview) |
+| `pyrogram.raw.functions.messages.GetWidgetPublicData` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getwidgetpublicdata) |
 | `pyrogram.raw.functions.messages.HideAllChatJoinRequests` | [api/raw/functions/messages-h.md](raw/functions/messages-h.md#hideallchatjoinrequests) |
 | `pyrogram.raw.functions.messages.HideChatJoinRequest` | [api/raw/functions/messages-h.md](raw/functions/messages-h.md#hidechatjoinrequest) |
 | `pyrogram.raw.functions.messages.HidePeerSettingsBar` | [api/raw/functions/messages-h.md](raw/functions/messages-h.md#hidepeersettingsbar) |
@@ -3644,6 +3736,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.SetBotGuestChatResult` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotguestchatresult) |
 | `pyrogram.raw.functions.messages.SetBotPrecheckoutResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotprecheckoutresults) |
 | `pyrogram.raw.functions.messages.SetBotShippingResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotshippingresults) |
+| `pyrogram.raw.functions.messages.SetBotWidgetQueryAnswer` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotwidgetqueryanswer) |
 | `pyrogram.raw.functions.messages.SetChatAvailableReactions` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchatavailablereactions) |
 | `pyrogram.raw.functions.messages.SetChatTheme` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchattheme) |
 | `pyrogram.raw.functions.messages.SetChatWallPaper` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchatwallpaper) |
@@ -3654,6 +3747,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.SetHistoryTTL` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#sethistoryttl) |
 | `pyrogram.raw.functions.messages.SetInlineBotResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setinlinebotresults) |
 | `pyrogram.raw.functions.messages.SetInlineGameScore` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setinlinegamescore) |
+| `pyrogram.raw.functions.messages.SetShareTheme` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setsharetheme) |
 | `pyrogram.raw.functions.messages.SetTyping` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#settyping) |
 | `pyrogram.raw.functions.messages.StartBot` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#startbot) |
 | `pyrogram.raw.functions.messages.StartHistoryImport` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#starthistoryimport) |
@@ -3669,6 +3763,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.ToggleSuggestedPostApproval` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#togglesuggestedpostapproval) |
 | `pyrogram.raw.functions.messages.ToggleTodoCompleted` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#toggletodocompleted) |
 | `pyrogram.raw.functions.messages.TranscribeAudio` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#transcribeaudio) |
+| `pyrogram.raw.functions.messages.TranscribeAudioFile` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#transcribeaudiofile) |
 | `pyrogram.raw.functions.messages.TranslateRichMessage` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#translaterichmessage) |
 | `pyrogram.raw.functions.messages.TranslateText` | [api/raw/functions/messages-t.md](raw/functions/messages-t.md#translatetext) |
 | `pyrogram.raw.functions.messages.UninstallStickerSet` | [api/raw/functions/messages-u.md](raw/functions/messages-u.md#uninstallstickerset) |
@@ -3696,7 +3791,10 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.payments.CraftStarGift` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#craftstargift) |
 | `pyrogram.raw.functions.payments.CreateOnrampSession` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#createonrampsession) |
 | `pyrogram.raw.functions.payments.CreateStarGiftCollection` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#createstargiftcollection) |
+| `pyrogram.raw.functions.payments.DeleteStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#deletestargift) |
 | `pyrogram.raw.functions.payments.DeleteStarGiftCollection` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#deletestargiftcollection) |
+| `pyrogram.raw.functions.payments.DepositStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#depositstargift) |
+| `pyrogram.raw.functions.payments.DisplayStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#displaystargift) |
 | `pyrogram.raw.functions.payments.EditConnectedStarRefBot` | [api/raw/functions/payments-e.md](raw/functions/payments-e.md#editconnectedstarrefbot) |
 | `pyrogram.raw.functions.payments.ExportInvoice` | [api/raw/functions/payments-e.md](raw/functions/payments-e.md#exportinvoice) |
 | `pyrogram.raw.functions.payments.FulfillStarsSubscription` | [api/raw/functions/payments-f.md](raw/functions/payments-f.md#fulfillstarssubscription) |
@@ -3754,6 +3852,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.payments.UpdateStarGiftPrice` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftprice) |
 | `pyrogram.raw.functions.payments.UpgradeStarGift` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#upgradestargift) |
 | `pyrogram.raw.functions.payments.ValidateRequestedInfo` | [api/raw/functions/payments-v.md](raw/functions/payments-v.md#validaterequestedinfo) |
+| `pyrogram.raw.functions.payments.WithdrawStarGift` | [api/raw/functions/payments-w.md](raw/functions/payments-w.md#withdrawstargift) |
 | `pyrogram.raw.functions.phone.AcceptCall` | [api/raw/functions/phone-a.md](raw/functions/phone-a.md#acceptcall) |
 | `pyrogram.raw.functions.phone.CheckGroupCall` | [api/raw/functions/phone-c.md](raw/functions/phone-c.md#checkgroupcall) |
 | `pyrogram.raw.functions.phone.ConfirmCall` | [api/raw/functions/phone-c.md](raw/functions/phone-c.md#confirmcall) |
@@ -3902,6 +4001,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.wallet.GetUserAddresses` | [api/raw/functions/wallet-g.md](raw/functions/wallet-g.md#getuseraddresses) |
 | `pyrogram.raw.functions.wallet.ReplaceWallet` | [api/raw/functions/wallet-r.md](raw/functions/wallet-r.md#replacewallet) |
 | `pyrogram.raw.functions.wallet.SendTransfer` | [api/raw/functions/wallet-s.md](raw/functions/wallet-s.md#sendtransfer) |
+| `pyrogram.raw.functions.wallet.SetCardStickers` | [api/raw/functions/wallet-s.md](raw/functions/wallet-s.md#setcardstickers) |
 | `pyrogram.raw.functions.wallet.TonConnectClaimRequest` | [api/raw/functions/wallet-t.md](raw/functions/wallet-t.md#tonconnectclaimrequest) |
 | `pyrogram.raw.functions.wallet.TonConnectCloseSession` | [api/raw/functions/wallet-t.md](raw/functions/wallet-t.md#tonconnectclosesession) |
 | `pyrogram.raw.functions.wallet.TonConnectCreateSession` | [api/raw/functions/wallet-t.md](raw/functions/wallet-t.md#tonconnectcreatesession) |
@@ -3996,6 +4096,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.BotInlineMessageMediaWebPage` | [api/raw/types/root-b.md](raw/types/root-b.md#botinlinemessagemediawebpage) |
 | `pyrogram.raw.types.BotInlineMessageRichMessage` | [api/raw/types/root-b.md](raw/types/root-b.md#botinlinemessagerichmessage) |
 | `pyrogram.raw.types.BotInlineMessageText` | [api/raw/types/root-b.md](raw/types/root-b.md#botinlinemessagetext) |
+| `pyrogram.raw.types.BotInlineMessageWidget` | [api/raw/types/root-b.md](raw/types/root-b.md#botinlinemessagewidget) |
 | `pyrogram.raw.types.BotInlineResult` | [api/raw/types/root-b.md](raw/types/root-b.md#botinlineresult) |
 | `pyrogram.raw.types.BotMenuButton` | [api/raw/types/root-b.md](raw/types/root-b.md#botmenubutton) |
 | `pyrogram.raw.types.BotMenuButtonCommands` | [api/raw/types/root-b.md](raw/types/root-b.md#botmenubuttoncommands) |
@@ -4005,6 +4106,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.BotResults` | [api/raw/types/messages-b.md](raw/types/messages-b.md#botresults) |
 | `pyrogram.raw.types.BotVerification` | [api/raw/types/root-b.md](raw/types/root-b.md#botverification) |
 | `pyrogram.raw.types.BotVerifierSettings` | [api/raw/types/root-b.md](raw/types/root-b.md#botverifiersettings) |
+| `pyrogram.raw.types.BotWidgetQueryAnswer` | [api/raw/types/messages-b.md](raw/types/messages-b.md#botwidgetqueryanswer) |
 | `pyrogram.raw.types.BroadcastStats` | [api/raw/types/stats-b.md](raw/types/stats-b.md#broadcaststats) |
 | `pyrogram.raw.types.BusinessAwayMessage` | [api/raw/types/root-b.md](raw/types/root-b.md#businessawaymessage) |
 | `pyrogram.raw.types.BusinessAwayMessageScheduleAlways` | [api/raw/types/root-b.md](raw/types/root-b.md#businessawaymessageschedulealways) |
@@ -4027,6 +4129,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.ButtonTypeRequestPoll` | [api/raw/types/root-b.md](raw/types/root-b.md#buttontyperequestpoll) |
 | `pyrogram.raw.types.ButtonTypeSimpleWebView` | [api/raw/types/root-b.md](raw/types/root-b.md#buttontypesimplewebview) |
 | `pyrogram.raw.types.CanSendStoryCount` | [api/raw/types/stories-c.md](raw/types/stories-c.md#cansendstorycount) |
+| `pyrogram.raw.types.Card` | [api/raw/types/wallet-c.md](raw/types/wallet-c.md#card) |
+| `pyrogram.raw.types.CardSticker` | [api/raw/types/wallet-c.md](raw/types/wallet-c.md#cardsticker) |
 | `pyrogram.raw.types.CdnConfig` | [api/raw/types/root-c.md](raw/types/root-c.md#cdnconfig) |
 | `pyrogram.raw.types.CdnFile` | [api/raw/types/upload-c.md](raw/types/upload-c.md#cdnfile) |
 | `pyrogram.raw.types.CdnFileReuploadNeeded` | [api/raw/types/upload-c.md](raw/types/upload-c.md#cdnfilereuploadneeded) |
@@ -4286,6 +4390,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.ExportedInvites` | [api/raw/types/chatlists-e.md](raw/types/chatlists-e.md#exportedinvites) |
 | `pyrogram.raw.types.ExportedInvoice` | [api/raw/types/payments-e.md](raw/types/payments-e.md#exportedinvoice) |
 | `pyrogram.raw.types.ExportedMessageLink` | [api/raw/types/root-e.md](raw/types/root-e.md#exportedmessagelink) |
+| `pyrogram.raw.types.ExportedNoPaidMessagesToken` | [api/raw/types/root-e.md](raw/types/root-e.md#exportednopaidmessagestoken) |
 | `pyrogram.raw.types.ExportedStoryLink` | [api/raw/types/root-e.md](raw/types/root-e.md#exportedstorylink) |
 | `pyrogram.raw.types.FactCheck` | [api/raw/types/root-f.md](raw/types/root-f.md#factcheck) |
 | `pyrogram.raw.types.FavedStickers` | [api/raw/types/messages-f.md](raw/types/messages-f.md#favedstickers) |
@@ -4382,6 +4487,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.InputBotInlineMessageMediaWebPage` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlinemessagemediawebpage) |
 | `pyrogram.raw.types.InputBotInlineMessageRichMessage` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlinemessagerichmessage) |
 | `pyrogram.raw.types.InputBotInlineMessageText` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlinemessagetext) |
+| `pyrogram.raw.types.InputBotInlineMessageWidget` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlinemessagewidget) |
+| `pyrogram.raw.types.InputBotInlineMessageWidgetId` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlinemessagewidgetid) |
 | `pyrogram.raw.types.InputBotInlineResult` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlineresult) |
 | `pyrogram.raw.types.InputBotInlineResultDocument` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlineresultdocument) |
 | `pyrogram.raw.types.InputBotInlineResultGame` | [api/raw/types/root-i.md](raw/types/root-i.md#inputbotinlineresultgame) |
@@ -4473,6 +4580,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.InputMediaUploadedPhoto` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmediauploadedphoto) |
 | `pyrogram.raw.types.InputMediaVenue` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmediavenue) |
 | `pyrogram.raw.types.InputMediaWebPage` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmediawebpage) |
+| `pyrogram.raw.types.InputMediaWidget` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmediawidget) |
+| `pyrogram.raw.types.InputMediaWidgetId` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmediawidgetid) |
 | `pyrogram.raw.types.InputMessageCallbackQuery` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmessagecallbackquery) |
 | `pyrogram.raw.types.InputMessageEntityMentionName` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmessageentitymentionname) |
 | `pyrogram.raw.types.InputMessageID` | [api/raw/types/root-i.md](raw/types/root-i.md#inputmessageid) |
@@ -4583,6 +4692,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.InputSecureFileUploaded` | [api/raw/types/root-i.md](raw/types/root-i.md#inputsecurefileuploaded) |
 | `pyrogram.raw.types.InputSecureValue` | [api/raw/types/root-i.md](raw/types/root-i.md#inputsecurevalue) |
 | `pyrogram.raw.types.InputSendMessageRichMessageDraftAction` | [api/raw/types/root-i.md](raw/types/root-i.md#inputsendmessagerichmessagedraftaction) |
+| `pyrogram.raw.types.InputShareThemeGift` | [api/raw/types/root-i.md](raw/types/root-i.md#inputsharethemegift) |
 | `pyrogram.raw.types.InputSingleMedia` | [api/raw/types/root-i.md](raw/types/root-i.md#inputsinglemedia) |
 | `pyrogram.raw.types.InputStarGiftAuction` | [api/raw/types/root-i.md](raw/types/root-i.md#inputstargiftauction) |
 | `pyrogram.raw.types.InputStarGiftAuctionSlug` | [api/raw/types/root-i.md](raw/types/root-i.md#inputstargiftauctionslug) |
@@ -4615,6 +4725,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.InputTheme` | [api/raw/types/root-i.md](raw/types/root-i.md#inputtheme) |
 | `pyrogram.raw.types.InputThemeSettings` | [api/raw/types/root-i.md](raw/types/root-i.md#inputthemesettings) |
 | `pyrogram.raw.types.InputThemeSlug` | [api/raw/types/root-i.md](raw/types/root-i.md#inputthemeslug) |
+| `pyrogram.raw.types.InputTonConnectOauthSession` | [api/raw/types/root-i.md](raw/types/root-i.md#inputtonconnectoauthsession) |
 | `pyrogram.raw.types.InputUser` | [api/raw/types/root-i.md](raw/types/root-i.md#inputuser) |
 | `pyrogram.raw.types.InputUserEmpty` | [api/raw/types/root-i.md](raw/types/root-i.md#inputuserempty) |
 | `pyrogram.raw.types.InputUserFromMessage` | [api/raw/types/root-i.md](raw/types/root-i.md#inputuserfrommessage) |
@@ -4622,6 +4733,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.InputWallPaper` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwallpaper) |
 | `pyrogram.raw.types.InputWallPaperNoFile` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwallpapernofile) |
 | `pyrogram.raw.types.InputWallPaperSlug` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwallpaperslug) |
+| `pyrogram.raw.types.InputWalletCardSticker` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwalletcardsticker) |
 | `pyrogram.raw.types.InputWalletImported` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwalletimported) |
 | `pyrogram.raw.types.InputWalletNew` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwalletnew) |
 | `pyrogram.raw.types.InputWebDocument` | [api/raw/types/root-i.md](raw/types/root-i.md#inputwebdocument) |
@@ -4708,6 +4820,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.MessageActionNewCreatorPending` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionnewcreatorpending) |
 | `pyrogram.raw.types.MessageActionNoForwardsRequest` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionnoforwardsrequest) |
 | `pyrogram.raw.types.MessageActionNoForwardsToggle` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionnoforwardstoggle) |
+| `pyrogram.raw.types.MessageActionNoPaidMessagesTokenUsed` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionnopaidmessagestokenused) |
 | `pyrogram.raw.types.MessageActionPaidMessagesPrice` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionpaidmessagesprice) |
 | `pyrogram.raw.types.MessageActionPaidMessagesRefunded` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionpaidmessagesrefunded) |
 | `pyrogram.raw.types.MessageActionPaymentRefunded` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionpaymentrefunded) |
@@ -4791,6 +4904,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.MessageMediaVenue` | [api/raw/types/root-m.md](raw/types/root-m.md#messagemediavenue) |
 | `pyrogram.raw.types.MessageMediaVideoStream` | [api/raw/types/root-m.md](raw/types/root-m.md#messagemediavideostream) |
 | `pyrogram.raw.types.MessageMediaWebPage` | [api/raw/types/root-m.md](raw/types/root-m.md#messagemediawebpage) |
+| `pyrogram.raw.types.MessageMediaWidget` | [api/raw/types/root-m.md](raw/types/root-m.md#messagemediawidget) |
 | `pyrogram.raw.types.MessagePeerReaction` | [api/raw/types/root-m.md](raw/types/root-m.md#messagepeerreaction) |
 | `pyrogram.raw.types.MessagePeerVote` | [api/raw/types/root-m.md](raw/types/root-m.md#messagepeervote) |
 | `pyrogram.raw.types.MessagePeerVoteInputOption` | [api/raw/types/root-m.md](raw/types/root-m.md#messagepeervoteinputoption) |
@@ -5192,6 +5306,12 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.ServerDHInnerData` | [api/raw/types/root-s.md](raw/types/root-s.md#serverdhinnerdata) |
 | `pyrogram.raw.types.ServerDHParamsFail` | [api/raw/types/root-s.md](raw/types/root-s.md#serverdhparamsfail) |
 | `pyrogram.raw.types.ServerDHParamsOk` | [api/raw/types/root-s.md](raw/types/root-s.md#serverdhparamsok) |
+| `pyrogram.raw.types.ShareThemeBackdropOption` | [api/raw/types/root-s.md](raw/types/root-s.md#sharethemebackdropoption) |
+| `pyrogram.raw.types.ShareThemeBackdrops` | [api/raw/types/root-s.md](raw/types/root-s.md#sharethemebackdrops) |
+| `pyrogram.raw.types.ShareThemeBackdropsNotModified` | [api/raw/types/root-s.md](raw/types/root-s.md#sharethemebackdropsnotmodified) |
+| `pyrogram.raw.types.ShareThemeDefault` | [api/raw/types/root-s.md](raw/types/root-s.md#sharethemedefault) |
+| `pyrogram.raw.types.ShareThemeEmojiBackdrop` | [api/raw/types/root-s.md](raw/types/root-s.md#sharethemeemojibackdrop) |
+| `pyrogram.raw.types.ShareThemeGift` | [api/raw/types/root-s.md](raw/types/root-s.md#sharethemegift) |
 | `pyrogram.raw.types.ShippingOption` | [api/raw/types/root-s.md](raw/types/root-s.md#shippingoption) |
 | `pyrogram.raw.types.SmsJob` | [api/raw/types/root-s.md](raw/types/root-s.md#smsjob) |
 | `pyrogram.raw.types.SpeakingInGroupCallAction` | [api/raw/types/root-s.md](raw/types/root-s.md#speakingingroupcallaction) |
@@ -5234,6 +5354,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.StarGiftCollection` | [api/raw/types/root-s.md](raw/types/root-s.md#stargiftcollection) |
 | `pyrogram.raw.types.StarGiftCollections` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollections) |
 | `pyrogram.raw.types.StarGiftCollectionsNotModified` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollectionsnotmodified) |
+| `pyrogram.raw.types.StarGiftDepositPayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftdepositpayload) |
 | `pyrogram.raw.types.StarGiftUnique` | [api/raw/types/root-s.md](raw/types/root-s.md#stargiftunique) |
 | `pyrogram.raw.types.StarGiftUpgradeAttributes` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.types.StarGiftUpgradePreview` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradepreview) |
@@ -5414,6 +5535,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.UpdateBotStopped` | [api/raw/types/root-u.md](raw/types/root-u.md#updatebotstopped) |
 | `pyrogram.raw.types.UpdateBotWebhookJSON` | [api/raw/types/root-u.md](raw/types/root-u.md#updatebotwebhookjson) |
 | `pyrogram.raw.types.UpdateBotWebhookJSONQuery` | [api/raw/types/root-u.md](raw/types/root-u.md#updatebotwebhookjsonquery) |
+| `pyrogram.raw.types.UpdateBotWidgetCopyQuery` | [api/raw/types/root-u.md](raw/types/root-u.md#updatebotwidgetcopyquery) |
+| `pyrogram.raw.types.UpdateBotWidgetQuery` | [api/raw/types/root-u.md](raw/types/root-u.md#updatebotwidgetquery) |
 | `pyrogram.raw.types.UpdateBusinessBotCallbackQuery` | [api/raw/types/root-u.md](raw/types/root-u.md#updatebusinessbotcallbackquery) |
 | `pyrogram.raw.types.UpdateChannel` | [api/raw/types/root-u.md](raw/types/root-u.md#updatechannel) |
 | `pyrogram.raw.types.UpdateChannelAvailableMessages` | [api/raw/types/root-u.md](raw/types/root-u.md#updatechannelavailablemessages) |
@@ -5452,6 +5575,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.UpdateDraftMessage` | [api/raw/types/root-u.md](raw/types/root-u.md#updatedraftmessage) |
 | `pyrogram.raw.types.UpdateEditChannelMessage` | [api/raw/types/root-u.md](raw/types/root-u.md#updateeditchannelmessage) |
 | `pyrogram.raw.types.UpdateEditEphemeralMessage` | [api/raw/types/root-u.md](raw/types/root-u.md#updateeditephemeralmessage) |
+| `pyrogram.raw.types.UpdateEditForumTopic` | [api/raw/types/root-u.md](raw/types/root-u.md#updateeditforumtopic) |
 | `pyrogram.raw.types.UpdateEditMessage` | [api/raw/types/root-u.md](raw/types/root-u.md#updateeditmessage) |
 | `pyrogram.raw.types.UpdateEmojiGameInfo` | [api/raw/types/root-u.md](raw/types/root-u.md#updateemojigameinfo) |
 | `pyrogram.raw.types.UpdateEncryptedChatTyping` | [api/raw/types/root-u.md](raw/types/root-u.md#updateencryptedchattyping) |
@@ -5468,6 +5592,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.UpdateGroupCallMessage` | [api/raw/types/root-u.md](raw/types/root-u.md#updategroupcallmessage) |
 | `pyrogram.raw.types.UpdateGroupCallParticipants` | [api/raw/types/root-u.md](raw/types/root-u.md#updategroupcallparticipants) |
 | `pyrogram.raw.types.UpdateInlineBotCallbackQuery` | [api/raw/types/root-u.md](raw/types/root-u.md#updateinlinebotcallbackquery) |
+| `pyrogram.raw.types.UpdateInlineBotWidgetQuery` | [api/raw/types/root-u.md](raw/types/root-u.md#updateinlinebotwidgetquery) |
 | `pyrogram.raw.types.UpdateJoinChatWebViewDecision` | [api/raw/types/root-u.md](raw/types/root-u.md#updatejoinchatwebviewdecision) |
 | `pyrogram.raw.types.UpdateLangPack` | [api/raw/types/root-u.md](raw/types/root-u.md#updatelangpack) |
 | `pyrogram.raw.types.UpdateLangPackTooLong` | [api/raw/types/root-u.md](raw/types/root-u.md#updatelangpacktoolong) |
@@ -5478,6 +5603,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.UpdateMessagePoll` | [api/raw/types/root-u.md](raw/types/root-u.md#updatemessagepoll) |
 | `pyrogram.raw.types.UpdateMessagePollVote` | [api/raw/types/root-u.md](raw/types/root-u.md#updatemessagepollvote) |
 | `pyrogram.raw.types.UpdateMessageReactions` | [api/raw/types/root-u.md](raw/types/root-u.md#updatemessagereactions) |
+| `pyrogram.raw.types.UpdateMessageWidgetData` | [api/raw/types/root-u.md](raw/types/root-u.md#updatemessagewidgetdata) |
 | `pyrogram.raw.types.UpdateMonoForumNoPaidException` | [api/raw/types/root-u.md](raw/types/root-u.md#updatemonoforumnopaidexception) |
 | `pyrogram.raw.types.UpdateMoveStickerSetToTop` | [api/raw/types/root-u.md](raw/types/root-u.md#updatemovestickersettotop) |
 | `pyrogram.raw.types.UpdateNewAuthorization` | [api/raw/types/root-u.md](raw/types/root-u.md#updatenewauthorization) |
@@ -5550,6 +5676,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.UpdateStoryID` | [api/raw/types/root-u.md](raw/types/root-u.md#updatestoryid) |
 | `pyrogram.raw.types.UpdateTheme` | [api/raw/types/root-u.md](raw/types/root-u.md#updatetheme) |
 | `pyrogram.raw.types.UpdateTranscribedAudio` | [api/raw/types/root-u.md](raw/types/root-u.md#updatetranscribedaudio) |
+| `pyrogram.raw.types.UpdateTranscribedAudioFile` | [api/raw/types/root-u.md](raw/types/root-u.md#updatetranscribedaudiofile) |
 | `pyrogram.raw.types.UpdateUser` | [api/raw/types/root-u.md](raw/types/root-u.md#updateuser) |
 | `pyrogram.raw.types.UpdateUserEmojiStatus` | [api/raw/types/root-u.md](raw/types/root-u.md#updateuseremojistatus) |
 | `pyrogram.raw.types.UpdateUserName` | [api/raw/types/root-u.md](raw/types/root-u.md#updateusername) |
@@ -5584,6 +5711,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.UserStatusOffline` | [api/raw/types/root-u.md](raw/types/root-u.md#userstatusoffline) |
 | `pyrogram.raw.types.UserStatusOnline` | [api/raw/types/root-u.md](raw/types/root-u.md#userstatusonline) |
 | `pyrogram.raw.types.UserStatusRecently` | [api/raw/types/root-u.md](raw/types/root-u.md#userstatusrecently) |
+| `pyrogram.raw.types.UserWallet` | [api/raw/types/root-u.md](raw/types/root-u.md#userwallet) |
 | `pyrogram.raw.types.Username` | [api/raw/types/root-u.md](raw/types/root-u.md#username) |
 | `pyrogram.raw.types.Users` | [api/raw/types/users-u.md](raw/types/users-u.md#users) |
 | `pyrogram.raw.types.UsersSlice` | [api/raw/types/users-u.md](raw/types/users-u.md#usersslice) |
@@ -5602,7 +5730,9 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.WalletStateEmpty` | [api/raw/types/root-w.md](raw/types/root-w.md#walletstateempty) |
 | `pyrogram.raw.types.WalletTransaction` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransaction) |
 | `pyrogram.raw.types.WalletTransactionPeerAddress` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeeraddress) |
+| `pyrogram.raw.types.WalletTransactionPeerChannel` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeerchannel) |
 | `pyrogram.raw.types.WalletTransactionPeerOnramp` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeeronramp) |
+| `pyrogram.raw.types.WalletTransactionPeerTelegramGift` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeertelegramgift) |
 | `pyrogram.raw.types.WalletTransactionPeerUnsupported` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeerunsupported) |
 | `pyrogram.raw.types.WalletTransactionPeerUser` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeeruser) |
 | `pyrogram.raw.types.WalletUserAddress` | [api/raw/types/root-w.md](raw/types/root-w.md#walletuseraddress) |
@@ -5630,6 +5760,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.WebViewResultUrl` | [api/raw/types/root-w.md](raw/types/root-w.md#webviewresulturl) |
 | `pyrogram.raw.types.WelcomeMessages` | [api/raw/types/ephemeral-w.md](raw/types/ephemeral-w.md#welcomemessages) |
 | `pyrogram.raw.types.WelcomeMessagesNotModified` | [api/raw/types/ephemeral-w.md](raw/types/ephemeral-w.md#welcomemessagesnotmodified) |
+| `pyrogram.raw.types.WidgetPublicData` | [api/raw/types/messages-w.md](raw/types/messages-w.md#widgetpublicdata) |
+| `pyrogram.raw.types.WidgetPublicDataNotModified` | [api/raw/types/messages-w.md](raw/types/messages-w.md#widgetpublicdatanotmodified) |
+| `pyrogram.raw.types.WidgetQueryTypeData` | [api/raw/types/root-w.md](raw/types/root-w.md#widgetquerytypedata) |
+| `pyrogram.raw.types.WidgetQueryTypeSentTransaction` | [api/raw/types/root-w.md](raw/types/root-w.md#widgetquerytypesenttransaction) |
+| `pyrogram.raw.types.WidgetQueryTypeSignData` | [api/raw/types/root-w.md](raw/types/root-w.md#widgetquerytypesigndata) |
 | `pyrogram.raw.types.account.AuthorizationForm` | [api/raw/types/account-a.md](raw/types/account-a.md#authorizationform) |
 | `pyrogram.raw.types.account.Authorizations` | [api/raw/types/account-a.md](raw/types/account-a.md#authorizations) |
 | `pyrogram.raw.types.account.AutoDownloadSettings` | [api/raw/types/account-a.md](raw/types/account-a.md#autodownloadsettings) |
@@ -5784,6 +5919,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.messages.BotCallbackAnswer` | [api/raw/types/messages-b.md](raw/types/messages-b.md#botcallbackanswer) |
 | `pyrogram.raw.types.messages.BotPreparedInlineMessage` | [api/raw/types/messages-b.md](raw/types/messages-b.md#botpreparedinlinemessage) |
 | `pyrogram.raw.types.messages.BotResults` | [api/raw/types/messages-b.md](raw/types/messages-b.md#botresults) |
+| `pyrogram.raw.types.messages.BotWidgetQueryAnswer` | [api/raw/types/messages-b.md](raw/types/messages-b.md#botwidgetqueryanswer) |
 | `pyrogram.raw.types.messages.ChannelMessages` | [api/raw/types/messages-c.md](raw/types/messages-c.md#channelmessages) |
 | `pyrogram.raw.types.messages.ChatAdminsWithInvites` | [api/raw/types/messages-c.md](raw/types/messages-c.md#chatadminswithinvites) |
 | `pyrogram.raw.types.messages.ChatFull` | [api/raw/types/messages-c.md](raw/types/messages-c.md#chatfull) |
@@ -5866,6 +6002,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.messages.VotesList` | [api/raw/types/messages-v.md](raw/types/messages-v.md#voteslist) |
 | `pyrogram.raw.types.messages.WebPage` | [api/raw/types/messages-w.md](raw/types/messages-w.md#webpage) |
 | `pyrogram.raw.types.messages.WebPagePreview` | [api/raw/types/messages-w.md](raw/types/messages-w.md#webpagepreview) |
+| `pyrogram.raw.types.messages.WidgetPublicData` | [api/raw/types/messages-w.md](raw/types/messages-w.md#widgetpublicdata) |
+| `pyrogram.raw.types.messages.WidgetPublicDataNotModified` | [api/raw/types/messages-w.md](raw/types/messages-w.md#widgetpublicdatanotmodified) |
 | `pyrogram.raw.types.payments.BankCardData` | [api/raw/types/payments-b.md](raw/types/payments-b.md#bankcarddata) |
 | `pyrogram.raw.types.payments.CheckCanSendGiftResultFail` | [api/raw/types/payments-c.md](raw/types/payments-c.md#checkcansendgiftresultfail) |
 | `pyrogram.raw.types.payments.CheckCanSendGiftResultOk` | [api/raw/types/payments-c.md](raw/types/payments-c.md#checkcansendgiftresultok) |
@@ -5891,6 +6029,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.payments.StarGiftAuctionState` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftauctionstate) |
 | `pyrogram.raw.types.payments.StarGiftCollections` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollections) |
 | `pyrogram.raw.types.payments.StarGiftCollectionsNotModified` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollectionsnotmodified) |
+| `pyrogram.raw.types.payments.StarGiftDepositPayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftdepositpayload) |
 | `pyrogram.raw.types.payments.StarGiftUpgradeAttributes` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.types.payments.StarGiftUpgradePreview` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradepreview) |
 | `pyrogram.raw.types.payments.StarGiftWithdrawalUrl` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftwithdrawalurl) |
@@ -5968,6 +6107,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.users.UserFull` | [api/raw/types/users-u.md](raw/types/users-u.md#userfull) |
 | `pyrogram.raw.types.users.Users` | [api/raw/types/users-u.md](raw/types/users-u.md#users) |
 | `pyrogram.raw.types.users.UsersSlice` | [api/raw/types/users-u.md](raw/types/users-u.md#usersslice) |
+| `pyrogram.raw.types.wallet.Card` | [api/raw/types/wallet-c.md](raw/types/wallet-c.md#card) |
+| `pyrogram.raw.types.wallet.CardSticker` | [api/raw/types/wallet-c.md](raw/types/wallet-c.md#cardsticker) |
 | `pyrogram.raw.types.wallet.EncryptedSecretPhrasePart` | [api/raw/types/wallet-e.md](raw/types/wallet-e.md#encryptedsecretphrasepart) |
 | `pyrogram.raw.types.wallet.ExistingBalance` | [api/raw/types/wallet-e.md](raw/types/wallet-e.md#existingbalance) |
 | `pyrogram.raw.types.wallet.HolderDc` | [api/raw/types/wallet-h.md](raw/types/wallet-h.md#holderdc) |
@@ -5981,6 +6122,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.wallet.TonConnectSessions` | [api/raw/types/wallet-t.md](raw/types/wallet-t.md#tonconnectsessions) |
 | `pyrogram.raw.types.wallet.Transactions` | [api/raw/types/wallet-t.md](raw/types/wallet-t.md#transactions) |
 | `pyrogram.raw.types.wallet.UserAddresses` | [api/raw/types/wallet-u.md](raw/types/wallet-u.md#useraddresses) |
+| `pyrogram.types.AcceptedGiftTypes` | [api/types/business/AcceptedGiftTypes.md](types/business/AcceptedGiftTypes.md) |
+| `pyrogram.types.AcceptedGiftTypes.write` | [api/bound-methods/AcceptedGiftTypes/write.md](bound-methods/AcceptedGiftTypes/write.md) |
 | `pyrogram.types.ActiveSession` | [api/types/authorization/ActiveSession.md](types/authorization/ActiveSession.md) |
 | `pyrogram.types.ActiveSessions` | [api/types/authorization/ActiveSessions.md](types/authorization/ActiveSessions.md) |
 | `pyrogram.types.AlternativeVideo` | [api/types/messages_and_media/AlternativeVideo.md](types/messages_and_media/AlternativeVideo.md) |
@@ -6014,6 +6157,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.BotCommandScopeDefault.write` | [api/bound-methods/BotCommandScopeDefault/write.md](bound-methods/BotCommandScopeDefault/write.md) |
 | `pyrogram.types.BotInfo` | [api/types/bots_and_keyboards/BotInfo.md](types/bots_and_keyboards/BotInfo.md) |
 | `pyrogram.types.BotVerification` | [api/types/user_and_chats/BotVerification.md](types/user_and_chats/BotVerification.md) |
+| `pyrogram.types.BusinessBotRights` | [api/types/bots_and_keyboards/BusinessBotRights.md](types/bots_and_keyboards/BusinessBotRights.md) |
 | `pyrogram.types.BusinessConnectedBot` | [api/types/business/BusinessConnectedBot.md](types/business/BusinessConnectedBot.md) |
 | `pyrogram.types.BusinessInfo` | [api/types/user_and_chats/BusinessInfo.md](types/user_and_chats/BusinessInfo.md) |
 | `pyrogram.types.BusinessMessage` | [api/types/user_and_chats/BusinessMessage.md](types/user_and_chats/BusinessMessage.md) |
@@ -6052,6 +6196,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.Chat.unban_member` | [api/bound-methods/Chat/unban_member.md](bound-methods/Chat/unban_member.md) |
 | `pyrogram.types.Chat.unpin_all_messages` | [api/bound-methods/Chat/unpin_all_messages.md](bound-methods/Chat/unpin_all_messages.md) |
 | `pyrogram.types.ChatAdminWithInviteLinks` | [api/types/user_and_chats/ChatAdminWithInviteLinks.md](types/user_and_chats/ChatAdminWithInviteLinks.md) |
+| `pyrogram.types.ChatBoost` | [api/types/user_and_chats/ChatBoost.md](types/user_and_chats/ChatBoost.md) |
+| `pyrogram.types.ChatBoostSource` | [api/types/user_and_chats/ChatBoostSource.md](types/user_and_chats/ChatBoostSource.md) |
+| `pyrogram.types.ChatBoostSourceGiftCode` | [api/types/user_and_chats/ChatBoostSourceGiftCode.md](types/user_and_chats/ChatBoostSourceGiftCode.md) |
+| `pyrogram.types.ChatBoostSourceGiveaway` | [api/types/user_and_chats/ChatBoostSourceGiveaway.md](types/user_and_chats/ChatBoostSourceGiveaway.md) |
+| `pyrogram.types.ChatBoostSourcePremium` | [api/types/user_and_chats/ChatBoostSourcePremium.md](types/user_and_chats/ChatBoostSourcePremium.md) |
 | `pyrogram.types.ChatColor` | [api/types/user_and_chats/ChatColor.md](types/user_and_chats/ChatColor.md) |
 | `pyrogram.types.ChatEvent` | [api/types/user_and_chats/ChatEvent.md](types/user_and_chats/ChatEvent.md) |
 | `pyrogram.types.ChatEventFilter` | [api/types/user_and_chats/ChatEventFilter.md](types/user_and_chats/ChatEventFilter.md) |
@@ -6074,6 +6223,10 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.ChatPreview` | [api/types/user_and_chats/ChatPreview.md](types/user_and_chats/ChatPreview.md) |
 | `pyrogram.types.ChatPrivileges` | [api/types/user_and_chats/ChatPrivileges.md](types/user_and_chats/ChatPrivileges.md) |
 | `pyrogram.types.ChatReactions` | [api/types/user_and_chats/ChatReactions.md](types/user_and_chats/ChatReactions.md) |
+| `pyrogram.types.ChatShareTheme` | [api/types/user_and_chats/ChatShareTheme.md](types/user_and_chats/ChatShareTheme.md) |
+| `pyrogram.types.ChatShareThemeBackdrop` | [api/types/user_and_chats/ChatShareThemeBackdrop.md](types/user_and_chats/ChatShareThemeBackdrop.md) |
+| `pyrogram.types.ChatShareThemeEmoji` | [api/types/user_and_chats/ChatShareThemeEmoji.md](types/user_and_chats/ChatShareThemeEmoji.md) |
+| `pyrogram.types.ChatShareThemeUniqueGift` | [api/types/user_and_chats/ChatShareThemeUniqueGift.md](types/user_and_chats/ChatShareThemeUniqueGift.md) |
 | `pyrogram.types.ChatTheme` | [api/types/messages_and_media/ChatTheme.md](types/messages_and_media/ChatTheme.md) |
 | `pyrogram.types.ChatWallpaper` | [api/types/messages_and_media/ChatWallpaper.md](types/messages_and_media/ChatWallpaper.md) |
 | `pyrogram.types.CheckedGiftCode` | [api/types/payments/CheckedGiftCode.md](types/payments/CheckedGiftCode.md) |
@@ -6305,6 +6458,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.LoginUrlInfoRequestConfirmation` | [api/types/bots_and_keyboards/LoginUrlInfoRequestConfirmation.md](types/bots_and_keyboards/LoginUrlInfoRequestConfirmation.md) |
 | `pyrogram.types.ManagedBotCreated` | [api/types/bots_and_keyboards/ManagedBotCreated.md](types/bots_and_keyboards/ManagedBotCreated.md) |
 | `pyrogram.types.ManagedBotUpdated` | [api/types/bots_and_keyboards/ManagedBotUpdated.md](types/bots_and_keyboards/ManagedBotUpdated.md) |
+| `pyrogram.types.MaskPosition` | [api/types/messages_and_media/MaskPosition.md](types/messages_and_media/MaskPosition.md) |
+| `pyrogram.types.MaskPosition.write` | [api/bound-methods/MaskPosition/write.md](bound-methods/MaskPosition/write.md) |
 | `pyrogram.types.MediaArea` | [api/types/messages_and_media/MediaArea.md](types/messages_and_media/MediaArea.md) |
 | `pyrogram.types.MediaAreaChannelPost` | [api/types/messages_and_media/MediaAreaChannelPost.md](types/messages_and_media/MediaAreaChannelPost.md) |
 | `pyrogram.types.MediaAreaCoordinates` | [api/types/messages_and_media/MediaAreaCoordinates.md](types/messages_and_media/MediaAreaCoordinates.md) |
@@ -6432,6 +6587,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.PageBlockVoiceNote` | [api/types/rich_messages/PageBlockVoiceNote.md](types/rich_messages/PageBlockVoiceNote.md) |
 | `pyrogram.types.PaidMedia` | [api/types/payments/PaidMedia.md](types/payments/PaidMedia.md) |
 | `pyrogram.types.PaidMessagePriceChanged` | [api/types/payments/PaidMessagePriceChanged.md](types/payments/PaidMessagePriceChanged.md) |
+| `pyrogram.types.PaidMessagesWaived` | [api/types/messages_and_media/PaidMessagesWaived.md](types/messages_and_media/PaidMessagesWaived.md) |
 | `pyrogram.types.PaymentForm` | [api/types/payments/PaymentForm.md](types/payments/PaymentForm.md) |
 | `pyrogram.types.PaymentInfo` | [api/types/payments/PaymentInfo.md](types/payments/PaymentInfo.md) |
 | `pyrogram.types.PaymentRefunded` | [api/types/payments/PaymentRefunded.md](types/payments/PaymentRefunded.md) |
@@ -6445,6 +6601,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.PollVoteStatistics` | [api/types/messages_and_media/PollVoteStatistics.md](types/messages_and_media/PollVoteStatistics.md) |
 | `pyrogram.types.PreCheckoutQuery` | [api/types/business/PreCheckoutQuery.md](types/business/PreCheckoutQuery.md) |
 | `pyrogram.types.PreCheckoutQuery.answer` | [api/bound-methods/PreCheckoutQuery/answer.md](bound-methods/PreCheckoutQuery/answer.md) |
+| `pyrogram.types.PreparedInlineMessage` | [api/types/bots_and_keyboards/PreparedInlineMessage.md](types/bots_and_keyboards/PreparedInlineMessage.md) |
 | `pyrogram.types.PurchasedPaidMedia` | [api/types/payments/PurchasedPaidMedia.md](types/payments/PurchasedPaidMedia.md) |
 | `pyrogram.types.Reaction` | [api/types/messages_and_media/Reaction.md](types/messages_and_media/Reaction.md) |
 | `pyrogram.types.ReadParticipant` | [api/types/messages_and_media/ReadParticipant.md](types/messages_and_media/ReadParticipant.md) |
@@ -6466,6 +6623,19 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.RequestedUser.full_name` | [api/bound-methods/RequestedUser/full_name.md](bound-methods/RequestedUser/full_name.md) |
 | `pyrogram.types.Restriction` | [api/types/user_and_chats/Restriction.md](types/user_and_chats/Restriction.md) |
 | `pyrogram.types.RichMessage` | [api/types/rich_messages/RichMessage.md](types/rich_messages/RichMessage.md) |
+| `pyrogram.types.RichMessageCopy` | [api/types/rich_messages/RichMessageCopy.md](types/rich_messages/RichMessageCopy.md) |
+| `pyrogram.types.RichMessageCopy.write` | [api/bound-methods/RichMessageCopy/write.md](bound-methods/RichMessageCopy/write.md) |
+| `pyrogram.types.RichMessageCopyWriter` | [api/types/rich_messages/RichMessageCopyWriter.md](types/rich_messages/RichMessageCopyWriter.md) |
+| `pyrogram.types.RichMessageCopyWriter.add_document` | [api/bound-methods/RichMessageCopyWriter/add_document.md](bound-methods/RichMessageCopyWriter/add_document.md) |
+| `pyrogram.types.RichMessageCopyWriter.add_photo` | [api/bound-methods/RichMessageCopyWriter/add_photo.md](bound-methods/RichMessageCopyWriter/add_photo.md) |
+| `pyrogram.types.RichMessageCopyWriter.block` | [api/bound-methods/RichMessageCopyWriter/block.md](bound-methods/RichMessageCopyWriter/block.md) |
+| `pyrogram.types.RichMessageCopyWriter.blocks` | [api/bound-methods/RichMessageCopyWriter/blocks.md](bound-methods/RichMessageCopyWriter/blocks.md) |
+| `pyrogram.types.RichMessageCopyWriter.button_type` | [api/bound-methods/RichMessageCopyWriter/button_type.md](bound-methods/RichMessageCopyWriter/button_type.md) |
+| `pyrogram.types.RichMessageCopyWriter.caption` | [api/bound-methods/RichMessageCopyWriter/caption.md](bound-methods/RichMessageCopyWriter/caption.md) |
+| `pyrogram.types.RichMessageCopyWriter.input_user` | [api/bound-methods/RichMessageCopyWriter/input_user.md](bound-methods/RichMessageCopyWriter/input_user.md) |
+| `pyrogram.types.RichMessageCopyWriter.list_item` | [api/bound-methods/RichMessageCopyWriter/list_item.md](bound-methods/RichMessageCopyWriter/list_item.md) |
+| `pyrogram.types.RichMessageCopyWriter.table_cell` | [api/bound-methods/RichMessageCopyWriter/table_cell.md](bound-methods/RichMessageCopyWriter/table_cell.md) |
+| `pyrogram.types.RichMessageCopyWriter.text` | [api/bound-methods/RichMessageCopyWriter/text.md](bound-methods/RichMessageCopyWriter/text.md) |
 | `pyrogram.types.RichMessageParseContext` | [api/types/rich_messages/RichMessageParseContext.md](types/rich_messages/RichMessageParseContext.md) |
 | `pyrogram.types.RichMessageSource` | [api/types/rich_messages/RichMessageSource.md](types/rich_messages/RichMessageSource.md) |
 | `pyrogram.types.RichMessageSource.write` | [api/bound-methods/RichMessageSource/write.md](bound-methods/RichMessageSource/write.md) |
@@ -6533,6 +6703,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.ScreenshotTaken` | [api/types/messages_and_media/ScreenshotTaken.md](types/messages_and_media/ScreenshotTaken.md) |
 | `pyrogram.types.SentCode` | [api/types/authorization/SentCode.md](types/authorization/SentCode.md) |
 | `pyrogram.types.SentWebAppMessage` | [api/types/bots_and_keyboards/SentWebAppMessage.md](types/bots_and_keyboards/SentWebAppMessage.md) |
+| `pyrogram.types.SharedWidgetQuery` | [api/types/widgets/SharedWidgetQuery.md](types/widgets/SharedWidgetQuery.md) |
+| `pyrogram.types.SharedWidgetQuery.answer` | [api/bound-methods/SharedWidgetQuery/answer.md](bound-methods/SharedWidgetQuery/answer.md) |
 | `pyrogram.types.ShippingAddress` | [api/types/business/ShippingAddress.md](types/business/ShippingAddress.md) |
 | `pyrogram.types.ShippingOption` | [api/types/business/ShippingOption.md](types/business/ShippingOption.md) |
 | `pyrogram.types.ShippingOption.write` | [api/bound-methods/ShippingOption/write.md](bound-methods/ShippingOption/write.md) |
@@ -6602,6 +6774,8 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.TonNft` | [api/types/wallet/TonNft.md](types/wallet/TonNft.md) |
 | `pyrogram.types.TonNftAttribute` | [api/types/wallet/TonNftAttribute.md](types/wallet/TonNftAttribute.md) |
 | `pyrogram.types.TonWalletBackupHolderDc` | [api/types/wallet/TonWalletBackupHolderDc.md](types/wallet/TonWalletBackupHolderDc.md) |
+| `pyrogram.types.TonWalletCard` | [api/types/wallet/TonWalletCard.md](types/wallet/TonWalletCard.md) |
+| `pyrogram.types.TonWalletCardSticker` | [api/types/wallet/TonWalletCardSticker.md](types/wallet/TonWalletCardSticker.md) |
 | `pyrogram.types.TonWalletGaslessTransfersInfo` | [api/types/wallet/TonWalletGaslessTransfersInfo.md](types/wallet/TonWalletGaslessTransfersInfo.md) |
 | `pyrogram.types.TonWalletOwnershipProof` | [api/types/wallet/TonWalletOwnershipProof.md](types/wallet/TonWalletOwnershipProof.md) |
 | `pyrogram.types.TonWalletOwnershipProof.write` | [api/bound-methods/TonWalletOwnershipProof/write.md](bound-methods/TonWalletOwnershipProof/write.md) |
@@ -6650,4 +6824,12 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.types.WebPageEmpty` | [api/types/messages_and_media/WebPageEmpty.md](types/messages_and_media/WebPageEmpty.md) |
 | `pyrogram.types.WebPagePreview` | [api/types/messages_and_media/WebPagePreview.md](types/messages_and_media/WebPagePreview.md) |
 | `pyrogram.types.WelcomeMessage` | [api/types/messages_and_media/WelcomeMessage.md](types/messages_and_media/WelcomeMessage.md) |
+| `pyrogram.types.Widget` | [api/types/messages_and_media/Widget.md](types/messages_and_media/Widget.md) |
+| `pyrogram.types.WidgetQuery` | [api/types/widgets/WidgetQuery.md](types/widgets/WidgetQuery.md) |
+| `pyrogram.types.WidgetQuery.answer` | [api/bound-methods/WidgetQuery/answer.md](bound-methods/WidgetQuery/answer.md) |
+| `pyrogram.types.WidgetQueryType` | [api/types/widgets/WidgetQueryType.md](types/widgets/WidgetQueryType.md) |
+| `pyrogram.types.WidgetQueryTypeData` | [api/types/widgets/WidgetQueryTypeData.md](types/widgets/WidgetQueryTypeData.md) |
+| `pyrogram.types.WidgetQueryTypeSentTransaction` | [api/types/widgets/WidgetQueryTypeSentTransaction.md](types/widgets/WidgetQueryTypeSentTransaction.md) |
+| `pyrogram.types.WidgetQueryTypeSignData` | [api/types/widgets/WidgetQueryTypeSignData.md](types/widgets/WidgetQueryTypeSignData.md) |
+| `pyrogram.types.WidgetQueryWallet` | [api/types/widgets/WidgetQueryWallet.md](types/widgets/WidgetQueryWallet.md) |
 | `pyrogram.wrap` | [api/functions/wrap.md](functions/wrap.md) |

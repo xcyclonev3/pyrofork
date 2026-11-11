@@ -25,7 +25,7 @@ Constructor of [`QuickReplies`](../base/messages-q.md#quickreplies).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C68D6695`
 
 ### Parameters
@@ -64,7 +64,7 @@ Constructor of [`QuickReplies`](../base/messages-q.md#quickreplies).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5F91EB5B`
 
 ### Parameters

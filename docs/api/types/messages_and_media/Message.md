@@ -51,7 +51,8 @@ def __init__(
     document: 'types.Document' = None,
     photo: 'types.Photo' = None,
     paid_media: 'types.PaidMedia' = None,
-    todo: 'types.Todo' = None,
+    todo: 'types.TodoList' = None,
+    widget: 'types.Widget' = None,
     sticker: 'types.Sticker' = None,
     animation: 'types.Animation' = None,
     game: 'types.Game' = None,
@@ -64,6 +65,7 @@ def __init__(
     gift_code: 'types.GiftCode' = None,
     gift: 'types.Gift' = None,
     screenshot_taken: 'types.ScreenshotTaken' = None,
+    paid_messages_waived: 'types.PaidMessagesWaived' = None,
     paid_message_price_changed: 'types.PaidMessagePriceChanged' = None,
     todo_tasks_added: 'types.TodoTasksAdded' = None,
     todo_tasks_completed: 'types.TodoTasksCompleted' = None,
@@ -289,8 +291,12 @@ A message.
 - **`paid_media`** ([`PaidMedia`](../payments/PaidMedia.md), *optional*)
   Message is a paid media, information about the paid media.
 
-- **`todo`** (`Todo`, *optional*)
+- **`todo`** ([`TodoList`](TodoList.md), *optional*)
   Message is a todo list, information about the todo list.
+
+- **`widget`** ([`Widget`](Widget.md), *optional*)
+  Message is an HTML widget, information about the widget.
+  None, with *media* still `WIDGET`, if its HTML isn't valid.
 
 - **`sticker`** ([`Sticker`](Sticker.md), *optional*)
   Message is a sticker, information about the sticker.
@@ -504,6 +510,10 @@ A message.
 
 - **`screenshot_taken`** ([`ScreenshotTaken`](ScreenshotTaken.md), *optional*)
   Service message: screenshot taken.
+
+- **`paid_messages_waived`** ([`PaidMessagesWaived`](PaidMessagesWaived.md), *optional*)
+  Service message: the sender used a link of the other user which allows sending messages to the user
+  without paying Telegram Stars.
 
 - **`paid_message_price_changed`** ([`PaidMessagePriceChanged`](../payments/PaidMessagePriceChanged.md), *optional*)
   Service message: paid message price changed.

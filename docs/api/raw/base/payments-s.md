@@ -10,6 +10,7 @@
 - [`StarGiftAuctionAcquiredGifts`](#stargiftauctionacquiredgifts)
 - [`StarGiftAuctionState`](#stargiftauctionstate)
 - [`StarGiftCollections`](#stargiftcollections)
+- [`StarGiftDepositPayload`](#stargiftdepositpayload)
 - [`StarGifts`](#stargifts)
 - [`StarGiftUpgradeAttributes`](#stargiftupgradeattributes)
 - [`StarGiftUpgradePreview`](#stargiftupgradepreview)
@@ -134,6 +135,26 @@ Telegram API base type.
 
 Constructors:
     This base type has 2 constructors available.
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## StarGiftDepositPayload
+
+**Qualified name:** `pyrogram.raw.base.payments.StarGiftDepositPayload`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
 
 Functions:
     This object can be returned by 1 function.

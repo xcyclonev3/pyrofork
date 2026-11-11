@@ -44,7 +44,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2A2A697C`
 
 ### Parameters
@@ -84,7 +84,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2D03522F`
 
 ### Parameters
@@ -136,7 +136,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8FB86B41`
 
 ### Parameters
@@ -184,7 +184,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7998C914`
 
 ### Parameters

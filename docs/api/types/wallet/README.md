@@ -18,6 +18,8 @@
 - [TonNft](TonNft.md)
 - [TonNftAttribute](TonNftAttribute.md)
 - [TonWalletBackupHolderDc](TonWalletBackupHolderDc.md)
+- [TonWalletCard](TonWalletCard.md)
+- [TonWalletCardSticker](TonWalletCardSticker.md)
 - [TonWalletGaslessTransfersInfo](TonWalletGaslessTransfersInfo.md)
 - [TonWalletOwnershipProof](TonWalletOwnershipProof.md)
 - [TonWalletOwnershipProofChallenge](TonWalletOwnershipProofChallenge.md)

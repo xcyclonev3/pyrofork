@@ -26,7 +26,7 @@ Constructor of [`VotesList`](../base/messages-v.md#voteslist).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4899484E`
 
 ### Parameters

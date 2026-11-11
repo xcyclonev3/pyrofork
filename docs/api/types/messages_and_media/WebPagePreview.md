@@ -13,7 +13,8 @@ def __init__(
     force_large_media: bool = None,
     force_small_media: bool = None,
     invert_media: bool = None,
-    is_safe: bool = None
+    is_safe: bool = None,
+    is_manual: bool = None
 ): ...
 ```
 
@@ -34,5 +35,8 @@ A web page preview.
 
 - **`is_safe`** (`bool`, *optional*)
   True, If the webpage is considered safe by telegram.
+
+- **`is_manual`** (`bool`, *optional*)
+  True, if the sender chose the address of the preview, instead of the first address of the text.
 
 _Source: `pyrogram/types/messages_and_media/web_page_preview.py`._

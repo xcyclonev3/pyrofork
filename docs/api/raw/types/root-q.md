@@ -25,7 +25,7 @@ Constructor of [`QuickReply`](../base/root-q.md#quickreply).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `697102B`
 
 ### Parameters

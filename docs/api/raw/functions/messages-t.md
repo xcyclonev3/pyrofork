@@ -15,6 +15,7 @@
 - [`ToggleSuggestedPostApproval`](#togglesuggestedpostapproval)
 - [`ToggleTodoCompleted`](#toggletodocompleted)
 - [`TranscribeAudio`](#transcribeaudio)
+- [`TranscribeAudioFile`](#transcribeaudiofile)
 - [`TranslateRichMessage`](#translaterichmessage)
 - [`TranslateText`](#translatetext)
 
@@ -38,7 +39,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `69F59D69`
 
 ### Parameters
@@ -73,7 +74,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FD2DDA49`
 
 ### Parameters
@@ -106,7 +107,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A731E257`
 
 ### Parameters
@@ -143,7 +144,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B2081A35`
 
 ### Parameters
@@ -183,7 +184,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `435885B5`
 
 ### Parameters
@@ -222,7 +223,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E47CB579`
 
 ### Parameters
@@ -258,7 +259,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AC81BBDE`
 
 ### Parameters
@@ -296,7 +297,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B5052FEA`
 
 ### Parameters
@@ -341,7 +342,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8107455C`
 
 ### Parameters
@@ -388,7 +389,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D3E03124`
 
 ### Parameters
@@ -430,7 +431,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `269E9A49`
 
 ### Parameters
@@ -439,6 +440,35 @@ Telegram API function.
   N/A
 
 - **`msg_id`** (`int` `32-bit`)
+  N/A
+
+### Returns
+
+[`messages.TranscribedAudio`](../base/messages-t.md#transcribedaudio)
+
+---
+
+## TranscribeAudioFile
+
+**Qualified name:** `pyrogram.raw.functions.messages.TranscribeAudioFile`  
+**Constructor ID:** `0x072d2ef7`
+
+### Constructor
+
+```python
+def __init__(*, file: 'raw.base.InputFile') -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `72D2EF7`
+
+### Parameters
+
+- **`file`** ([`InputFile`](../base/root-i.md#inputfile))
   N/A
 
 ### Returns
@@ -469,7 +499,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1A542004`
 
 ### Parameters
@@ -517,7 +547,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A5EEC345`
 
 ### Parameters

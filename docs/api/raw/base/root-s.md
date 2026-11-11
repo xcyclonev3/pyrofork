@@ -27,6 +27,9 @@
 - [`ServerDHInnerData`](#serverdhinnerdata)
 - [`ServerDHParams`](#serverdhparams)
 - [`SetClientDHParamsAnswer`](#setclientdhparamsanswer)
+- [`ShareTheme`](#sharetheme)
+- [`ShareThemeBackdropOption`](#sharethemebackdropoption)
+- [`ShareThemeBackdrops`](#sharethemebackdrops)
 - [`ShippingOption`](#shippingoption)
 - [`SmsJob`](#smsjob)
 - [`SponsoredMessage`](#sponsoredmessage)
@@ -478,6 +481,60 @@ Telegram API base type.
 
 Constructors:
     This base type has 3 constructors available.
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## ShareTheme
+
+**Qualified name:** `pyrogram.raw.base.ShareTheme`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 4 constructors available.
+
+---
+
+## ShareThemeBackdropOption
+
+**Qualified name:** `pyrogram.raw.base.ShareThemeBackdropOption`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+---
+
+## ShareThemeBackdrops
+
+**Qualified name:** `pyrogram.raw.base.ShareThemeBackdrops`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 2 constructors available.
 
 Functions:
     This object can be returned by 1 function.

@@ -46,7 +46,7 @@ Constructor of [`WallPapers`](../base/account-w.md#wallpapers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CDC3858C`
 
 ### Parameters
@@ -79,7 +79,7 @@ Constructor of [`WallPapers`](../base/account-w.md#wallpapers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1C199183`
 
 ### Parameters
@@ -112,7 +112,7 @@ Constructor of [`WebAuthorizations`](../base/account-w.md#webauthorizations).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `ED56C9FC`
 
 ### Parameters
@@ -152,7 +152,7 @@ Constructor of [`WebBrowserSettings`](../base/account-w.md#webbrowsersettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `79EB8CB3`
 
 ### Parameters
@@ -194,7 +194,7 @@ Constructor of [`WebBrowserSettings`](../base/account-w.md#webbrowsersettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C31C8F4E`
 
 ### Parameters

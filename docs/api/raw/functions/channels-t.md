@@ -35,7 +35,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `68F3E4EB`
 
 ### Parameters
@@ -71,7 +71,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `167FC0A1`
 
 ### Parameters
@@ -91,7 +91,7 @@ Telegram API function.
 ## ToggleForum
 
 **Qualified name:** `pyrogram.raw.functions.channels.ToggleForum`  
-**Constructor ID:** `0x3ff75734`
+**Constructor ID:** `0xa2952b54`
 
 ### Constructor
 
@@ -100,7 +100,8 @@ def __init__(
     *,
     channel: 'raw.base.InputChannel',
     enabled: bool,
-    tabs: bool
+    tabs: bool,
+    sidebar: bool
 ) -> None: ...
 ```
 
@@ -108,8 +109,8 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
-- ID: `3FF75734`
+- Layer: `233`
+- ID: `A2952B54`
 
 ### Parameters
 
@@ -120,6 +121,9 @@ Telegram API function.
   N/A
 
 - **`tabs`** (`bool`)
+  N/A
+
+- **`sidebar`** (`bool`)
   N/A
 
 ### Returns
@@ -149,7 +153,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `ECC2618`
 
 ### Parameters
@@ -191,7 +195,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E4CB9580`
 
 ### Parameters
@@ -227,7 +231,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6A6E7854`
 
 ### Parameters
@@ -263,7 +267,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EABBB94C`
 
 ### Parameters
@@ -300,7 +304,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `418D549C`
 
 ### Parameters
@@ -339,7 +343,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EDD49EF0`
 
 ### Parameters
@@ -376,7 +380,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `50F24105`
 
 ### Parameters
@@ -415,7 +419,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9738BB15`
 
 ### Parameters

@@ -23,7 +23,9 @@ def __init__(
     date: datetime = None,
     emoji: str = None,
     set_name: str = None,
-    thumbs: List['types.Thumbnail'] = None
+    thumbs: List['types.Thumbnail'] = None,
+    custom_emoji_id: int = None,
+    mask_position: 'types.MaskPosition' = None
 ): ...
 ```
 
@@ -79,5 +81,12 @@ A sticker.
 
 - **`thumbs`** (List of [`Thumbnail`](Thumbnail.md), *optional*)
   Sticker thumbnails in the .webp or .jpg format.
+
+- **`custom_emoji_id`** (`int`, *optional*)
+  For custom emoji stickers, unique identifier of the custom emoji, as taken by
+  [`create_forum_topic`](../../methods/forums/create_forum_topic.md) (*icon_emoji_id*) or custom emoji entities.
+
+- **`mask_position`** ([`MaskPosition`](MaskPosition.md), *optional*)
+  For mask stickers, the position where the mask should be placed.
 
 _Source: `pyrogram/types/messages_and_media/sticker.py`._

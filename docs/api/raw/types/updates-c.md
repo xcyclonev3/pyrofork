@@ -43,7 +43,7 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2064674E`
 
 ### Parameters
@@ -96,7 +96,7 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3E11AFFB`
 
 ### Parameters
@@ -140,7 +140,7 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A4BCC6FE`
 
 ### Parameters

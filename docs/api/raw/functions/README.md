@@ -115,6 +115,7 @@ Browse generated Telegram TL API definitions by namespace and initial letter.
 - [payments / T](payments-t.md)
 - [payments / U](payments-u.md)
 - [payments / V](payments-v.md)
+- [payments / W](payments-w.md)
 - [phone / A](phone-a.md)
 - [phone / C](phone-c.md)
 - [phone / D](phone-d.md)

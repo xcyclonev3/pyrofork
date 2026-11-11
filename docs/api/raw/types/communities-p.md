@@ -25,7 +25,7 @@ Constructor of [`ParticipantJoinedChats`](../base/communities-p.md#participantjo
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8D78512A`
 
 ### Parameters
@@ -71,7 +71,7 @@ Constructor of [`PeerLinkRequests`](../base/communities-p.md#peerlinkrequests).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2244AFAD`
 
 ### Parameters

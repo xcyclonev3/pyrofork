@@ -39,3 +39,23 @@ Constructors:
 
 Functions:
     This object can be returned by 1 function.
+
+---
+
+## WidgetPublicData
+
+**Qualified name:** `pyrogram.raw.base.messages.WidgetPublicData`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 2 constructors available.
+
+Functions:
+    This object can be returned by 1 function.

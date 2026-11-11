@@ -129,6 +129,7 @@ Browse generated Telegram TL API definitions by namespace and initial letter.
 - [upload / W](upload-w.md)
 - [users / S](users-s.md)
 - [users / U](users-u.md)
+- [wallet / C](wallet-c.md)
 - [wallet / E](wallet-e.md)
 - [wallet / H](wallet-h.md)
 - [wallet / N](wallet-n.md)

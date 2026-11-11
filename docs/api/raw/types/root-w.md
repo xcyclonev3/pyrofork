@@ -9,7 +9,9 @@
 - [`WalletStateEmpty`](#walletstateempty)
 - [`WalletTransaction`](#wallettransaction)
 - [`WalletTransactionPeerAddress`](#wallettransactionpeeraddress)
+- [`WalletTransactionPeerChannel`](#wallettransactionpeerchannel)
 - [`WalletTransactionPeerOnramp`](#wallettransactionpeeronramp)
+- [`WalletTransactionPeerTelegramGift`](#wallettransactionpeertelegramgift)
 - [`WalletTransactionPeerUnsupported`](#wallettransactionpeerunsupported)
 - [`WalletTransactionPeerUser`](#wallettransactionpeeruser)
 - [`WalletUserAddress`](#walletuseraddress)
@@ -33,6 +35,9 @@
 - [`WebPagePending`](#webpagepending)
 - [`WebViewMessageSent`](#webviewmessagesent)
 - [`WebViewResultUrl`](#webviewresulturl)
+- [`WidgetQueryTypeData`](#widgetquerytypedata)
+- [`WidgetQueryTypeSentTransaction`](#widgetquerytypesenttransaction)
+- [`WidgetQueryTypeSignData`](#widgetquerytypesigndata)
 
 ## WalletOwnershipProof
 
@@ -55,7 +60,7 @@ Constructor of [`WalletOwnershipProof`](../base/root-w.md#walletownershipproof).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `60BCCB0D`
 
 ### Parameters
@@ -93,7 +98,7 @@ Constructor of [`WalletState`](../base/root-w.md#walletstate).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `95C5346B`
 
 ### Parameters
@@ -138,7 +143,7 @@ Constructor of [`WalletState`](../base/root-w.md#walletstate).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9CB9B2EC`
 
 ### Parameters
@@ -183,7 +188,7 @@ Constructor of [`WalletTransaction`](../base/root-w.md#wallettransaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `952DC143`
 
 ### Parameters
@@ -250,10 +255,48 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `62CC1BC`
 
 ### Parameters
+
+- **`address`** (`str`)
+  N/A
+
+- **`domain`** (`str`, *optional*)
+  N/A
+
+---
+
+## WalletTransactionPeerChannel
+
+**Qualified name:** `pyrogram.raw.types.WalletTransactionPeerChannel`  
+**Constructor ID:** `0x54e70c31`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    channel_id: int,
+    address: str,
+    domain: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer).
+
+### Details
+
+- Layer: `233`
+- ID: `54E70C31`
+
+### Parameters
+
+- **`channel_id`** (`int` `64-bit`)
+  N/A
 
 - **`address`** (`str`)
   N/A
@@ -285,7 +328,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E595186E`
 
 ### Parameters
@@ -297,6 +340,33 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
   N/A
 
 - **`domain`** (`str`, *optional*)
+  N/A
+
+---
+
+## WalletTransactionPeerTelegramGift
+
+**Qualified name:** `pyrogram.raw.types.WalletTransactionPeerTelegramGift`  
+**Constructor ID:** `0xf4729499`
+
+### Constructor
+
+```python
+def __init__(*, own_profile: Optional[bool] = None) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer).
+
+### Details
+
+- Layer: `233`
+- ID: `F4729499`
+
+### Parameters
+
+- **`own_profile`** (`bool`, *optional*)
   N/A
 
 ---
@@ -318,7 +388,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `728BED5A`
 
 ### Parameters
@@ -349,7 +419,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D4EA706D`
 
 ### Parameters
@@ -387,7 +457,7 @@ Constructor of [`WalletUserAddress`](../base/root-w.md#walletuseraddress).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FE78EECC`
 
 ### Parameters
@@ -431,7 +501,7 @@ Constructor of [`WallPaper`](../base/root-w.md#wallpaper).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A437C3ED`
 
 ### Parameters
@@ -491,7 +561,7 @@ Constructor of [`WallPaper`](../base/root-w.md#wallpaper).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E0804116`
 
 ### Parameters
@@ -541,7 +611,7 @@ Constructor of [`WallPaperSettings`](../base/root-w.md#wallpapersettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `372EFCD0`
 
 ### Parameters
@@ -603,7 +673,7 @@ Constructor of [`WebAuthorization`](../base/root-w.md#webauthorization).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A6F8F452`
 
 ### Parameters
@@ -661,7 +731,7 @@ Constructor of [`WebDocument`](../base/root-w.md#webdocument).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1C570ED1`
 
 ### Parameters
@@ -706,7 +776,7 @@ Constructor of [`WebDocument`](../base/root-w.md#webdocument).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F9C8BCC6`
 
 ### Parameters
@@ -748,7 +818,7 @@ Constructor of [`WebDomainException`](../base/root-w.md#webdomainexception).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `933CA597`
 
 ### Parameters
@@ -806,7 +876,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E89C45B2`
 
 ### Parameters
@@ -890,7 +960,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7781FE18`
 
 ### Parameters
@@ -921,7 +991,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1C641C2`
 
 ### Parameters
@@ -951,7 +1021,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `31CAD303`
 
 ### Parameters
@@ -983,7 +1053,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `50CC03D3`
 
 ### Parameters
@@ -1021,7 +1091,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2E94C3E7`
 
 ### Parameters
@@ -1058,7 +1128,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `54B56617`
 
 ### Parameters
@@ -1088,7 +1158,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CF6F6DB8`
 
 ### Parameters
@@ -1119,7 +1189,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `211A1788`
 
 ### Parameters
@@ -1149,7 +1219,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7311CA11`
 
 ### Parameters
@@ -1181,7 +1251,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B0D13E47`
 
 ### Parameters
@@ -1214,7 +1284,7 @@ Constructor of [`WebViewMessageSent`](../base/root-w.md#webviewmessagesent).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C94511C`
 
 ### Parameters
@@ -1251,7 +1321,7 @@ Constructor of [`WebViewResult`](../base/root-w.md#webviewresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4D22FF98`
 
 ### Parameters
@@ -1273,3 +1343,98 @@ Constructor of [`WebViewResult`](../base/root-w.md#webviewresult).
 
 Functions:
     This object can be returned by 5 functions.
+
+---
+
+## WidgetQueryTypeData
+
+**Qualified name:** `pyrogram.raw.types.WidgetQueryTypeData`  
+**Constructor ID:** `0x16d8cf0b`
+
+### Constructor
+
+```python
+def __init__(*, with_wallet: Optional[bool] = None) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WidgetQueryType`](../base/root-w.md#widgetquerytype).
+
+### Details
+
+- Layer: `233`
+- ID: `16D8CF0B`
+
+### Parameters
+
+- **`with_wallet`** (`bool`, *optional*)
+  N/A
+
+---
+
+## WidgetQueryTypeSentTransaction
+
+**Qualified name:** `pyrogram.raw.types.WidgetQueryTypeSentTransaction`  
+**Constructor ID:** `0xff3b33b4`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    wallet: 'raw.base.UserWallet',
+    msg_hash: str
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WidgetQueryType`](../base/root-w.md#widgetquerytype).
+
+### Details
+
+- Layer: `233`
+- ID: `FF3B33B4`
+
+### Parameters
+
+- **`wallet`** ([`UserWallet`](../base/root-u.md#userwallet))
+  N/A
+
+- **`msg_hash`** (`str`)
+  N/A
+
+---
+
+## WidgetQueryTypeSignData
+
+**Qualified name:** `pyrogram.raw.types.WidgetQueryTypeSignData`  
+**Constructor ID:** `0x192047dc`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    wallet: 'raw.base.UserWallet',
+    sign_data: 'raw.base.DataJSON'
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WidgetQueryType`](../base/root-w.md#widgetquerytype).
+
+### Details
+
+- Layer: `233`
+- ID: `192047DC`
+
+### Parameters
+
+- **`wallet`** ([`UserWallet`](../base/root-u.md#userwallet))
+  N/A
+
+- **`sign_data`** ([`DataJSON`](../base/root-d.md#datajson))
+  N/A

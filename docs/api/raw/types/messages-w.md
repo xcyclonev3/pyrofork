@@ -2,6 +2,25 @@
 
 # Raw Types — Messages — W
 
+## Contents
+
+- [WebPage](#webpage)
+  - [Constructor](#constructor)
+  - [Details](#details)
+  - [Parameters](#parameters)
+- [WebPagePreview](#webpagepreview)
+  - [Constructor](#constructor-1)
+  - [Details](#details-1)
+  - [Parameters](#parameters-1)
+- [WidgetPublicData](#widgetpublicdata)
+  - [Constructor](#constructor-2)
+  - [Details](#details-2)
+  - [Parameters](#parameters-2)
+- [WidgetPublicDataNotModified](#widgetpublicdatanotmodified)
+  - [Constructor](#constructor-3)
+  - [Details](#details-3)
+  - [Parameters](#parameters-3)
+
 ## WebPage
 
 **Qualified name:** `pyrogram.raw.types.messages.WebPage`  
@@ -24,7 +43,7 @@ Constructor of [`WebPage`](../base/messages-w.md#webpage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FD5E12BD`
 
 ### Parameters
@@ -65,7 +84,7 @@ Constructor of [`WebPagePreview`](../base/messages-w.md#webpagepreview).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C9A88AC`
 
 ### Parameters
@@ -77,6 +96,77 @@ Constructor of [`WebPagePreview`](../base/messages-w.md#webpagepreview).
   N/A
 
 - **`users`** (List of [`User`](../base/root-u.md#user))
+  N/A
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## WidgetPublicData
+
+**Qualified name:** `pyrogram.raw.types.messages.WidgetPublicData`  
+**Constructor ID:** `0x04493bff`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    hash: int,
+    data: str,
+    period: int
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WidgetPublicData`](../base/messages-w.md#widgetpublicdata).
+
+### Details
+
+- Layer: `233`
+- ID: `4493BFF`
+
+### Parameters
+
+- **`hash`** (`int` `64-bit`)
+  N/A
+
+- **`data`** (`str`)
+  N/A
+
+- **`period`** (`int` `32-bit`)
+  N/A
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## WidgetPublicDataNotModified
+
+**Qualified name:** `pyrogram.raw.types.messages.WidgetPublicDataNotModified`  
+**Constructor ID:** `0xb9196e57`
+
+### Constructor
+
+```python
+def __init__(*, period: int) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WidgetPublicData`](../base/messages-w.md#widgetpublicdata).
+
+### Details
+
+- Layer: `233`
+- ID: `B9196E57`
+
+### Parameters
+
+- **`period`** (`int` `32-bit`)
   N/A
 
 Functions:

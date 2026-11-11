@@ -32,6 +32,7 @@ A user's dialog.
 
 - **`top_message`** ([`Message`](../messages_and_media/Message.md))
   The last message sent in the dialog at this time.
+  None if the dialog has no message or its message can't be read.
 
 - **`unread_messages_count`** (`int`)
   Amount of unread messages in this dialog.

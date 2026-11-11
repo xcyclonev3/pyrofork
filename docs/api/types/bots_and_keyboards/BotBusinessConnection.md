@@ -15,7 +15,8 @@ def __init__(
     dc_id: int,
     date: 'datetime.datetime',
     can_reply: bool = None,
-    is_disabled: bool = None
+    is_disabled: bool = None,
+    rights: 'types.BusinessBotRights' = None
 ): ...
 ```
 
@@ -42,5 +43,8 @@ A bot business connection Information.
 
 - **`is_disabled`** (`bool`, *optional*)
   Whether the connection is disabled.
+
+- **`rights`** ([`BusinessBotRights`](BusinessBotRights.md), *optional*)
+  The rights of the bot over the business account.
 
 _Source: `pyrogram/types/bots_and_keyboards/bot_business_connection.py`._

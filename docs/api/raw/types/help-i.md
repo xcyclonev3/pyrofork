@@ -19,7 +19,7 @@ Constructor of [`InviteText`](../base/help-i.md#invitetext).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `18CB9F78`
 
 ### Parameters

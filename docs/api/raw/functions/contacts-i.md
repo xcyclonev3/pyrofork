@@ -17,7 +17,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2C800BE5`
 
 ### Parameters
@@ -46,10 +46,46 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `13005788`
 
 ### Parameters
+
+- **`token`** (`str`)
+  N/A
+
+### Returns
+
+[`User`](../base/root-u.md#user)
+
+---
+
+## ImportNoPaidMessagesToken
+
+**Qualified name:** `pyrogram.raw.functions.contacts.ImportNoPaidMessagesToken`  
+**Constructor ID:** `0x35a7c6ca`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    user_id: 'raw.base.InputUser',
+    token: str
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `35A7C6CA`
+
+### Parameters
+
+- **`user_id`** ([`InputUser`](../base/root-i.md#inputuser))
+  N/A
 
 - **`token`** (`str`)
   N/A

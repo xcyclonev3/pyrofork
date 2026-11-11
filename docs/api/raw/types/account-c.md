@@ -45,7 +45,7 @@ Constructor of [`ChatThemes`](../base/account-c.md#chatthemes).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BE098173`
 
 ### Parameters
@@ -87,7 +87,7 @@ Constructor of [`ChatThemes`](../base/account-c.md#chatthemes).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E011E1C4`
 
 ### Parameters
@@ -120,7 +120,7 @@ Constructor of [`ConnectedBots`](../base/account-c.md#connectedbots).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `17D7F87B`
 
 ### Parameters
@@ -157,7 +157,7 @@ Constructor of [`ContentSettings`](../base/account-c.md#contentsettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `57E28221`
 
 ### Parameters

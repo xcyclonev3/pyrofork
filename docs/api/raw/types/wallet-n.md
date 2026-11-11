@@ -38,7 +38,7 @@ Constructor of [`NftAttribute`](../base/wallet-n.md#nftattribute).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4C1EF10E`
 
 ### Parameters
@@ -54,7 +54,7 @@ Constructor of [`NftAttribute`](../base/wallet-n.md#nftattribute).
 ## NftItem
 
 **Qualified name:** `pyrogram.raw.types.wallet.NftItem`  
-**Constructor ID:** `0x3441fd1c`
+**Constructor ID:** `0x173dfaf3`
 
 ### Constructor
 
@@ -72,7 +72,8 @@ def __init__(
     content_url: 'raw.base.WebDocument' = None,
     lottie: 'raw.base.WebDocument' = None,
     attributes: Optional[List['raw.base.wallet.NftAttribute']] = None,
-    extra: 'raw.base.DataJSON' = None
+    extra: 'raw.base.DataJSON' = None,
+    gift: 'raw.base.StarGift' = None
 ) -> None: ...
 ```
 
@@ -82,8 +83,8 @@ Constructor of [`NftItem`](../base/wallet-n.md#nftitem).
 
 ### Details
 
-- Layer: `230`
-- ID: `3441FD1C`
+- Layer: `233`
+- ID: `173DFAF3`
 
 ### Parameters
 
@@ -123,6 +124,9 @@ Constructor of [`NftItem`](../base/wallet-n.md#nftitem).
 - **`extra`** ([`DataJSON`](../base/root-d.md#datajson), *optional*)
   N/A
 
+- **`gift`** ([`StarGift`](../base/root-s.md#stargift), *optional*)
+  N/A
+
 ---
 
 ## NftItems
@@ -146,7 +150,7 @@ Constructor of [`NftItems`](../base/wallet-n.md#nftitems).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `794D486F`
 
 ### Parameters

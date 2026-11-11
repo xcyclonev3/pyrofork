@@ -18,6 +18,7 @@
 - [`WebPageAttribute`](#webpageattribute)
 - [`WebViewMessageSent`](#webviewmessagesent)
 - [`WebViewResult`](#webviewresult)
+- [`WidgetQueryType`](#widgetquerytype)
 
 ## WalletOwnershipProof
 
@@ -86,7 +87,7 @@ def __init__(): ...
 Telegram API base type.
 
 Constructors:
-    This base type has 4 constructors available.
+    This base type has 6 constructors available.
 
 ---
 
@@ -266,3 +267,20 @@ Constructors:
 
 Functions:
     This object can be returned by 5 functions.
+
+---
+
+## WidgetQueryType
+
+**Qualified name:** `pyrogram.raw.base.WidgetQueryType`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 3 constructors available.

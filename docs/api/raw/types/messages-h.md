@@ -38,7 +38,7 @@ Constructor of [`HighScores`](../base/messages-h.md#highscores).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9A3BFD99`
 
 ### Parameters
@@ -71,7 +71,7 @@ Constructor of [`HistoryImport`](../base/messages-h.md#historyimport).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1662AF0B`
 
 ### Parameters
@@ -106,7 +106,7 @@ Constructor of [`HistoryImportParsed`](../base/messages-h.md#historyimportparsed
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5E0FB7B9`
 
 ### Parameters

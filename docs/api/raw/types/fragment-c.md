@@ -27,7 +27,7 @@ Constructor of [`CollectibleInfo`](../base/fragment-c.md#collectibleinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6EBDFF91`
 
 ### Parameters

@@ -63,7 +63,7 @@ Constructor of [`FavedStickers`](../base/messages-f.md#favedstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2CB51097`
 
 ### Parameters
@@ -99,7 +99,7 @@ Constructor of [`FavedStickers`](../base/messages-f.md#favedstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9E8FA6D3`
 
 ### Parameters
@@ -135,7 +135,7 @@ Constructor of [`FeaturedStickers`](../base/messages-f.md#featuredstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BE382906`
 
 ### Parameters
@@ -177,7 +177,7 @@ Constructor of [`FeaturedStickers`](../base/messages-f.md#featuredstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C6DC0C66`
 
 ### Parameters
@@ -216,7 +216,7 @@ Constructor of [`ForumTopics`](../base/messages-f.md#forumtopics).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `367617D3`
 
 ### Parameters
@@ -269,7 +269,7 @@ Constructor of [`FoundStickers`](../base/messages-f.md#foundstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `82C9E290`
 
 ### Parameters
@@ -309,7 +309,7 @@ Constructor of [`FoundStickerSets`](../base/messages-f.md#foundstickersets).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8AF09DD2`
 
 ### Parameters
@@ -342,7 +342,7 @@ Constructor of [`FoundStickerSets`](../base/messages-f.md#foundstickersets).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D54B65D`
 
 ### Parameters
@@ -371,7 +371,7 @@ Constructor of [`FoundStickers`](../base/messages-f.md#foundstickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6010C534`
 
 ### Parameters

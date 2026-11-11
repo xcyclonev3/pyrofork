@@ -1,6 +1,6 @@
 # Pyrogram guide for AI agents: usage and internal flows
 
-This file explains how to use Pyrogram and how its main flows work inside, with the file and function behind every step, so that an AI (or a human) can trace a behaviour, review code that uses the library, or debug a log without reading the whole code base. It was written against Pyrogram `2.3.70+layer230` (MTProto layer 230). When this guide and the code disagree, the code is right: every section names the files to check.
+This file explains how to use Pyrogram and how its main flows work inside, with the file and function behind every step, so that an AI (or a human) can trace a behaviour, review code that uses the library, or debug a log without reading the whole code base. It was written against Pyrogram `2.3.71+layer233` (MTProto layer 233). When this guide and the code disagree, the code is right: every section names the files to check.
 
 ## Contents
 
@@ -52,7 +52,7 @@ This file explains how to use Pyrogram and how its main flows work inside, with 
 |---|---|
 | Import name | `pyrogram` |
 | Install | from GitHub: `pip install -U "git+https://github.com/xcyclonev3/pyrofork.git"` (not from PyPI) |
-| Version, layer | `2.3.70+layer230`, `pyrogram.raw.all.layer == 230` |
+| Version, layer | `2.3.71+layer233`, `pyrogram.raw.all.layer == 233` |
 | Python | `>=3.10` (`requires-python = "~=3.10"`) |
 | Dependencies | `pyaes`, `pysocks`, `pymediainfo-pyrofork` |
 | Optional extras | `speedup` = `tgcrypto-pyrofork` + `uvloop`; `pymongo` for `MongoStorage`; `qrcode` for QR login |
@@ -250,7 +250,7 @@ Every high-level method ends in `Client.invoke`. Example: `await message.reply("
    - any other `RPCError` is raised immediately.
 3. `Session.send(data, wait_response=True, timeout=15)`
    - `msg_factory.new(data)` assigns `msg_id` and `seq_no` and serializes the body once;
-   - for requests with `RESULT_VECTOR` (bare vectors of primitives), remembers the element type to parse the answer;
+   - for requests with `RESULT_VECTOR` (bare vectors: the type of their primitive values, or `TLObject` for objects), remembers it to parse the answer;
    - encrypts with `mtproto.pack` (inline for bodies ≤ 64 KiB when nothing of this session is queued in `pyrogram.crypto_executor`, otherwise in that single-thread executor, so payloads keep `msg_id` order);
    - `await self.connection.send(payload)`; an `OSError` there removes the pending result and is raised;
    - waits up to `timeout` for the answer (`self.results[msg_id].event`); no answer → `TimeoutError("Request timed out")`;
@@ -573,16 +573,17 @@ Behaviours checked in the code of this version that surprise users. Treat them a
 | 9 | In plugin form, passing the filter twice (`@Client.on_message(f, filters=g)`) registers nothing | `pyrogram/methods/decorators/` | pass it once |
 | 10 | `message.topic` is only set in messages read from Telegram and in messages from updates, where it can be a few minutes old. Results of sending or editing only have `message_thread_id` and `is_topic_message` | `pyrogram/utils.py` `read_message_topic` | read the topic with `get_messages` or `get_forum_topics_by_id` when it's needed |
 | 11 | While parsing a message, as an update or as the result of a request, what it relates to isn't waited for during a flood wait longer than `sleep_threshold`: `reply_to_message` and `topic` can be `None` although the message has them, and `pinned_message` or the `message` of a callback query can have only `id` and `chat` | `pyrogram/utils.py` `read_related_message` | check `reply_to_message_id` before taking a message for no reply, and read what's missing with `get_messages` if needed |
+| 12 | `Message.copy()` and `copy_message()` keep the reply markup of the original message and the buttons of rich messages, but of a message the account didn't send (or that wasn't sent via this bot) only links, copy buttons and user profiles stay, login buttons become links, and callbacks, web apps, inline queries, games and payments are disabled | `pyrogram/types/bots_and_keyboards/copied_reply_markup.py`, `pyrogram/types/rich_messages/rich_message_copy.py` | pass `reply_markup=...` to give the copy other buttons |
 
 ## Appendix A: Client methods by category
 
 Generated from `pyrogram/methods/` (signature: required parameters, then optional ones; "users"/"bots" = who may call it, from the docstring). All are coroutines: `await app.<method>(...)`.
 
-Total public Client methods: 407.
+Total public Client methods: 449.
 
 ### advanced (3)
 
-- `invoke(query; optional: retries, timeout, sleep_threshold)` — Invoke raw Telegram functions. *(users, bots)*
+- `invoke(query; optional: retries, timeout, sleep_threshold, business_connection_id)` — Invoke raw Telegram functions. *(users, bots)*
 - `resolve_peer(peer_id)` — Get the InputPeer of a known peer id. *(users, bots)*
 - `save_file(path; optional: file_id, file_part, progress, progress_args)` — Upload a file onto Telegram servers, without actually sending the message to anyone. *(users, bots)*
 
@@ -614,7 +615,7 @@ Total public Client methods: 407.
 - `sign_in_qrcode()` — Authorize a user in Telegram with a QR code. *(users)*
 - `terminate()` — Terminate the client by shutting down workers.
 
-### bots (37)
+### bots (43)
 
 - `add_bot_secondary_username(bot_id, username)` — Add a secondary username to a bot owned by the current user. *(users)*
 - `answer_callback_query(callback_query_id; optional: text, show_alert, url, cache_time)` — Send answers to callback queries sent from inline keyboards. *(bots)*
@@ -640,9 +641,12 @@ Total public Client methods: 407.
 - `get_owned_bots()` — Returns the list of bots owned by the current user. *(users)*
 - `get_prepared_keyboard_button(bot_id, prepared_button_id)` — Get a keyboard button prepared by a bot for the current user in a Mini App. *(users)*
 - `get_similar_bots(bot)` — Get a list of bots similar to the target bot. *(users)*
+- `remove_chat_verification(chat_id)` — Remove the verification from a chat that is currently verified on behalf of the organization represented by the bot. *(bots)*
+- `remove_user_verification(user_id)` — Remove the verification from a user who is currently verified on behalf of the organization represented by the bot. *(bots)*
 - `request_callback_answer(chat_id, message_id, callback_data; optional: password, timeout)` — Request a callback answer from bots. *(users)*
+- `save_prepared_inline_message(user_id, result; optional: allow_user_chats, allow_bot_chats, allow_group_chats, allow_channel_chats)` — Store a message that can be sent by a user of a Mini App. *(bots)*
 - `save_prepared_keyboard_button(user_id, button)` — Prepare a keyboard button to be used by a user in a Mini App of the bot. *(bots)*
-- `send_game(chat_id, game_short_name; optional: disable_notification, message_thread_id, business_connection_id, reply_to_message_id, protect_content, allow_paid_broadcast, message_effect_id, reply_markup)` — Send a game. *(bots)*
+- `send_game(chat_id, game_short_name; optional: disable_notification, message_thread_id, business_connection_id, reply_to_message_id, protect_content, allow_paid_broadcast, message_effect_id, reply_markup, reply_to_chat_id, quote_text, quote_entities, parse_mode, schedule_date)` — Send a game. *(bots)*
 - `send_inline_bot_result(chat_id, query_id, result_id; optional: disable_notification, message_thread_id, reply_to_message_id, reply_to_chat_id, reply_to_story_id, quote_text, parse_mode, quote_entities, quote_offset, schedule_date)` — Send an inline bot result. *(users)*
 - `set_bot_commands(commands; optional: scope, language_code)` — Set the list of the bot's commands. *(bots)*
 - `set_bot_default_privileges(optional: privileges, for_channels)` — Change the default privileges requested by the bot when it's added as an administrator to groups or channels. *(bots)*
@@ -650,22 +654,33 @@ Total public Client methods: 407.
 - `set_chat_menu_button(optional: chat_id, menu_button)` — Change the bot's menu button in a private chat, or the default menu button. *(bots)*
 - `set_game_score(user_id, score; optional: force, disable_edit_message, chat_id, message_id)` — Set the score of the specified user in a game. *(bots)*
 - `set_managed_bot_access_settings(bot_id, is_restricted; optional: added_user_ids)` — Change the access settings of a bot managed by the current bot. *(bots)*
+- `set_user_emoji_status(user_id; optional: emoji_status_custom_emoji_id, emoji_status_expiration_date)` — Change the emoji status of a user who previously allowed the bot to manage their emoji status, with the method *requestEmojiStatusAccess* of a Mini App. *(bots)*
 - `share_chat_with_bot(chat_id, button_id, shared_chat_id; optional: message_id, prepared_button_id)` — Share a chat with a bot after pressing a button that requests a chat. *(users)*
 - `share_users_with_bot(chat_id, button_id, user_ids; optional: message_id, prepared_button_id)` — Share users with a bot after pressing a button that requests users, or a button that requests the creation of a managed bot (share the created bot). *(users)*
 - `toggle_bot_username_is_active(bot_id, username, is_active)` — Activate or disable a username of a bot owned by the current user. *(users)*
+- `verify_chat(chat_id; optional: custom_description, parse_mode, custom_description_entities)` — Verify a chat on behalf of the organization which is represented by the bot. *(bots)*
+- `verify_user(user_id; optional: custom_description, parse_mode, custom_description_entities)` — Verify a user on behalf of the organization which is represented by the bot. *(bots)*
 
-### business (8)
+### business (16)
 
 - `answer_pre_checkout_query(pre_checkout_query_id; optional: success, error)` — Send answers to pre-checkout queries. *(bots)*
 - `answer_shipping_query(shipping_query_id, ok; optional: shipping_options, error_message)` — If you sent an invoice requesting a shipping address and the parameter is_flexible was specified, the API sends the confirmation in the form of an `handlers.ShippingQueryHandler`. *(bots)*
 - `confirm_business_connected_bot(bot_id)` — Confirm an unconfirmed connection of a business bot to the current user's account. *(users)*
+- `delete_business_account_gift(business_connection_id, owned_gift_id)` — Delete a regular gift owned by a managed business account without receiving Telegram Stars for it. *(bots)*
 - `delete_business_messages(business_connection_id, message_ids)` — Delete messages on behalf of a business account. *(bots)*
 - `get_business_account_gifts(business_connection_id; optional: exclude_unsaved, exclude_saved, exclude_unlimited, exclude_limited, exclude_upgraded, sort_by_price, limit, offset, exclude_upgradable, exclude_unupgradable)` — Return the gifts received and owned by a managed business account. *(bots)*
 - `get_business_account_star_balance(business_connection_id)` — Return the amount of Telegram Stars owned by a managed business account. *(bots)*
 - `get_business_connection(business_connection_id)` — Use this method to get information about the connection of the bot with a business account. *(bots)*
+- `read_business_message(business_connection_id, chat_id, message_id)` — Mark an incoming message as read on behalf of a managed business account. *(bots)*
+- `remove_business_account_profile_photo(business_connection_id; optional: is_public)` — Remove the current profile photo of a managed business account. *(bots)*
+- `set_business_account_bio(business_connection_id; optional: bio)` — Change the bio of a managed business account. *(bots)*
+- `set_business_account_gift_settings(business_connection_id, show_gift_button, accepted_gift_types)` — Change the privacy settings pertaining to incoming gifts in a managed business account. *(bots)*
+- `set_business_account_name(business_connection_id, first_name; optional: last_name)` — Change the first and last name of a managed business account. *(bots)*
+- `set_business_account_profile_photo(business_connection_id; optional: photo, video, video_start_ts, is_public)` — Change the profile photo of a managed business account to a static or an animated one. *(bots)*
+- `set_business_account_username(business_connection_id; optional: username)` — Change the username of a managed business account. *(bots)*
 - `transfer_business_account_stars(business_connection_id, star_count)` — Transfers Telegram Stars from the business account balance to the bot’s balance. *(users)*
 
-### chats (54)
+### chats (55)
 
 - `add_chat_members(chat_id, user_ids; optional: forward_limit)` — Add new chat members to a group, supergroup or channel. *(users)*
 - `add_chat_welcome_message(chat_id; optional: text, media, rich_message, parse_mode, entities, invert_media)` — Add a message to the welcome messages of a chat, which are shown to its new members. *(users)*
@@ -690,6 +705,7 @@ Total public Client methods: 407.
 - `get_chat_members_count(chat_id; optional: join_request)` — Get the number of members in a chat. *(users, bots)*
 - `get_chat_online_count(chat_id)` — Get the number of members that are currently online in a chat. *(users)*
 - `get_chat_owner_after_leaving(chat_id)` — Get the user who will become the owner of a chat if the current user leaves it. *(users)*
+- `get_chat_share_theme_backdrops()` — Get the backdrops which can be used as the background of a theme of the screen for sharing a link to a user or a chat. *(users, bots)*
 - `get_chat_welcome_messages(chat_id)` — Get the welcome messages of a chat. *(users)*
 - `get_dialogs(optional: limit)` — Get a user's dialogs sequentially. *(users)*
 - `get_dialogs_count(optional: pinned_only)` — Get the total count of your dialogs. *(users)*
@@ -782,17 +798,19 @@ Total public Client methods: 407.
 - `get_chat_join_requests(chat_id; optional: limit, query)` — Get the pending join requests of a chat. *(users)*
 - `revoke_chat_invite_link(chat_id, invite_link)` — Revoke a previously created invite link. *(users, bots)*
 
-### messages (105)
+### messages (110)
 
 - `add_poll_option(chat_id, message_id, text; optional: parse_mode, entities, media)` — Add an answer option to a poll that allows it. *(users)*
 - `add_task_to_todo(chat_id, message_id, tasks; optional: parse_mode)` — Add tasks to a todo list.
 - `add_text_composition_style(style)` — Add a custom text composition style to the styles of the current user. *(users)*
+- `approve_suggested_post(chat_id, message_id; optional: send_date)` — Approve a suggested post in the direct messages chat (monoforum) of a channel. *(users, bots)*
 - `compose_rich_message_with_ai(rich_message; optional: translate_to_language_code, style, custom_prompt, add_emojis)` — Change a rich message using an AI model. *(users)*
 - `compose_text_with_ai(text; optional: translate_to_language_code, style, add_emojis, parse_mode, entities)` — Change a text using an AI model: translate it, rewrite it in a style and/or add emojis to it. *(users)*
-- `copy_media_group(chat_id, from_chat_id, message_id; optional: captions, has_spoilers, disable_notification, message_thread_id, send_as, reply_to_message_id, reply_to_chat_id, reply_to_story_id, quote_text, parse_mode, quote_entities, quote_offset, schedule_date, invert_media, … +3)` — Copy a media group by providing one of the message ids. *(users, bots)*
+- `copy_media_group(chat_id, from_chat_id, message_id; optional: captions, has_spoilers, disable_notification, message_thread_id, send_as, reply_to_message_id, reply_to_chat_id, reply_to_story_id, quote_text, parse_mode, quote_entities, quote_offset, schedule_date, invert_media, … +5)` — Copy a media group by providing one of the message ids. *(users, bots)*
 - `copy_message(chat_id, from_chat_id, message_id; optional: caption, parse_mode, caption_entities, has_spoiler, disable_notification, message_thread_id, reply_to_message_id, reply_to_chat_id, schedule_date, protect_content, allow_paid_broadcast, invert_media, reply_markup)` — Copy messages of any kind. *(users, bots)*
 - `create_rich_message_with_ai(prompt; optional: language_code, add_emojis)` — Create a new rich message using an AI model. *(users)*
 - `create_text_composition_style(title, custom_emoji_id, prompt; optional: show_creator)` — Create a custom text composition style. *(users)*
+- `decline_suggested_post(chat_id, message_id; optional: comment)` — Decline a suggested post in the direct messages chat (monoforum) of a channel. *(users, bots)*
 - `delete_all_recent_message_reactions_from_sender(chat_id, sender_id)` — Delete all recent reactions added by a sender in a chat. *(users, bots)*
 - `delete_chat_history(chat_id; optional: max_id, revoke, just_clear, min_date, max_date)` — Delete the history of a chat. *(users)*
 - `delete_ephemeral_message(chat_id, receiver_user_id, ephemeral_message_id)` — Delete an ephemeral message. *(bots)*
@@ -810,6 +828,8 @@ Total public Client methods: 407.
 - `edit_inline_rich_message(inline_message_id, rich_message; optional: reply_markup)` — Edit the text of an inline text or rich message sent via the bot, replacing it with a rich message. *(bots)*
 - `edit_inline_text(inline_message_id, text; optional: parse_mode, disable_web_page_preview, reply_markup, invert_media)` — Edit the text of inline messages. *(bots)*
 - `edit_message_caption(chat_id, message_id, caption; optional: parse_mode, caption_entities, invert_media, reply_markup, business_connection_id)` — Edit the caption of media messages. *(users, bots)*
+- `edit_message_checklist(chat_id, message_id, title, tasks; optional: entities, can_append, can_complete, parse_mode, reply_markup, business_connection_id)` — Edit a checklist (todo list). *(users, bots)*
+- `edit_message_live_location(latitude, longitude; optional: chat_id, message_id, inline_message_id, live_period, horizontal_accuracy, heading, proximity_alert_radius, reply_markup, business_connection_id)` — Edit a live location message. *(users, bots)*
 - `edit_message_media(chat_id, message_id, media; optional: reply_markup, file_name, invert_media, business_connection_id)` — Edit animation, audio, document, photo or video messages, or replace text with animation, audio, document, photo or video messages. *(users, bots)*
 - `edit_message_reply_markup(chat_id, message_id; optional: reply_markup, business_connection_id)` — Edit only the reply markup of messages sent by the bot. *(bots)*
 - `edit_message_rich_message(chat_id, message_id, rich_message; optional: reply_markup, business_connection_id)` — Edit a text or rich message, replacing its content with a rich message. *(users, bots)*
@@ -817,7 +837,7 @@ Total public Client methods: 407.
 - `edit_text_composition_style(style; optional: title, custom_emoji_id, prompt, show_creator)` — Edit a custom text composition style created by the current user. *(users)*
 - `fix_rich_message_with_ai(rich_message)` — Fix the spelling and grammar of a rich message using an AI model. *(users)*
 - `fix_text_with_ai(text; optional: parse_mode, entities)` — Fix mistakes in a text using an AI model. *(users)*
-- `forward_media_group(chat_id, from_chat_id, message_id; optional: message_thread_id, disable_notification, schedule_date, hide_sender_name, hide_captions, protect_content)` — Forward a media group by providing one of the message ids. *(users, bots)*
+- `forward_media_group(chat_id, from_chat_id, message_id; optional: message_thread_id, disable_notification, schedule_date, hide_sender_name, hide_captions, protect_content, media_group)` — Forward a media group by providing one of the message ids. *(users, bots)*
 - `forward_messages(chat_id, from_chat_id, message_ids; optional: message_thread_id, disable_notification, schedule_date, protect_content, allow_paid_broadcast, drop_author, remove_caption, new_video_start_timestamp, from_ephemeral)` — Forward messages of any kind. *(users, bots)*
 - `get_available_effects()` — Get all available effects. *(users)*
 - `get_chat_history(chat_id; optional: limit, offset, offset_id, offset_date, min_id, max_id, reverse)` — Get messages from a chat history. *(users)*
@@ -853,7 +873,7 @@ Total public Client methods: 407.
 - `search_text_composition_style(style)` — Find a text composition style by its name, for example the name in a https://t.me/addstyle/<name> link. *(users)*
 - `send_animation(chat_id, animation; optional: caption, unsave, parse_mode, caption_entities, has_spoiler, duration, width, height, thumb, file_name, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, … +13)` — Send animation files (animation or H.264/MPEG-4 AVC video without sound). *(users, bots)*
 - `send_audio(chat_id, audio; optional: caption, parse_mode, caption_entities, duration, performer, title, thumb, file_name, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, … +10)` — Send audio files. *(users, bots)*
-- `send_cached_media(chat_id, file_id; optional: caption, parse_mode, caption_entities, has_spoiler, disable_notification, message_thread_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, schedule_date, protect_content, … +4)` — Send any media stored on the Telegram servers using a file_id. *(users, bots)*
+- `send_cached_media(chat_id, file_id; optional: caption, parse_mode, caption_entities, has_spoiler, disable_notification, message_thread_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, schedule_date, protect_content, … +5)` — Send any media stored on the Telegram servers using a file_id. *(users, bots)*
 - `send_chat_action(chat_id, action; optional: message_thread_id, business_connection_id, emoji, emoji_message_id, emoji_message_interaction)` — Tell the other party that something is happening on your side. *(users, bots)*
 - `send_contact(chat_id, phone_number, first_name; optional: last_name, vcard, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, allow_paid_broadcast, … +2)` — Send phone contacts. *(users, bots)*
 - `send_dice(chat_id; optional: emoji, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, allow_paid_broadcast, … +2)` — Send a dice with a random value from 1 to 6. *(users, bots)*
@@ -861,25 +881,26 @@ Total public Client methods: 407.
 - `send_ephemeral_message(chat_id, receiver_user_id; optional: text, media, rich_message, parse_mode, entities, reply_markup, reply_to_message_id, reply_to_ephemeral_message_id, message_thread_id, callback_query_id, replace_callback_query_message, protect_content, invert_media)` — Send an ephemeral message: a message in a chat that only its receiver can see. *(users, bots)*
 - `send_location(chat_id, latitude, longitude; optional: horizontal_accuracy, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, allow_paid_broadcast, message_effect_id, … +1)` — Send points on the map. *(users, bots)*
 - `send_media_group(chat_id, media; optional: disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, allow_paid_broadcast, message_effect_id, … +3)` — Send a group of photos or videos as an album. *(users, bots)*
-- `send_message(chat_id, text; optional: parse_mode, entities, disable_web_page_preview, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, schedule_date, protect_content, … +5)` — Send text messages. *(users, bots)*
+- `send_message(chat_id, text; optional: parse_mode, entities, disable_web_page_preview, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, schedule_date, protect_content, … +6)` — Send text messages. *(users, bots)*
 - `send_message_view_metrics(chat_id, message_id, time_in_view_ms, active_time_in_view_ms, height_to_viewport_ratio_per_mille, seen_range_ratio_per_mille)` — Report details of a view of a message by the current user in a chat, a message thread or a forum topic. *(users)*
 - `send_photo(chat_id, photo; optional: caption, parse_mode, caption_entities, has_spoiler, ttl_seconds, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, … +10)` — Send photos. *(users, bots)*
-- `send_poll(chat_id, question, options; optional: question_entities, is_anonymous, type, allows_multiple_answers, correct_option_id, explanation, explanation_parse_mode, explanation_entities, open_period, close_date, is_closed, disable_notification, protect_content, allow_paid_broadcast, … +22)` — Send a new poll. *(users, bots)*
+- `send_poll(chat_id, question, options; optional: question_entities, is_anonymous, type, allows_multiple_answers, correct_option_id, explanation, explanation_parse_mode, explanation_entities, open_period, close_date, is_closed, disable_notification, protect_content, allow_paid_broadcast, … +23)` — Send a new poll. *(users, bots)*
 - `send_reaction(chat_id; optional: message_id, story_id, emoji, big, add_to_recent)` — Use this method to send reactions on a message/stories. *(users, bots)*
 - `send_rich_message(chat_id, rich_message; optional: disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, allow_paid_broadcast, message_effect_id, … +2)` — Send a rich message: a message with headings, lists, tables, quotes, media, formulas, buttons and more. *(users, bots)*
 - `send_rich_message_draft(chat_id, draft_id, rich_message; optional: message_thread_id, can_stop, keep_on_stop)` — Send a draft of a rich message being generated, shown to the user as a pending message. *(bots)*
 - `send_stake_dice(chat_id, state_hash, stake_gram_amount; optional: disable_notification, message_thread_id, reply_to_message_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, protect_content, message_effect_id)` — Send a stake dice: a "🎲" dice rolled for a stake in TON, whose prize depends on the rolled value. *(users)*
 - `send_sticker(chat_id, sticker; optional: emoji, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, allow_paid_broadcast, … +4)` — Send static .webp or animated .tgs stickers. *(users, bots)*
 - `send_text_message_draft(chat_id, draft_id; optional: text, parse_mode, entities, message_thread_id, can_stop, keep_on_stop)` — Send a live draft of a message being generated (live response streaming). *(users, bots)*
-- `send_todo(chat_id, title, tasks; optional: entities, can_append, can_complete, parse_mode)` — Send a todo list to a chat.
+- `send_todo(chat_id, title, tasks; optional: entities, can_append, can_complete, parse_mode, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_chat_id, quote_text, quote_entities, schedule_date, protect_content, allow_paid_broadcast, … +3)` — Send a todo list (a checklist) to a chat. *(users, bots)*
 - `send_venue(chat_id, latitude, longitude, title, address; optional: foursquare_id, foursquare_type, google_place_id, google_place_type, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_chat_id, quote_text, quote_entities, parse_mode, schedule_date, protect_content, … +3)` — Send information about a venue. *(users, bots)*
 - `send_video(chat_id, video; optional: caption, parse_mode, caption_entities, has_spoiler, ttl_seconds, duration, width, height, thumb, file_name, supports_streaming, disable_notification, message_thread_id, business_connection_id, … +17)` — Send video files. *(users, bots)*
 - `send_video_note(chat_id, video_note; optional: duration, length, thumb, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, parse_mode, schedule_date, … +7)` — Send video messages. *(users, bots)*
 - `send_voice(chat_id, voice; optional: caption, parse_mode, caption_entities, duration, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, quote_entities, schedule_date, … +6)` — Send audio files. *(users, bots)*
-- `send_web_page(chat_id; optional: url, text, parse_mode, entities, large_media, invert_media, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, … +6)` — Send Web Page Preview. *(users, bots)*
+- `send_web_page(chat_id; optional: url, text, parse_mode, entities, large_media, invert_media, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_story_id, reply_to_chat_id, reply_to_monoforum_id, quote_text, … +7)` — Send Web Page Preview. *(users, bots)*
 - `set_chat_draft_message(chat_id; optional: text, parse_mode, entities, rich_message, message_thread_id, reply_to_message_id, disable_web_page_preview, invert_media, message_effect_id)` — Change the message draft of a chat or of a forum topic: a text or a rich message. *(users)*
 - `set_todo_tasks_completion(chat_id, message_id; optional: completed_ids, incompleted_ids)` — Set the completion status of one or more todo tasks.
 - `start_bot(chat_id; optional: param)` — Start bot. *(users)*
+- `stop_message_live_location(optional: chat_id, message_id, inline_message_id, reply_markup, business_connection_id)` — Stop updating a live location message before its *live_period* expires. *(users, bots)*
 - `stop_pending_message(chat_id, draft_id; optional: message_thread_id)` — Stop the generation of a pending message (a live draft) by a bot. *(users)*
 - `stop_poll(chat_id, message_id; optional: reply_markup, business_connection_id)` — Stop a poll which was sent by you. *(users, bots)*
 - `stream_media(message; optional: limit, offset)` — Stream the media from a message chunk by chunk. *(users, bots)*
@@ -896,13 +917,14 @@ Total public Client methods: 407.
 - `enable_cloud_password(password; optional: hint, email)` — Enable the Two-Step Verification security feature (Cloud Password) on your account. *(users)*
 - `remove_cloud_password(password)` — Turn off the Two-Step Verification security feature (Cloud Password) on your account. *(users)*
 
-### payments (29)
+### payments (32)
 
 - `apply_gift_code(link)` — Apply a gift code. *(users)*
 - `check_gift_code(link)` — Get information about a gift code. *(users; `check_giftcode.py`)*
 - `convert_gift(message_id)` — Convert star gift to stars. *(users)*
 - `craft_gift(owned_gift_ids)` — Craft a new gift from other upgraded gifts, which will be permanently lost. *(users)*
 - `create_invoice_link(title, description, payload, currency, prices; optional: provider_token, start_parameter, provider_data, photo_url, photo_size, photo_width, photo_height, need_name, need_phone_number, need_email, need_shipping_address, send_phone_number_to_provider, send_email_to_provider, is_flexible)` — Use this method to create a link for an invoice. *(bots)*
+- `edit_user_star_subscription(user_id, telegram_payment_charge_id, is_canceled)` — Cancel or re-enable the extension of a subscription of a user paid in Telegram Stars. *(bots)*
 - `get_available_gifts()` — Get all available star gifts to send. *(users)*
 - `get_chat_gifts(chat_id; optional: exclude_unsaved, exclude_saved, exclude_unlimited, exclude_limited, exclude_upgraded, sort_by_value, limit, offset, exclude_upgradable, exclude_unupgradable)` — Get all gifts owned by specified chat. *(users)*
 - `get_chat_gifts_count(chat_id; optional: exclude_unsaved, exclude_saved, exclude_unlimited, exclude_limited, exclude_upgraded, exclude_upgradable, exclude_unupgradable)` — Get the total count of owned gifts of specified chat. *(users)*
@@ -913,6 +935,8 @@ Total public Client methods: 407.
 - `get_stars_transactions(optional: chat_id, limit, offset, is_inbound, is_outbound, is_ascending)` — Get stars transactions. *(users, bots)*
 - `get_stars_transactions_by_id(transaction_ids; optional: chat_id)` — Get stars transactions by transaction id. *(users, bots)*
 - `get_upgraded_gift(link)` — Get information about upgraded gift. *(users)*
+- `get_user_chat_boosts(chat_id, user_id)` — Get the list of boosts added to a chat by a user. *(bots)*
+- `gift_premium_subscription(user_id, month_count, star_count; optional: text, parse_mode, entities)` — Gift a Telegram Premium subscription to a user, paid in Telegram Stars from the balance of the bot. *(bots)*
 - `hide_gift(message_id)` — Hide the star gift from your profile. *(users)*
 - `refund_star_payment(user_id, telegram_payment_charge_id)` — Refund the star to the user. *(`refund_stars_payment.py`)*
 - `search_gifts_for_resale(gift_id; optional: order, attributes, limit, offset, for_crafting, for_stars)` — Get upgraded gifts that can be bought from other owners. *(users)*
@@ -947,11 +971,25 @@ Total public Client methods: 407.
 - `wait_for_callback_query(chat_id; optional: filters, timeout)` — Wait for callback query. *(bots)*
 - `wait_for_message(chat_id; optional: filters, timeout)` — Wait for message. *(users, bots)*
 
-### stickers (3)
+### stickers (17)
 
 - `add_sticker_to_set(set_short_name, sticker; optional: user_id, emoji)` — Add a sticker to stickerset. *(users, bots)*
 - `create_sticker_set(title, short_name, sticker; optional: user_id, emoji, masks)` — Create a new stickerset. *(users, bots)*
+- `delete_chat_sticker_set(chat_id)` — Delete the group sticker set of a supergroup. *(users, bots)*
+- `delete_sticker_from_set(sticker)` — Delete a sticker from a sticker set you created. *(users, bots)*
+- `delete_sticker_set(set_short_name)` — Delete a sticker set you created. *(users, bots)*
+- `get_forum_topic_icon_stickers()` — Get the custom emoji stickers that any user can use as the icon of a forum topic. *(users, bots)*
 - `get_sticker_set(set_short_name)` — Get info about a stickerset. *(users, bots)*
+- `replace_sticker_in_set(old_sticker, sticker; optional: user_id, emoji, keywords, mask_position, sticker_format)` — Replace a sticker in a sticker set you created with a new one, at the same position. *(users, bots)*
+- `set_chat_sticker_set(chat_id, set_short_name)` — Set a new group sticker set for a supergroup. *(users, bots)*
+- `set_custom_emoji_sticker_set_thumbnail(set_short_name; optional: custom_emoji_id)` — Set the thumbnail of a custom emoji sticker set you created. *(users, bots)*
+- `set_sticker_emoji_list(sticker, emoji_list)` — Change the list of emoji assigned to a regular or custom emoji sticker. *(users, bots)*
+- `set_sticker_keywords(sticker; optional: keywords)` — Change the search keywords assigned to a regular or custom emoji sticker. *(users, bots)*
+- `set_sticker_mask_position(sticker; optional: mask_position)` — Change the mask position of a mask sticker. *(users, bots)*
+- `set_sticker_position_in_set(sticker, position)` — Move a sticker in a sticker set you created to a specific position. *(users, bots)*
+- `set_sticker_set_thumbnail(set_short_name; optional: thumbnail, user_id, sticker_format)` — Set the thumbnail of a regular or mask sticker set you created. *(users, bots)*
+- `set_sticker_set_title(set_short_name, title)` — Change the title of a sticker set you created. *(users, bots)*
+- `upload_sticker_file(sticker; optional: user_id, sticker_format)` — Upload a file with a sticker, without sending it, for later use in `Client.create_sticker_set`, `Client.add_sticker_to_set` or `Client.replace_sticker_in_set`. *(users, bots)*
 
 ### users (30)
 
@@ -1041,6 +1079,13 @@ Total public Client methods: 407.
 - `send_ton_wallet_transfer(regular_transfer_data; optional: gasless_transfer_data, user_id)` — Send cryptocurrency from the TON wallet of the current user. *(users)*
 - `set_ton_connect_session_wallet_client_id(session_id, wallet_client_id)` — Set the key of the application of the current user for a pending TON Connect session. *(users)*
 
+### widgets (5)
+
+- `answer_widget_query(widget_query_id; optional: data)` — Answer a query from a widget, within 15 seconds. *(bots)*
+- `edit_message_widget_data(optional: chat_id, message_id, inline_message_id, public_data, chat_data)` — Edit the data of a widget in a message sent by the bot, or via the bot for inline messages. *(bots)*
+- `edit_shared_widget_data(widget_id, public_data; optional: cache_time)` — Edit the public data of a shared widget created by the bot, at most once per second. *(bots)*
+- `send_shared_widget(chat_id, widget_id; optional: chat_data, caption, parse_mode, caption_entities, show_caption_above_media, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, reply_to_chat_id, quote_text, quote_entities, schedule_date, protect_content, … +3)` — Send again a shared widget created by the bot. *(bots)*
+- `send_widget(chat_id, html; optional: width, height, public_data, chat_data, allow_queries, is_shared, caption, parse_mode, caption_entities, show_caption_above_media, disable_notification, message_thread_id, business_connection_id, reply_to_message_id, … +8)` — Send a message with an HTML widget. *(bots)*
 
 ## Appendix B: decorators, filters, bound methods, enums, types, errors
 
@@ -1077,6 +1122,7 @@ Total public Client methods: 407.
 | `@app.on_pre_checkout_query(filters=None, group=0)` | `PreCheckoutQueryHandler` | `pyrogram/methods/decorators/on_pre_checkout_query.py` |
 | `@app.on_purchased_paid_media(filters=None, group=0)` | `PurchasedPaidMediaHandler` | `pyrogram/methods/decorators/on_purchased_paid_media.py` |
 | `@app.on_raw_update(filters=None, group=0)` | `RawUpdateHandler` | `pyrogram/methods/decorators/on_raw_update.py` |
+| `@app.on_shared_widget_query(filters=None, group=0)` | `SharedWidgetQueryHandler` | `pyrogram/methods/decorators/on_shared_widget_query.py` |
 | `@app.on_shipping_query(filters=None, group=0)` | `ShippingQueryHandler` | `pyrogram/methods/decorators/on_shipping_query.py` |
 | `@app.on_story(filters=None, group=0)` | `StoryHandler` | `pyrogram/methods/decorators/on_story.py` |
 | `@app.on_ton_connect_pending_disconnect(filters=None, group=0)` | `TonConnectPendingDisconnectHandler` | `pyrogram/methods/decorators/on_ton_connect_pending_disconnect.py` |
@@ -1085,6 +1131,7 @@ Total public Client methods: 407.
 | `@app.on_ton_wallet_state(filters=None, group=0)` | `TonWalletStateHandler` | `pyrogram/methods/decorators/on_ton_wallet_state.py` |
 | `@app.on_user_status(filters=None, group=0)` | `UserStatusHandler` | `pyrogram/methods/decorators/on_user_status.py` |
 | `@app.on_user_subscription_updated(filters=None, group=0)` | `UserSubscriptionUpdatedHandler` | `pyrogram/methods/decorators/on_user_subscription_updated.py` |
+| `@app.on_widget_query(filters=None, group=0)` | `WidgetQueryHandler` | `pyrogram/methods/decorators/on_widget_query.py` |
 
 Handler classes: `BotBusinessConnectHandler`, `BotBusinessMessageHandler`, `BusinessConnectedBotHandler`, `CallbackQueryHandler`, `ChatJoinRequestHandler`, `ChatJoinResultHandler`, `ChatMemberUpdatedHandler`, `ChosenInlineResultHandler`, `ConversationHandler`, `DeletedBotBusinessMessagesHandler`, `DeletedEphemeralMessagesHandler`, `DeletedMessagesHandler`, `DisconnectHandler`, `EditedBotBusinessMessageHandler`, `EditedEphemeralMessageHandler`, `EditedMessageHandler`, `EphemeralMessageHandler`, `ErrorHandler`, `GuestQueryHandler`, `InlineQueryHandler`, `ManagedBotUpdatedHandler`, `MessageDraftStoppedHandler`, `MessageHandler`, `MessageReactionCountUpdatedHandler`, `MessageReactionUpdatedHandler`, `PendingMessageHandler`, `PollHandler`, `PreCheckoutQueryHandler`, `PurchasedPaidMediaHandler`, `RawUpdateHandler`, `ShippingQueryHandler`, `StoryHandler`, `TonConnectPendingDisconnectHandler`, `TonConnectSessionHandler`, `TonWalletGaslessTransfersInfoHandler`, `TonWalletStateHandler`, `UserStatusHandler`, `UserSubscriptionUpdatedHandler`
 
@@ -1191,10 +1238,11 @@ Aliases: `Message.reply` = `reply_text`, `Message.edit` = `edit_text`, `Story.re
 - `enums.GiftAttributeType`: MODEL, SYMBOL, BACKDROP, ORIGINAL_DETAILS
 - `enums.GiftForResaleOrder`: PRICE, CHANGE_DATE, NUMBER
 - `enums.ListenerTypes`: MESSAGE, CALLBACK_QUERY
+- `enums.MaskPoint`: FOREHEAD, EYES, MOUTH, CHIN
 - `enums.MessageEntityType`: MENTION, HASHTAG, CASHTAG, BOT_COMMAND, URL, EMAIL, PHONE_NUMBER, BOLD, ITALIC, UNDERLINE, STRIKETHROUGH, SPOILER, CODE, PRE, BLOCKQUOTE, EXPANDABLE_BLOCKQUOTE, TEXT_LINK, TEXT_MENTION, BANK_CARD, CUSTOM_EMOJI, UNKNOWN, FORMATTED_DATE, TON_ADDRESS, DIFF_INSERT, DIFF_REPLACE, DIFF_DELETE
-- `enums.MessageMediaType`: AUDIO, DOCUMENT, PHOTO, STICKER, VIDEO, ANIMATION, VOICE, VIDEO_NOTE, CONTACT, LOCATION, VENUE, POLL, WEB_PAGE_PREVIEW, DICE, GAME, GIVEAWAY, GIVEAWAY_RESULT, STORY, INVOICE, PAID_MEDIA, TODO
+- `enums.MessageMediaType`: AUDIO, DOCUMENT, PHOTO, STICKER, VIDEO, ANIMATION, VOICE, VIDEO_NOTE, CONTACT, LOCATION, VENUE, POLL, WEB_PAGE_PREVIEW, DICE, GAME, GIVEAWAY, GIVEAWAY_RESULT, STORY, INVOICE, PAID_MEDIA, TODO, WIDGET
 - `enums.MessageOriginType`: CHANNEL, CHAT, HIDDEN_USER, IMPORT, USER
-- `enums.MessageServiceType`: NEW_CHAT_MEMBERS, LEFT_CHAT_MEMBERS, NEW_CHAT_TITLE, NEW_CHAT_PHOTO, DELETE_CHAT_PHOTO, GROUP_CHAT_CREATED, CHANNEL_CHAT_CREATED, MIGRATE_TO_CHAT_ID, MIGRATE_FROM_CHAT_ID, PINNED_MESSAGE, GAME_HIGH_SCORE, CHAT_SHARED, FORUM_TOPIC_CREATED, FORUM_TOPIC_CLOSED, FORUM_TOPIC_REOPENED, FORUM_TOPIC_EDITED, GENERAL_TOPIC_HIDDEN, GENERAL_TOPIC_UNHIDDEN, VIDEO_CHAT_STARTED, VIDEO_CHAT_ENDED, VIDEO_CHAT_SCHEDULED, VIDEO_CHAT_MEMBERS_INVITED, WEB_APP_DATA, GIFTED_PREMIUM, GIVEAWAY_LAUNCHED, GIVEAWAY_RESULT, BOOST_APPLY, SUCCESSFUL_PAYMENT, PAYMENT_REFUNDED, BOT_ALLOWED, CHAT_THEME_UPDATED, CHAT_WALLPAPER_UPDATED, CONTACT_REGISTERED, GIFT_CODE, GIFT, SCREENSHOT_TAKEN, PAID_MESSAGE_PRICE_CHANGED, TODO_TASKS_ADDED, TODO_TASKS_COMPLETION, POLL_OPTION_ADDED, … +10
+- `enums.MessageServiceType`: NEW_CHAT_MEMBERS, LEFT_CHAT_MEMBERS, NEW_CHAT_TITLE, NEW_CHAT_PHOTO, DELETE_CHAT_PHOTO, GROUP_CHAT_CREATED, CHANNEL_CHAT_CREATED, MIGRATE_TO_CHAT_ID, MIGRATE_FROM_CHAT_ID, PINNED_MESSAGE, GAME_HIGH_SCORE, CHAT_SHARED, FORUM_TOPIC_CREATED, FORUM_TOPIC_CLOSED, FORUM_TOPIC_REOPENED, FORUM_TOPIC_EDITED, GENERAL_TOPIC_HIDDEN, GENERAL_TOPIC_UNHIDDEN, VIDEO_CHAT_STARTED, VIDEO_CHAT_ENDED, VIDEO_CHAT_SCHEDULED, VIDEO_CHAT_MEMBERS_INVITED, WEB_APP_DATA, GIFTED_PREMIUM, GIVEAWAY_LAUNCHED, GIVEAWAY_RESULT, BOOST_APPLY, SUCCESSFUL_PAYMENT, PAYMENT_REFUNDED, BOT_ALLOWED, CHAT_THEME_UPDATED, CHAT_WALLPAPER_UPDATED, CONTACT_REGISTERED, GIFT_CODE, GIFT, SCREENSHOT_TAKEN, PAID_MESSAGE_PRICE_CHANGED, TODO_TASKS_ADDED, TODO_TASKS_COMPLETION, POLL_OPTION_ADDED, … +11
 - `enums.MessagesFilter`: EMPTY, PHOTO, VIDEO, PHOTO_VIDEO, DOCUMENT, URL, ANIMATION, VOICE_NOTE, VIDEO_NOTE, AUDIO_VIDEO_NOTE, AUDIO, CHAT_PHOTO, PHONE_CALL, MENTION, LOCATION, CONTACT, PINNED, POLL
 - `enums.NextCodeType`: CALL, FLASH_CALL, MISSED_CALL, SMS, FRAGMENT_SMS
 - `enums.PageBlockHorizontalAlignment`: LEFT, CENTER, RIGHT
@@ -1206,6 +1254,7 @@ Aliases: `Message.reply` = `reply_text`, `Message.edit` = `edit_text`, `Story.re
 - `enums.ReplyColor`: RED, ORANGE, VIOLET, GREEN, CYAN, BLUE, PINK, RED_DARK_RED, ORANGE_DARK_ORANGE, VIOLET_DARK_VIOLET, GREEN_DARK_GREEN, CYAN_DARK_CYAN, BLUE_DARK_BLUE, PINK_DARK_PINK, BLUE_WHITE_RED, ORANGE_WHITE_GREEN, GREEN_WHITE_RED, CYAN_WHITE_GREEN, CYAN_YELLOW_PINK, VIOLET_YELLOW_ORANGE, BLUE_WHITE_ORANGE, DYNAMIC
 - `enums.ReportResultType`: REPORTED, OPTION_REQUIRED, TEXT_REQUIRED
 - `enums.SentCodeType`: APP, CALL, FLASH_CALL, MISSED_CALL, SMS, FRAGMENT_SMS, EMAIL_CODE, FIREBASE_SMS, SMS_WORD, SMS_PHRASE, SETUP_EMAIL_REQUIRED
+- `enums.StickerFormat`: STATIC, ANIMATED, VIDEO
 - `enums.StoriesPrivacyRules`: PUBLIC, CLOSE_FRIENDS, CONTACTS, PRIVATE, NO_CONTACTS
 - `enums.StoryPrivacy`: PUBLIC, CLOSE_FRIENDS, CONTACTS, PRIVATE, NO_CONTACTS
 - `enums.TonConnectSessionState`: PENDING, READY, CLOSING, CLOSED
@@ -1215,14 +1264,15 @@ Aliases: `Message.reply` = `reply_text`, `Message.edit` = `edit_text`, `Story.re
 ### Types (`pyrogram.types`) by category
 
 - **authorization** (7): `ActiveSession`, `ActiveSessions`, `LoginToken`, `SentCode`, `TermsOfService`, `OauthLinkInfo`, `FirebasePnvIntent`
-- **bots_and_keyboards** (47): `BotAllowed`, `BotApp`, `BotBusinessConnection`, `CallbackGame`, `CallbackQuery`, `CollectibleItemInfo`, `ForceReply`, `GameHighScore`, `InlineKeyboardButton`, `InlineKeyboardButtonBuy`, `InlineKeyboardMarkup`, `KeyboardButton`, `ReplyKeyboardMarkup`, `ReplyKeyboardRemove`, `RequestPeerTypeChannel`, `RequestPeerTypeChat`, `RequestPeerTypeUser`, `RequestedChats`, `RequestedChat`, `RequestedUser`, `LoginUrl`, `BotCommand`, `BotCommandScope`, `BotCommandScopeAllChatAdministrators`, `BotCommandScopeAllGroupChats`, `BotCommandScopeAllPrivateChats`, `BotCommandScopeChat`, `BotCommandScopeChatAdministrators`, `BotCommandScopeChatMember`, `BotCommandScopeDefault`, `BotInfo`, `WebAppInfo`, `MenuButton`, `MenuButtonCommands`, `MenuButtonWebApp`, `MenuButtonDefault`, `SentWebAppMessage`, `KeyboardButtonPollType`, `RequestPeerTypeManagedBot`, `BotAccessSettings`, `GuestQuery`, `ManagedBotUpdated`, `ManagedBotCreated`, `LoginUrlInfo`, `LoginUrlInfoOpen`, `LoginUrlInfoRequestConfirmation`, `UserSubscriptionUpdated`
-- **business** (5): `PreCheckoutQuery`, `ShippingAddress`, `ShippingOption`, `ShippingQuery`, `BusinessConnectedBot`
+- **bots_and_keyboards** (49): `BotAllowed`, `BotApp`, `BotBusinessConnection`, `BusinessBotRights`, `CallbackGame`, `CallbackQuery`, `CollectibleItemInfo`, `ForceReply`, `GameHighScore`, `InlineKeyboardButton`, `InlineKeyboardButtonBuy`, `InlineKeyboardMarkup`, `KeyboardButton`, `ReplyKeyboardMarkup`, `ReplyKeyboardRemove`, `RequestPeerTypeChannel`, `RequestPeerTypeChat`, `RequestPeerTypeUser`, `RequestedChats`, `RequestedChat`, `RequestedUser`, `LoginUrl`, `BotCommand`, `BotCommandScope`, `BotCommandScopeAllChatAdministrators`, `BotCommandScopeAllGroupChats`, `BotCommandScopeAllPrivateChats`, `BotCommandScopeChat`, `BotCommandScopeChatAdministrators`, `BotCommandScopeChatMember`, `BotCommandScopeDefault`, `BotInfo`, `WebAppInfo`, `MenuButton`, `MenuButtonCommands`, `MenuButtonWebApp`, `MenuButtonDefault`, `SentWebAppMessage`, `KeyboardButtonPollType`, `RequestPeerTypeManagedBot`, `BotAccessSettings`, `GuestQuery`, `ManagedBotUpdated`, `ManagedBotCreated`, `LoginUrlInfo`, `LoginUrlInfoOpen`, `LoginUrlInfoRequestConfirmation`, `UserSubscriptionUpdated`, `PreparedInlineMessage`
+- **business** (6): `AcceptedGiftTypes`, `PreCheckoutQuery`, `ShippingAddress`, `ShippingOption`, `ShippingQuery`, `BusinessConnectedBot`
 - **inline_mode** (20): `InlineQuery`, `InlineQueryResult`, `InlineQueryResultArticle`, `InlineQueryResultPhoto`, `InlineQueryResultAnimation`, `InlineQueryResultAudio`, `InlineQueryResultVideo`, `ChosenInlineResult`, `InlineQueryResultContact`, `InlineQueryResultDocument`, `InlineQueryResultVoice`, `InlineQueryResultLocation`, `InlineQueryResultVenue`, `InlineQueryResultCachedPhoto`, `InlineQueryResultCachedAnimation`, `InlineQueryResultCachedSticker`, `InlineQueryResultCachedDocument`, `InlineQueryResultCachedVideo`, `InlineQueryResultCachedVoice`, `InlineQueryResultCachedAudio`
 - **input_media** (9): `InputMedia`, `InputMediaAnimation`, `InputMediaAudio`, `InputMediaDocument`, `InputMediaPhoto`, `InputMediaVideo`, `InputPhoneContact`, `InputMediaArea`, `InputMediaAreaChannelPost`
 - **input_message_content** (11): `InputMessageContent`, `InputReplyToMessage`, `InputReplyToMonoforum`, `InputReplyToStory`, `InputTextMessageContent`, `InputLocationMessageContent`, `InputVenueMessageContent`, `InputContactMessageContent`, `InputInvoiceMessageContent`, `InputTodoTask`, `InputRichMessageContent`
-- **messages_and_media** (84): `AlternativeVideo`, `Animation`, `Audio`, `AvailableEffect`, `ChatTheme`, `ChatWallpaper`, `Contact`, `ContactRegistered`, `Document`, `ExternalReplyInfo`, `Game`, `Giveaway`, `GiveawayLaunched`, `GiveawayResult`, `Location`, `MediaArea`, `MediaAreaChannelPost`, `MediaAreaCoordinates`, `Message`, `MessageEntity`, `MessageOrigin`, `MessageOriginChannel`, `MessageOriginChat`, `MessageOriginHiddenUser`, `MessageOriginImport`, `MessageOriginUser`, `Photo`, `Thumbnail`, `StrippedThumbnail`, `Poll`, `PollOption`, `Sticker`, `StickerSet`, `Venue`, `Video`, `VideoNote`, `Voice`, `WebPage`, `WebPageEmpty`, `WebPagePreview`, `Dice`, `Reaction`, `WebAppData`, `MessageReactions`, `MessageReactionUpdated`, `MessageReactionCountUpdated`, `MessageReactor`, `MessageStory`, `ReadParticipant`, `ScreenshotTaken`, `Story`, `StoryDeleted`, `StorySkipped`, `StoryViews`, `StoryForwardHeader`, `StoriesPrivacyRules`, `ExportedStoryLink`, `Wallpaper`, `WallpaperSettings`, `TranscribedAudio`, `TranslatedText`, `TextQuote`, `TodoList`, `TodoTask`, `TodoTasksAdded`, `TodoTasksCompleted`, `TodoTasksIncompleted`, `StakeDiceState`, `FormattedText`, `TextCompositionStyle`, `TextCompositionStyleExample`, `FixedText`, `StatisticalGraph`, `StatisticalGraphData`, `StatisticalGraphAsync`, `StatisticalGraphError`, `PollVoteStatistics`, `PendingMessage`, `MessageDraftStopped`, `DraftMessage`, `EphemeralMessage`, `WelcomeMessage`, `ReportOption`, `ReportResult`
+- **messages_and_media** (87): `AlternativeVideo`, `Animation`, `Audio`, `AvailableEffect`, `ChatTheme`, `ChatWallpaper`, `Contact`, `ContactRegistered`, `Document`, `ExternalReplyInfo`, `Game`, `Giveaway`, `GiveawayLaunched`, `GiveawayResult`, `Location`, `MediaArea`, `MediaAreaChannelPost`, `MediaAreaCoordinates`, `Message`, `MessageEntity`, `MessageOrigin`, `MessageOriginChannel`, `MessageOriginChat`, `MessageOriginHiddenUser`, `MessageOriginImport`, `MessageOriginUser`, `Photo`, `Thumbnail`, `StrippedThumbnail`, `Poll`, `PollOption`, `Sticker`, `StickerSet`, `MaskPosition`, `Venue`, `Video`, `VideoNote`, `Voice`, `WebPage`, `WebPageEmpty`, `WebPagePreview`, `Widget`, `Dice`, `Reaction`, `WebAppData`, `MessageReactions`, `MessageReactionUpdated`, `MessageReactionCountUpdated`, `MessageReactor`, `MessageStory`, `ReadParticipant`, `ScreenshotTaken`, `PaidMessagesWaived`, `Story`, `StoryDeleted`, `StorySkipped`, `StoryViews`, `StoryForwardHeader`, `StoriesPrivacyRules`, `ExportedStoryLink`, `Wallpaper`, `WallpaperSettings`, `TranscribedAudio`, `TranslatedText`, `TextQuote`, `TodoList`, `TodoTask`, `TodoTasksAdded`, `TodoTasksCompleted`, `TodoTasksIncompleted`, `StakeDiceState`, `FormattedText`, `TextCompositionStyle`, `TextCompositionStyleExample`, `FixedText`, `StatisticalGraph`, `StatisticalGraphData`, `StatisticalGraphAsync`, `StatisticalGraphError`, `PollVoteStatistics`, `PendingMessage`, `MessageDraftStopped`, `DraftMessage`, `EphemeralMessage`, `WelcomeMessage`, `ReportOption`, `ReportResult`
 - **payments** (20): `ExtendedMediaPreview`, `CheckedGiftCode`, `Gift`, `GiftAttribute`, `GiftCode`, `GiftedPremium`, `InputStarsTransaction`, `Invoice`, `LabeledPrice`, `PaidMedia`, `PaidMessagePriceChanged`, `PaymentForm`, `PaymentInfo`, `PaymentRefunded`, `PurchasedPaidMedia`, `StarsStatus`, `StarsTransaction`, `SuccessfulPayment`, `CraftGiftResult`, `CurrencyExchangeRate`
 - **pyromod** (2): `Identifier`, `Listener`
 - **rich_messages** (107): `RichMessage`, `InlineButton`, `RichText`, `RichTextPlain`, `RichTextBold`, `RichTextItalic`, `RichTextUnderline`, `RichTextStrikethrough`, `RichTextSpoiler`, `RichTextSubscript`, `RichTextSuperscript`, `RichTextMarked`, `RichTextDateTime`, `RichTextMention`, `RichTextHashtag`, `RichTextCashtag`, `RichTextBankCardNumber`, `RichTextTonAddress`, `RichTextBotCommand`, `RichTextFixed`, `RichTextMentionName`, `RichTextUrl`, `RichTextEmailAddress`, `RichTextPhoneNumber`, `RichTextCustomEmoji`, `RichTextIcon`, `RichTextMathematicalExpression`, `RichTextButton`, `RichTextDiff`, `RichTextReference`, `RichTextReferenceLink`, `RichTextAnchor`, `RichTextAnchorLink`, `RichTexts`, `PageBlock`, `PageBlockTitle`, `PageBlockSubtitle`, `PageBlockAuthorDate`, `PageBlockHeader`, `PageBlockSubheader`, `PageBlockSectionHeading`, `PageBlockKicker`, `PageBlockParagraph`, `PageBlockPreformatted`, `PageBlockFooter`, `PageBlockThinking`, `PageBlockDivider`, `PageBlockMathematicalExpression`, `PageBlockAnchor`, `PageBlockList`, `PageBlockBlockQuote`, `PageBlockExpandableBlockQuote`, `PageBlockPullQuote`, `PageBlockAnimation`, `PageBlockAudio`, `PageBlockDocument`, `PageBlockPhoto`, `PageBlockVideo`, `PageBlockVoiceNote`, `PageBlockCover`, `PageBlockEmbedded`, `PageBlockEmbeddedPost`, `PageBlockCollage`, `PageBlockSlideshow`, `PageBlockChatLink`, `PageBlockTable`, `PageBlockDetails`, `PageBlockRelatedArticles`, `PageBlockMap`, `PageBlockButtonRow`, `PageBlockUnsupported`, `PageBlockCaption`, `PageBlockListItem`, `PageBlockTableCell`, `PageBlockRelatedArticle`, `InputRichMessage`, `RichMessageSource`, `RichMessageSourceBlocks`, `RichMessageSourceMarkdown`, `RichMessageSourceHtml`, `InputRichMessageMedia`, `InputPageBlock`, `InputPageBlockSectionHeading`, `InputPageBlockParagraph`, `InputPageBlockPreformatted`, `InputPageBlockFooter`, `InputPageBlockThinking`, `InputPageBlockDivider`, `InputPageBlockMathematicalExpression`, `InputPageBlockAnchor`, `InputPageBlockList`, `InputPageBlockListItem`, `InputPageBlockBlockQuote`, `InputPageBlockExpandableBlockQuote`, `InputPageBlockPullQuote`, `InputPageBlockAnimation`, `InputPageBlockAudio`, `InputPageBlockDocument`, `InputPageBlockPhoto`, `InputPageBlockVideo`, `InputPageBlockVoiceNote`, `InputPageBlockCollage`, `InputPageBlockSlideshow`, `InputPageBlockTable`, `InputPageBlockDetails`, `InputPageBlockMap`, `InputPageBlockButtonRow`
-- **user_and_chats** (56): `Birthday`, `BotVerification`, `BusinessInfo`, `BusinessMessage`, `BusinessRecipients`, `BusinessWeeklyOpen`, `BusinessWorkingHours`, `Chat`, `ChatMember`, `ChatPermissions`, `ChatPhoto`, `ChatPreview`, `Dialog`, `Folder`, `User`, `Username`, `Restriction`, `ChatEvent`, `ChatEventFilter`, `ChatInviteLink`, `InviteLinkImporter`, `ChatAdminWithInviteLinks`, `ChatColor`, `ForumTopic`, `ForumTopicCreated`, `ForumTopicClosed`, `ForumTopicDeleted`, `ForumTopicReopened`, `ForumTopicEdited`, `GeneralTopicHidden`, `GeneralTopicUnhidden`, `PeerChannel`, `PeerUser`, `VideoChatStarted`, `VideoChatEnded`, `VideoChatMembersInvited`, `ChatMemberUpdated`, `VideoChatScheduled`, `ChatJoinRequest`, `ChatJoinedByRequest`, `ChatPrivileges`, `ChatJoiner`, `EmojiStatus`, `ExportedFolderLink`, `GroupCallMember`, `ChatReactions`, `ChatJoinResult`, `CommunityChat`, `CommunityChatRequest`, `CommunityMemberChats`, `WebDomainException`, `WebBrowserSettings`, `ChatOwnerLeft`, `ChatOwnerChanged`, `ChatHasProtectedContentToggled`, `ChatHasProtectedContentDisableRequested`
-- **wallet** (27): `WebDocument`, `TonNftAttribute`, `TonNft`, `TonWalletState`, `TonWalletTransaction`, `TonWalletGaslessTransfersInfo`, `WalletBotBalance`, `UserTonWalletAddress`, `TonWalletTransferResult`, `TonWalletOwnershipProof`, `TonWalletOwnershipProofChallenge`, `TonWalletBackupHolderDc`, `TonWalletSecretPhraseParts`, `TonConnectManifest`, `TonConnectSession`, `TonConnectRequest`, `TonConnectRequests`, `TonConnectChallenge`, `OnRampProvider`, `OnRampPaymentMethod`, `OnRampPaymentAvailability`, `OnRampPaymentLimits`, `OnRampPaymentQuote`, `OnRampPaymentSession`, `TonCenterStreamingApiUrl`, `TonWalletTransfer`, `TonConnectPendingDisconnect`
+- **user_and_chats** (65): `Birthday`, `BotVerification`, `BusinessInfo`, `BusinessMessage`, `BusinessRecipients`, `BusinessWeeklyOpen`, `BusinessWorkingHours`, `Chat`, `ChatShareTheme`, `ChatShareThemeBackdrop`, `ChatShareThemeEmoji`, `ChatShareThemeUniqueGift`, `ChatMember`, `ChatPermissions`, `ChatPhoto`, `ChatPreview`, `Dialog`, `Folder`, `User`, `Username`, `Restriction`, `ChatEvent`, `ChatEventFilter`, `ChatInviteLink`, `InviteLinkImporter`, `ChatAdminWithInviteLinks`, `ChatColor`, `ForumTopic`, `ForumTopicCreated`, `ForumTopicClosed`, `ForumTopicDeleted`, `ForumTopicReopened`, `ForumTopicEdited`, `GeneralTopicHidden`, `GeneralTopicUnhidden`, `PeerChannel`, `PeerUser`, `VideoChatStarted`, `VideoChatEnded`, `VideoChatMembersInvited`, `ChatMemberUpdated`, `VideoChatScheduled`, `ChatJoinRequest`, `ChatJoinedByRequest`, `ChatPrivileges`, `ChatJoiner`, `EmojiStatus`, `ExportedFolderLink`, `GroupCallMember`, `ChatReactions`, `ChatJoinResult`, `CommunityChat`, `CommunityChatRequest`, `CommunityMemberChats`, `WebDomainException`, `WebBrowserSettings`, `ChatOwnerLeft`, `ChatOwnerChanged`, `ChatHasProtectedContentToggled`, `ChatHasProtectedContentDisableRequested`, `ChatBoost`, `ChatBoostSource`, `ChatBoostSourcePremium`, `ChatBoostSourceGiftCode`, `ChatBoostSourceGiveaway`
+- **wallet** (29): `WebDocument`, `TonNftAttribute`, `TonNft`, `TonWalletCard`, `TonWalletCardSticker`, `TonWalletState`, `TonWalletTransaction`, `TonWalletGaslessTransfersInfo`, `WalletBotBalance`, `UserTonWalletAddress`, `TonWalletTransferResult`, `TonWalletOwnershipProof`, `TonWalletOwnershipProofChallenge`, `TonWalletBackupHolderDc`, `TonWalletSecretPhraseParts`, `TonConnectManifest`, `TonConnectSession`, `TonConnectRequest`, `TonConnectRequests`, `TonConnectChallenge`, `OnRampProvider`, `OnRampPaymentMethod`, `OnRampPaymentAvailability`, `OnRampPaymentLimits`, `OnRampPaymentQuote`, `OnRampPaymentSession`, `TonCenterStreamingApiUrl`, `TonWalletTransfer`, `TonConnectPendingDisconnect`
+- **widgets** (7): `SharedWidgetQuery`, `WidgetQuery`, `WidgetQueryType`, `WidgetQueryTypeData`, `WidgetQueryTypeSentTransaction`, `WidgetQueryTypeSignData`, `WidgetQueryWallet`

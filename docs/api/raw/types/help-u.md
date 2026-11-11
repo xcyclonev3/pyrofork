@@ -25,7 +25,7 @@ Constructor of [`UserInfo`](../base/help-u.md#userinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1EB3758`
 
 ### Parameters
@@ -64,7 +64,7 @@ Constructor of [`UserInfo`](../base/help-u.md#userinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F3AE2EED`
 
 ### Parameters

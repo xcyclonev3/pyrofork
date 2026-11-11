@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-    <img alt="Telegram API Layer 230" src="https://img.shields.io/badge/Telegram%20API-Layer%20230-26A5E4?logo=telegram&logoColor=white">
+    <img alt="Telegram API Layer 233" src="https://img.shields.io/badge/Telegram%20API-Layer%20233-26A5E4?logo=telegram&logoColor=white">
     <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
     <a href="COPYING.lesser"><img alt="License: LGPL-3.0-or-later" src="https://img.shields.io/badge/License-LGPL--3.0--or--later-blue"></a>
 </p>
@@ -15,7 +15,7 @@
     •
     <a href="#quick-start">Quick start</a>
     •
-    <a href="#whats-new-in-layer-230">What's new</a>
+    <a href="#whats-new-in-layer-233">What's new</a>
     •
     <a href="https://xcyclonev3.github.io/pyrofork/">Documentation</a>
     •
@@ -39,7 +39,7 @@ app.run()
 **Pyrogram** lets you use the whole Telegram API from Python, either through a user account (a custom client) or as a
 bot (an alternative to the Bot API).
 
-This repository keeps Pyrogram up to date with **Telegram API Layer 230**: its schema is identical to the one of the
+This repository keeps Pyrogram up to date with **Telegram API Layer 233**: its schema is identical to the one of the
 official apps, and every function the new layers added is available as a high-level method.
 
 ## Features
@@ -50,36 +50,43 @@ official apps, and every function the new layers added is available as a high-le
 - **Fast**: boosted by [TgCrypto](https://github.com/pyrogram/tgcrypto), an optional cryptography library written in C.
 - **Type-hinted**: methods and types are all type-hinted, enabling excellent editor support.
 - **Async**: fully asynchronous, and also usable synchronously if you prefer.
-- **Powerful**: full access to the Telegram API, down to every raw function of Layer 230.
+- **Powerful**: full access to the Telegram API, down to every raw function of Layer 233.
 
-## What's new in Layer 230
+## What's new in Layer 233
 
-Compared to release 2.3.69 (Layer 220), this version adds 139 methods, 177 types and 14 update handlers:
+Compared to release 2.3.70 (Layer 230), this version adds 42 methods, 24 types and 2 update handlers, and covers the
+methods of Bot API 10.4:
 
 | Area | Highlights |
 |---|---|
-| Communities | `create_community`, `get_joined_communities`, `add_chat_to_community`, join requests and bans |
-| Ephemeral and welcome messages | `send_ephemeral_message`, shown to one member only; `add_chat_welcome_message` for newcomers |
-| Polls | descriptions, media, revoting, options added by users, shuffled options, hidden results, several correct answers, `get_poll_vote_statistics` |
-| Rich messages | `send_rich_message` with page blocks, HTML or Markdown; drafts and translations |
-| AI | `compose_text_with_ai`, `fix_text_with_ai`, `summarize_message`, text composition styles |
-| Bots | `create_bot` for managed bots, `answer_guest_query`, secondary usernames, prepared and styled keyboard buttons |
-| Groups | `set_chat_member_tag`, guard bots for join requests, new administrator rights and member permissions |
-| Gifts and games | `craft_gift`, resale filters, `get_currency_exchange_rates`, `send_stake_dice` |
-| Media | live photos (`Photo.live_video`), music in stories, `listen_to_audio` |
-| TON wallet | `get_ton_wallet_state`, transactions, NFTs, transfers, backups and TON Connect |
-| Text | formatted dates (`<tg-time>` and `![...](tg://time?...)`) and TON addresses |
+| Widgets | `send_widget`, `send_shared_widget`, `answer_widget_query`, `edit_message_widget_data`, `edit_shared_widget_data`; `Message.widget`; `on_widget_query` and `on_shared_widget_query` |
+| Stickers | `upload_sticker_file`, `replace_sticker_in_set`, `set_sticker_position_in_set`, emoji, keywords and mask positions of stickers, titles and thumbnails of sets, `delete_sticker_set`, `set_chat_sticker_set`, `get_forum_topic_icon_stickers` |
+| Business accounts | `read_business_message`, the name, username, bio, profile photo and gift settings of the account, `delete_business_account_gift`; `BotBusinessConnection.rights` |
+| Bots | `verify_user`, `verify_chat` and their removal, `set_user_emoji_status`, `save_prepared_inline_message`, `get_user_chat_boosts`, `gift_premium_subscription`, `edit_user_star_subscription` |
+| Messages | `edit_message_live_location`, `stop_message_live_location`, `edit_message_checklist`, `approve_suggested_post`, `decline_suggested_post`; live locations are read |
+| Chats | share themes (`get_chat_share_theme_backdrops`, `Chat.share_theme`) and TON wallet cards (`Chat.ton_wallet_card`) |
+| Copies | rich messages are copied with their buttons and reply markup; link previews keep their address and size; dice, checklists and stories can be copied |
 
-### Upgrading from 2.3.69
+### Upgrading from 2.3.70
 
 No public method, parameter, attribute or enum was removed or renamed. A few behaviours changed:
 
-- `join_chat()` can raise `errors.GuardBotApprovalRequired` for groups protected by a guard bot.
-- `GiftedPremium.month_count` holds months again; the new `day_count` holds the exact duration.
-- `ChatPermissions()`, a complete restriction, also prevents reactions and tag changes, as in the official apps.
-- `send_poll()` ignores the quiz-only arguments for regular polls.
-- Raw API: objects that fill only some of the fields sharing one flag are rejected when written, instead of being sent
-  corrupted.
+- `copy_message()` keeps the reply markup of the original message unless `reply_markup` is given (None removes
+  it), as `Message.copy()` does. Rich messages are sent again with their blocks instead of being forwarded without
+  their author, so that their buttons and reply markup are copied.
+- Copies of a message the account didn't send keep only its links, copy buttons and user profiles, and its login
+  buttons as links: callbacks, web apps, inline queries, games and payments, which would act on behalf of the copying
+  bot, are disabled, as TDLib copies them. A bot copying its own messages keeps all their buttons.
+- `send_web_page()` lets Telegram choose the size of the preview unless `large_media` is given (it forced small
+  previews before), and sends the text without the preview if Telegram can't make it.
+- `get_dialogs()` leaves out dialogs whose chat Telegram doesn't send, and gives `top_message=None` when the top
+  message can't be read, instead of failing.
+- Parsers no longer raise `KeyError` for users or chats missing from what Telegram sent: they are known by id only
+  (e.g. a `User` with only its `id`), so that bound methods and filters still work with them.
+- Vectors of objects are always read as objects: answers that came back as lists of ints (e.g. a lone
+  `dialogFilterDefault`) are objects now.
+- Queries through a business connection go to the data center of the connection, as in TDLib, and files sent
+  through it are first uploaded with `messages.uploadMedia`; `invoke()` takes `business_connection_id`.
 
 ## Installation
 
@@ -142,7 +149,7 @@ async def start(client, message):
 app.run()
 ```
 
-A few of the Layer 230 features:
+A few of the newest features:
 
 ```python
 from pyrogram import Client, enums, types
@@ -154,7 +161,7 @@ async def showcase(chat_id):
     # A quiz with a description and shuffled options
     await app.send_poll(
         chat_id, "Which layer does this Pyrogram speak?",
-        [types.PollOption("220"), types.PollOption("230")],
+        [types.PollOption("230"), types.PollOption("233")],
         type=enums.PollType.QUIZ, correct_option_id=1,
         description="Only one answer is right", shuffle_options=True,
     )
@@ -167,7 +174,7 @@ async def showcase(chat_id):
 
     # A rich message built from HTML
     await app.send_rich_message(
-        chat_id, types.InputRichMessage(types.RichMessageSourceHtml("<h1>Pyrogram</h1><p>Now on Layer 230.</p>"))
+        chat_id, types.InputRichMessage(types.RichMessageSourceHtml("<h1>Pyrogram</h1><p>Now on Layer 233.</p>"))
     )
 ```
 

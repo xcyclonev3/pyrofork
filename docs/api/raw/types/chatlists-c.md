@@ -42,7 +42,7 @@ Constructor of [`ChatlistInvite`](../base/chatlists-c.md#chatlistinvite).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F10ECE2F`
 
 ### Parameters
@@ -94,7 +94,7 @@ Constructor of [`ChatlistInvite`](../base/chatlists-c.md#chatlistinvite).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FA87F659`
 
 ### Parameters
@@ -141,7 +141,7 @@ Constructor of [`ChatlistUpdates`](../base/chatlists-c.md#chatlistupdates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `93BD878D`
 
 ### Parameters

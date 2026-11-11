@@ -38,7 +38,7 @@ Constructor of [`GiveawayInfo`](../base/payments-g.md#giveawayinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4367DAA0`
 
 ### Parameters
@@ -93,7 +93,7 @@ Constructor of [`GiveawayInfo`](../base/payments-g.md#giveawayinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E175E66F`
 
 ### Parameters

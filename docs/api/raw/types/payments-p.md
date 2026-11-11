@@ -68,7 +68,7 @@ Constructor of [`PaymentForm`](../base/payments-p.md#paymentform).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A0058751`
 
 ### Parameters
@@ -147,7 +147,7 @@ Constructor of [`PaymentForm`](../base/payments-p.md#paymentform).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B425CFE1`
 
 ### Parameters
@@ -189,7 +189,7 @@ Constructor of [`PaymentForm`](../base/payments-p.md#paymentform).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7BF6B15C`
 
 ### Parameters
@@ -253,7 +253,7 @@ Constructor of [`PaymentReceipt`](../base/payments-p.md#paymentreceipt).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `70C4FE03`
 
 ### Parameters
@@ -334,7 +334,7 @@ Constructor of [`PaymentReceipt`](../base/payments-p.md#paymentreceipt).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DABBF83A`
 
 ### Parameters
@@ -391,7 +391,7 @@ Constructor of [`PaymentResult`](../base/payments-p.md#paymentresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4E5F810D`
 
 ### Parameters
@@ -421,7 +421,7 @@ Constructor of [`PaymentResult`](../base/payments-p.md#paymentresult).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D8411139`
 
 ### Parameters

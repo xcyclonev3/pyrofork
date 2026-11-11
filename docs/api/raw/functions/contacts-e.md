@@ -17,7 +17,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BA6705F0`
 
 ### Parameters
@@ -46,7 +46,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F8654027`
 
 ### Parameters
@@ -56,3 +56,39 @@ No parameters required.
 ### Returns
 
 [`ExportedContactToken`](../base/root-e.md#exportedcontacttoken)
+
+---
+
+## ExportNoPaidMessagesToken
+
+**Qualified name:** `pyrogram.raw.functions.contacts.ExportNoPaidMessagesToken`  
+**Constructor ID:** `0x83c586ae`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    revoke: Optional[bool] = None,
+    temporary: Optional[bool] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `83C586AE`
+
+### Parameters
+
+- **`revoke`** (`bool`, *optional*)
+  N/A
+
+- **`temporary`** (`bool`, *optional*)
+  N/A
+
+### Returns
+
+[`ExportedNoPaidMessagesToken`](../base/root-e.md#exportednopaidmessagestoken)

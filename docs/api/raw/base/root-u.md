@@ -20,6 +20,8 @@
   - [Constructor](#constructor-6)
 - [UserStatus](#userstatus)
   - [Constructor](#constructor-7)
+- [UserWallet](#userwallet)
+  - [Constructor](#constructor-8)
 
 ## Update
 
@@ -34,7 +36,7 @@ def __init__(): ...
 Telegram API base type.
 
 Constructors:
-    This base type has 170 constructors available.
+    This base type has 176 constructors available.
 
 ---
 
@@ -54,7 +56,7 @@ Constructors:
     This base type has 7 constructors available.
 
 Functions:
-    This object can be returned by 136 functions.
+    This object can be returned by 137 functions.
 
 ---
 
@@ -94,7 +96,7 @@ Constructors:
     This base type has 2 constructors available.
 
 Functions:
-    This object can be returned by 9 functions.
+    This object can be returned by 10 functions.
 
 ---
 
@@ -163,3 +165,20 @@ Telegram API base type.
 
 Constructors:
     This base type has 6 constructors available.
+
+---
+
+## UserWallet
+
+**Qualified name:** `pyrogram.raw.base.UserWallet`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.

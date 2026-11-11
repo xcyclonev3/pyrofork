@@ -15,8 +15,11 @@
 - [`EditFactCheck`](#editfactcheck)
 - [`EditForumTopic`](#editforumtopic)
 - [`EditInlineBotMessage`](#editinlinebotmessage)
+- [`EditInlineBotMessageWidgetData`](#editinlinebotmessagewidgetdata)
 - [`EditMessage`](#editmessage)
+- [`EditMessageWidgetData`](#editmessagewidgetdata)
 - [`EditQuickReplyShortcut`](#editquickreplyshortcut)
+- [`EditWidgetData`](#editwidgetdata)
 - [`ExportChatInvite`](#exportchatinvite)
 
 ## EditChatAbout
@@ -38,7 +41,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DEF60797`
 
 ### Parameters
@@ -75,7 +78,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A85BD1C2`
 
 ### Parameters
@@ -115,7 +118,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F743B857`
 
 ### Parameters
@@ -154,7 +157,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A5866B41`
 
 ### Parameters
@@ -191,7 +194,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A00F32B0`
 
 ### Parameters
@@ -230,7 +233,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `35DDD674`
 
 ### Parameters
@@ -266,7 +269,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `73783FFD`
 
 ### Parameters
@@ -307,7 +310,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BDCA2F75`
 
 ### Parameters
@@ -359,7 +362,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `589EE75`
 
 ### Parameters
@@ -402,7 +405,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CECC1134`
 
 ### Parameters
@@ -456,7 +459,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A423BB51`
 
 ### Parameters
@@ -483,6 +486,46 @@ Telegram API function.
   N/A
 
 - **`rich_message`** ([`InputRichMessage`](../base/root-i.md#inputrichmessage), *optional*)
+  N/A
+
+### Returns
+
+`bool`
+
+---
+
+## EditInlineBotMessageWidgetData
+
+**Qualified name:** `pyrogram.raw.functions.messages.EditInlineBotMessageWidgetData`  
+**Constructor ID:** `0x6396ce2b`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    id: 'raw.base.InputBotInlineMessageID',
+    public_data: Optional[str] = None,
+    chat_data: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `6396CE2B`
+
+### Parameters
+
+- **`id`** ([`InputBotInlineMessageID`](../base/root-i.md#inputbotinlinemessageid))
+  N/A
+
+- **`public_data`** (`str`, *optional*)
+  N/A
+
+- **`chat_data`** (`str`, *optional*)
   N/A
 
 ### Returns
@@ -520,7 +563,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B106E66C`
 
 ### Parameters
@@ -567,6 +610,50 @@ Telegram API function.
 
 ---
 
+## EditMessageWidgetData
+
+**Qualified name:** `pyrogram.raw.functions.messages.EditMessageWidgetData`  
+**Constructor ID:** `0xf624bc1e`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    peer: 'raw.base.InputPeer',
+    id: int,
+    public_data: Optional[str] = None,
+    chat_data: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `F624BC1E`
+
+### Parameters
+
+- **`peer`** ([`InputPeer`](../base/root-i.md#inputpeer))
+  N/A
+
+- **`id`** (`int` `32-bit`)
+  N/A
+
+- **`public_data`** (`str`, *optional*)
+  N/A
+
+- **`chat_data`** (`str`, *optional*)
+  N/A
+
+### Returns
+
+[`Updates`](../base/root-u.md#updates)
+
+---
+
 ## EditQuickReplyShortcut
 
 **Qualified name:** `pyrogram.raw.functions.messages.EditQuickReplyShortcut`  
@@ -586,7 +673,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5C003CEF`
 
 ### Parameters
@@ -595,6 +682,46 @@ Telegram API function.
   N/A
 
 - **`shortcut`** (`str`)
+  N/A
+
+### Returns
+
+`bool`
+
+---
+
+## EditWidgetData
+
+**Qualified name:** `pyrogram.raw.functions.messages.EditWidgetData`  
+**Constructor ID:** `0xeac343c0`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    widget_id: int,
+    public_data: str,
+    cache_time: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `EAC343C0`
+
+### Parameters
+
+- **`widget_id`** (`int` `64-bit`)
+  N/A
+
+- **`public_data`** (`str`)
+  N/A
+
+- **`cache_time`** (`int` `32-bit`, *optional*)
   N/A
 
 ### Returns
@@ -627,7 +754,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A455DE90`
 
 ### Parameters

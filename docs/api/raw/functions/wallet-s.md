@@ -23,7 +23,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D9E5D9E2`
 
 ### Parameters
@@ -43,3 +43,39 @@ Telegram API function.
 ### Returns
 
 [`Updates`](../base/root-u.md#updates)
+
+---
+
+## SetCardStickers
+
+**Qualified name:** `pyrogram.raw.functions.wallet.SetCardStickers`  
+**Constructor ID:** `0x068509ac`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    stickers: List['raw.base.InputWalletCardSticker'],
+    bg_nft_address: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `68509AC`
+
+### Parameters
+
+- **`stickers`** (List of [`InputWalletCardSticker`](../base/root-i.md#inputwalletcardsticker))
+  N/A
+
+- **`bg_nft_address`** (`str`, *optional*)
+  N/A
+
+### Returns
+
+[`wallet.Card`](../base/wallet-c.md#card)

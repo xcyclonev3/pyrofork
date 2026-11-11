@@ -51,6 +51,7 @@
 - [`MessageActionNewCreatorPending`](#messageactionnewcreatorpending)
 - [`MessageActionNoForwardsRequest`](#messageactionnoforwardsrequest)
 - [`MessageActionNoForwardsToggle`](#messageactionnoforwardstoggle)
+- [`MessageActionNoPaidMessagesTokenUsed`](#messageactionnopaidmessagestokenused)
 - [`MessageActionPaidMessagesPrice`](#messageactionpaidmessagesprice)
 - [`MessageActionPaidMessagesRefunded`](#messageactionpaidmessagesrefunded)
 - [`MessageActionPaymentRefunded`](#messageactionpaymentrefunded)
@@ -133,6 +134,7 @@
 - [`MessageMediaVenue`](#messagemediavenue)
 - [`MessageMediaVideoStream`](#messagemediavideostream)
 - [`MessageMediaWebPage`](#messagemediawebpage)
+- [`MessageMediaWidget`](#messagemediawidget)
 - [`MessagePeerReaction`](#messagepeerreaction)
 - [`MessagePeerVote`](#messagepeervote)
 - [`MessagePeerVoteInputOption`](#messagepeervoteinputoption)
@@ -181,7 +183,7 @@ Constructor of [`MaskCoords`](../base/root-m.md#maskcoords).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AED6DBB2`
 
 ### Parameters
@@ -222,7 +224,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `770416AF`
 
 ### Parameters
@@ -263,7 +265,7 @@ Constructor of [`MediaAreaCoordinates`](../base/root-m.md#mediaareacoordinates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CFC9E002`
 
 ### Parameters
@@ -310,7 +312,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CAD5452D`
 
 ### Parameters
@@ -347,7 +349,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5787686D`
 
 ### Parameters
@@ -383,7 +385,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `14455871`
 
 ### Parameters
@@ -423,7 +425,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `37381085`
 
 ### Parameters
@@ -462,7 +464,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BE82DB9C`
 
 ### Parameters
@@ -513,7 +515,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `49A6549C`
 
 ### Parameters
@@ -600,7 +602,7 @@ Constructor of [`Message`](../base/root-m.md#message).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7600B9D3`
 
 ### Parameters
@@ -771,7 +773,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CC02AA6D`
 
 ### Parameters
@@ -804,7 +806,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C516D679`
 
 ### Parameters
@@ -840,7 +842,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5D20BAE8`
 
 ### Parameters
@@ -867,7 +869,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E188503B`
 
 ### Parameters
@@ -894,7 +896,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `95D2AC92`
 
 ### Parameters
@@ -925,7 +927,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EA3948E9`
 
 ### Parameters
@@ -955,7 +957,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `15CEFD00`
 
 ### Parameters
@@ -986,7 +988,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BD47CBAD`
 
 ### Parameters
@@ -1016,7 +1018,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `95E3FBEF`
 
 ### Parameters
@@ -1042,7 +1044,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A43F30CC`
 
 ### Parameters
@@ -1069,7 +1071,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7FCB13A8`
 
 ### Parameters
@@ -1096,7 +1098,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B5A1CE5A`
 
 ### Parameters
@@ -1123,7 +1125,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `31224C3`
 
 ### Parameters
@@ -1150,7 +1152,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EBBCA3CB`
 
 ### Parameters
@@ -1176,7 +1178,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4A8BFE80`
 
 ### Parameters
@@ -1203,7 +1205,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E1037F92`
 
 ### Parameters
@@ -1238,7 +1240,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2FFE2F7A`
 
 ### Parameters
@@ -1280,7 +1282,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F3F25F76`
 
 ### Parameters
@@ -1306,7 +1308,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FAE69F56`
 
 ### Parameters
@@ -1333,7 +1335,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B6AEF7B0`
 
 ### Parameters
@@ -1363,7 +1365,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `92A72876`
 
 ### Parameters
@@ -1398,7 +1400,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `98E0D697`
 
 ### Parameters
@@ -1443,7 +1445,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `31C48347`
 
 ### Parameters
@@ -1505,7 +1507,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `48E91302`
 
 ### Parameters
@@ -1555,7 +1557,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `45D5B021`
 
 ### Parameters
@@ -1604,7 +1606,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A8A3C699`
 
 ### Parameters
@@ -1643,7 +1645,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A80F51E4`
 
 ### Parameters
@@ -1675,7 +1677,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `87E2F155`
 
 ### Parameters
@@ -1715,7 +1717,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9329EA33`
 
 ### Parameters
@@ -1758,7 +1760,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7A0D7F42`
 
 ### Parameters
@@ -1792,7 +1794,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B3A07661`
 
 ### Parameters
@@ -1822,7 +1824,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9FBAB604`
 
 ### Parameters
@@ -1852,7 +1854,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `502F92F7`
 
 ### Parameters
@@ -1882,7 +1884,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `16605E3E`
 
 ### Parameters
@@ -1909,7 +1911,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B07ED085`
 
 ### Parameters
@@ -1941,7 +1943,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3E2793BA`
 
 ### Parameters
@@ -1978,7 +1980,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BF7D6572`
 
 ### Parameters
@@ -1988,6 +1990,32 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 - **`new_value`** (`bool`)
   N/A
+
+---
+
+## MessageActionNoPaidMessagesTokenUsed
+
+**Qualified name:** `pyrogram.raw.types.MessageActionNoPaidMessagesTokenUsed`  
+**Constructor ID:** `0xc1d2f1c6`
+
+### Constructor
+
+```python
+def __init__() -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`MessageAction`](../base/root-m.md#messageaction).
+
+### Details
+
+- Layer: `233`
+- ID: `C1D2F1C6`
+
+### Parameters
+
+No parameters required.
 
 ---
 
@@ -2012,7 +2040,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `84B88578`
 
 ### Parameters
@@ -2046,7 +2074,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AC1F1FCD`
 
 ### Parameters
@@ -2083,7 +2111,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `41B3E202`
 
 ### Parameters
@@ -2130,7 +2158,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C624B16E`
 
 ### Parameters
@@ -2183,7 +2211,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FFA00CCC`
 
 ### Parameters
@@ -2240,7 +2268,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `80E11A7F`
 
 ### Parameters
@@ -2276,7 +2304,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `94BD38ED`
 
 ### Parameters
@@ -2302,7 +2330,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9DA1CD6C`
 
 ### Parameters
@@ -2329,7 +2357,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `399674DC`
 
 ### Parameters
@@ -2363,7 +2391,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B00C47A2`
 
 ### Parameters
@@ -2406,7 +2434,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `31518E9B`
 
 ### Parameters
@@ -2440,7 +2468,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `93B31848`
 
 ### Parameters
@@ -2470,7 +2498,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4792929B`
 
 ### Parameters
@@ -2496,7 +2524,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D95C6154`
 
 ### Parameters
@@ -2527,7 +2555,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1B287353`
 
 ### Parameters
@@ -2557,7 +2585,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B91BBD3A`
 
 ### Parameters
@@ -2589,7 +2617,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5060A3F4`
 
 ### Parameters
@@ -2626,7 +2654,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3C134D7B`
 
 ### Parameters
@@ -2679,7 +2707,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EA2C31D3`
 
 ### Parameters
@@ -2773,7 +2801,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `774278D4`
 
 ### Parameters
@@ -2817,7 +2845,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `73ADA76B`
 
 ### Parameters
@@ -2873,7 +2901,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7E1C1187`
 
 ### Parameters
@@ -2960,7 +2988,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2C8F2A25`
 
 ### Parameters
@@ -2994,7 +3022,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EE7A1596`
 
 ### Parameters
@@ -3033,7 +3061,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `69F916F8`
 
 ### Parameters
@@ -3060,7 +3088,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `95DDCF69`
 
 ### Parameters
@@ -3087,7 +3115,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `57DE635E`
 
 ### Parameters
@@ -3114,7 +3142,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C7EDBC83`
 
 ### Parameters
@@ -3145,7 +3173,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CC7C5C89`
 
 ### Parameters
@@ -3181,7 +3209,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D999256`
 
 ### Parameters
@@ -3223,7 +3251,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C0944820`
 
 ### Parameters
@@ -3268,7 +3296,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `69B8C4BF`
 
 ### Parameters
@@ -3313,7 +3341,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B4C38CB5`
 
 ### Parameters
@@ -3344,7 +3372,7 @@ Constructor of [`MessageAction`](../base/root-m.md#messageaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `47DD8079`
 
 ### Parameters
@@ -3378,7 +3406,7 @@ Constructor of [`Message`](../base/root-m.md#message).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `90A6CA84`
 
 ### Parameters
@@ -3412,7 +3440,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `761E6AF4`
 
 ### Parameters
@@ -3447,7 +3475,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F1CCAAAC`
 
 ### Parameters
@@ -3484,7 +3512,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BD610BC9`
 
 ### Parameters
@@ -3518,7 +3546,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6CEF8AC7`
 
 ### Parameters
@@ -3552,7 +3580,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4C4E743F`
 
 ### Parameters
@@ -3586,7 +3614,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `28A20571`
 
 ### Parameters
@@ -3621,7 +3649,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C8CF05F8`
 
 ### Parameters
@@ -3658,7 +3686,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `652C1C5`
 
 ### Parameters
@@ -3692,7 +3720,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `71777116`
 
 ### Parameters
@@ -3727,7 +3755,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C6C1E5A7`
 
 ### Parameters
@@ -3764,7 +3792,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `64E475C2`
 
 ### Parameters
@@ -3805,7 +3833,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `904AC7C7`
 
 ### Parameters
@@ -3860,7 +3888,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6F635B0D`
 
 ### Parameters
@@ -3894,7 +3922,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `826F8B60`
 
 ### Parameters
@@ -3928,7 +3956,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FA04579D`
 
 ### Parameters
@@ -3963,7 +3991,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DC7B1140`
 
 ### Parameters
@@ -4000,7 +4028,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9B69E34B`
 
 ### Parameters
@@ -4035,7 +4063,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `73924BE0`
 
 ### Parameters
@@ -4072,7 +4100,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `32CA960F`
 
 ### Parameters
@@ -4106,7 +4134,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BF0693D4`
 
 ### Parameters
@@ -4141,7 +4169,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `76A6D327`
 
 ### Parameters
@@ -4178,7 +4206,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FDABBFCD`
 
 ### Parameters
@@ -4212,7 +4240,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9C4E7E8B`
 
 ### Parameters
@@ -4246,7 +4274,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BB92BA95`
 
 ### Parameters
@@ -4280,7 +4308,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6ED02538`
 
 ### Parameters
@@ -4310,7 +4338,7 @@ Constructor of [`MessageExtendedMedia`](../base/root-m.md#messageextendedmedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EE479C64`
 
 ### Parameters
@@ -4343,7 +4371,7 @@ Constructor of [`MessageExtendedMedia`](../base/root-m.md#messageextendedmedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AD628CC8`
 
 ### Parameters
@@ -4394,7 +4422,7 @@ Constructor of [`MessageFwdHeader`](../base/root-m.md#messagefwdheader).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4E4DF4BB`
 
 ### Parameters
@@ -4464,7 +4492,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `70322949`
 
 ### Parameters
@@ -4511,7 +4539,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8CBEC07`
 
 ### Parameters
@@ -4559,7 +4587,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `52D8CCD9`
 
 ### Parameters
@@ -4616,7 +4644,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3DED6320`
 
 ### Parameters
@@ -4645,7 +4673,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FDB19008`
 
 ### Parameters
@@ -4675,7 +4703,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `56E0D474`
 
 ### Parameters
@@ -4711,7 +4739,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B940C666`
 
 ### Parameters
@@ -4761,7 +4789,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AA073BEB`
 
 ### Parameters
@@ -4829,7 +4857,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CEAA3EA1`
 
 ### Parameters
@@ -4904,7 +4932,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F6A548D3`
 
 ### Parameters
@@ -4965,7 +4993,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A8852491`
 
 ### Parameters
@@ -5005,7 +5033,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E216EB63`
 
 ### Parameters
@@ -5052,7 +5080,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `773F4E66`
 
 ### Parameters
@@ -5094,7 +5122,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `68CB6283`
 
 ### Parameters
@@ -5137,7 +5165,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8A53B014`
 
 ### Parameters
@@ -5170,7 +5198,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9F84F49E`
 
 ### Parameters
@@ -5207,7 +5235,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2EC0533F`
 
 ### Parameters
@@ -5256,7 +5284,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CA5CAB89`
 
 ### Parameters
@@ -5296,7 +5324,7 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DDF10C3B`
 
 ### Parameters
@@ -5314,6 +5342,75 @@ Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
   N/A
 
 - **`safe`** (`bool`, *optional*)
+  N/A
+
+Functions:
+    This object can be returned by 2 functions.
+
+---
+
+## MessageMediaWidget
+
+**Qualified name:** `pyrogram.raw.types.MessageMediaWidget`  
+**Constructor ID:** `0x2238f214`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    width: int,
+    height: int,
+    payload: bytes,
+    is_copy: Optional[bool] = None,
+    can_query: Optional[bool] = None,
+    background_query: Optional[bool] = None,
+    public_data: Optional[str] = None,
+    public_data_hash: Optional[int] = None,
+    chat_data: Optional[str] = None,
+    widget_id: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`MessageMedia`](../base/root-m.md#messagemedia).
+
+### Details
+
+- Layer: `233`
+- ID: `2238F214`
+
+### Parameters
+
+- **`width`** (`int` `32-bit`)
+  N/A
+
+- **`height`** (`int` `32-bit`)
+  N/A
+
+- **`payload`** (`bytes`)
+  N/A
+
+- **`is_copy`** (`bool`, *optional*)
+  N/A
+
+- **`can_query`** (`bool`, *optional*)
+  N/A
+
+- **`background_query`** (`bool`, *optional*)
+  N/A
+
+- **`public_data`** (`str`, *optional*)
+  N/A
+
+- **`public_data_hash`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`chat_data`** (`str`, *optional*)
+  N/A
+
+- **`widget_id`** (`int` `64-bit`, *optional*)
   N/A
 
 Functions:
@@ -5346,7 +5443,7 @@ Constructor of [`MessagePeerReaction`](../base/root-m.md#messagepeerreaction).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8C79B63C`
 
 ### Parameters
@@ -5393,7 +5490,7 @@ Constructor of [`MessagePeerVote`](../base/root-m.md#messagepeervote).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B6CC2D5C`
 
 ### Parameters
@@ -5430,7 +5527,7 @@ Constructor of [`MessagePeerVote`](../base/root-m.md#messagepeervote).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `74CDA504`
 
 ### Parameters
@@ -5465,7 +5562,7 @@ Constructor of [`MessagePeerVote`](../base/root-m.md#messagepeervote).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4628F6E6`
 
 ### Parameters
@@ -5502,7 +5599,7 @@ Constructor of [`MessageRange`](../base/root-m.md#messagerange).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AE30253`
 
 ### Parameters
@@ -5543,7 +5640,7 @@ Constructor of [`MessageReactions`](../base/root-m.md#messagereactions).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A339F0B`
 
 ### Parameters
@@ -5592,7 +5689,7 @@ Constructor of [`MessageReactor`](../base/root-m.md#messagereactor).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4BA3A95A`
 
 ### Parameters
@@ -5640,7 +5737,7 @@ Constructor of [`MessageReplies`](../base/root-m.md#messagereplies).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `83D60FC2`
 
 ### Parameters
@@ -5671,7 +5768,7 @@ Constructor of [`MessageReplies`](../base/root-m.md#messagereplies).
 ## MessageReplyHeader
 
 **Qualified name:** `pyrogram.raw.types.MessageReplyHeader`  
-**Constructor ID:** `0x1b97dd66`
+**Constructor ID:** `0xddb5ab75`
 
 ### Constructor
 
@@ -5691,7 +5788,8 @@ def __init__(
     quote_entities: Optional[List['raw.base.MessageEntity']] = None,
     quote_offset: Optional[int] = None,
     todo_item_id: Optional[int] = None,
-    poll_option: Optional[bytes] = None
+    poll_option: Optional[bytes] = None,
+    quote_rich: Optional[List['raw.base.RichText']] = None
 ) -> None: ...
 ```
 
@@ -5701,8 +5799,8 @@ Constructor of [`MessageReplyHeader`](../base/root-m.md#messagereplyheader).
 
 ### Details
 
-- Layer: `230`
-- ID: `1B97DD66`
+- Layer: `233`
+- ID: `DDB5AB75`
 
 ### Parameters
 
@@ -5748,6 +5846,9 @@ Constructor of [`MessageReplyHeader`](../base/root-m.md#messagereplyheader).
 - **`poll_option`** (`bytes`, *optional*)
   N/A
 
+- **`quote_rich`** (List of [`RichText`](../base/root-r.md#richtext), *optional*)
+  N/A
+
 ---
 
 ## MessageReplyStoryHeader
@@ -5771,7 +5872,7 @@ Constructor of [`MessageReplyHeader`](../base/root-m.md#messagereplyheader).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E5AF939`
 
 ### Parameters
@@ -5805,7 +5906,7 @@ Constructor of [`MessageReportOption`](../base/root-m.md#messagereportoption).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7903E3D9`
 
 ### Parameters
@@ -5853,7 +5954,7 @@ Constructor of [`Message`](../base/root-m.md#message).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7A800E0A`
 
 ### Parameters
@@ -5930,7 +6031,7 @@ Constructor of [`MessageViews`](../base/messages-m.md#messageviews).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `455B853D`
 
 ### Parameters
@@ -5968,7 +6069,7 @@ Constructor of [`MissingInvitee`](../base/root-m.md#missinginvitee).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `628C9224`
 
 ### Parameters
@@ -6012,7 +6113,7 @@ Constructor of [`SavedDialog`](../base/root-s.md#saveddialog).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `64407EA7`
 
 ### Parameters
@@ -6069,7 +6170,7 @@ Constructor of [`MsgDetailedInfo`](../base/root-m.md#msgdetailedinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `276D3EC6`
 
 ### Parameters
@@ -6110,7 +6211,7 @@ Constructor of [`MsgDetailedInfo`](../base/root-m.md#msgdetailedinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `809DB6DF`
 
 ### Parameters
@@ -6143,7 +6244,7 @@ Constructor of [`MsgResendReq`](../base/root-m.md#msgresendreq).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8610BAEB`
 
 ### Parameters
@@ -6170,7 +6271,7 @@ Constructor of [`MsgResendReq`](../base/root-m.md#msgresendreq).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7D861A08`
 
 ### Parameters
@@ -6197,7 +6298,7 @@ Constructor of [`MsgsAck`](../base/root-m.md#msgsack).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `62D6B459`
 
 ### Parameters
@@ -6228,7 +6329,7 @@ Constructor of [`MsgsAllInfo`](../base/root-m.md#msgsallinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8CC0D131`
 
 ### Parameters
@@ -6262,7 +6363,7 @@ Constructor of [`MsgsStateInfo`](../base/root-m.md#msgsstateinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `04DEB57D`
 
 ### Parameters
@@ -6292,7 +6393,7 @@ Constructor of [`MsgsStateReq`](../base/root-m.md#msgsstatereq).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DA69FB52`
 
 ### Parameters
@@ -6326,7 +6427,7 @@ Constructor of [`MyBoost`](../base/root-m.md#myboost).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C448415C`
 
 ### Parameters

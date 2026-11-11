@@ -19,7 +19,7 @@ Constructor of [`ExportedBotToken`](../base/bots-e.md#exportedbottoken).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3C60B621`
 
 ### Parameters

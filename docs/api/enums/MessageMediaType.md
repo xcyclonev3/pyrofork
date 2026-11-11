@@ -29,5 +29,6 @@
 | `INVOICE` | `auto()` |
 | `PAID_MEDIA` | `auto()` |
 | `TODO` | `auto()` |
+| `WIDGET` | `auto()` |
 
 _Source: `pyrogram/enums/message_media_type.py`._

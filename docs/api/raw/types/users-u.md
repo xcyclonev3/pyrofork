@@ -39,7 +39,7 @@ Constructor of [`UserFull`](../base/users-u.md#userfull).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3B6D152E`
 
 ### Parameters
@@ -75,7 +75,7 @@ Constructor of [`Users`](../base/users-u.md#users).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `62D706B8`
 
 ### Parameters
@@ -109,7 +109,7 @@ Constructor of [`Users`](../base/users-u.md#users).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `315A4974`
 
 ### Parameters

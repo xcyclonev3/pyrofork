@@ -48,7 +48,7 @@ Constructor of [`SavedDialogs`](../base/messages-s.md#saveddialogs).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F83AE221`
 
 ### Parameters
@@ -87,7 +87,7 @@ Constructor of [`SavedDialogs`](../base/messages-s.md#saveddialogs).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C01F6FE8`
 
 ### Parameters
@@ -124,7 +124,7 @@ Constructor of [`SavedDialogs`](../base/messages-s.md#saveddialogs).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `44BA9DD9`
 
 ### Parameters
@@ -170,7 +170,7 @@ Constructor of [`SavedGifs`](../base/messages-s.md#savedgifs).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `84A02A0D`
 
 ### Parameters
@@ -203,7 +203,7 @@ Constructor of [`SavedGifs`](../base/messages-s.md#savedgifs).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E8025CA2`
 
 ### Parameters
@@ -236,7 +236,7 @@ Constructor of [`SavedReactionTags`](../base/messages-s.md#savedreactiontags).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3259950A`
 
 ### Parameters
@@ -269,7 +269,7 @@ Constructor of [`SavedReactionTags`](../base/messages-s.md#savedreactiontags).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `889B59EF`
 
 ### Parameters
@@ -303,7 +303,7 @@ Constructor of [`SearchCounter`](../base/messages-s.md#searchcounter).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E844EBFF`
 
 ### Parameters
@@ -350,7 +350,7 @@ Constructor of [`SearchResultsCalendar`](../base/messages-s.md#searchresultscale
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `147EE23C`
 
 ### Parameters
@@ -408,7 +408,7 @@ Constructor of [`SearchResultsPositions`](../base/messages-s.md#searchresultspos
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `53B22BAF`
 
 ### Parameters
@@ -445,7 +445,7 @@ Constructor of [`SentEncryptedMessage`](../base/messages-s.md#sentencryptedmessa
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9493FF32`
 
 ### Parameters
@@ -478,7 +478,7 @@ Constructor of [`SentEncryptedMessage`](../base/messages-s.md#sentencryptedmessa
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `560F8935`
 
 ### Parameters
@@ -516,7 +516,7 @@ Constructor of [`SponsoredMessages`](../base/messages-s.md#sponsoredmessages).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FFDA656D`
 
 ### Parameters
@@ -561,7 +561,7 @@ Constructor of [`SponsoredMessages`](../base/messages-s.md#sponsoredmessages).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1839490F`
 
 ### Parameters
@@ -594,7 +594,7 @@ Constructor of [`Stickers`](../base/messages-s.md#stickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `30A6EC7E`
 
 ### Parameters
@@ -633,7 +633,7 @@ Constructor of [`StickerSet`](../base/messages-s.md#stickerset).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6E153F16`
 
 ### Parameters
@@ -672,7 +672,7 @@ Constructor of [`StickerSetInstallResult`](../base/messages-s.md#stickersetinsta
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `35E410A8`
 
 ### Parameters
@@ -702,7 +702,7 @@ Constructor of [`StickerSetInstallResult`](../base/messages-s.md#stickersetinsta
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `38641628`
 
 ### Parameters
@@ -731,7 +731,7 @@ Constructor of [`StickerSet`](../base/messages-s.md#stickerset).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D3F924EB`
 
 ### Parameters
@@ -760,7 +760,7 @@ Constructor of [`Stickers`](../base/messages-s.md#stickers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F1749A22`
 
 ### Parameters

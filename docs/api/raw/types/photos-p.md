@@ -38,7 +38,7 @@ Constructor of [`Photo`](../base/photos-p.md#photo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `20212CA8`
 
 ### Parameters
@@ -75,7 +75,7 @@ Constructor of [`Photos`](../base/photos-p.md#photos).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8DCA6AA5`
 
 ### Parameters
@@ -113,7 +113,7 @@ Constructor of [`Photos`](../base/photos-p.md#photos).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `15051F54`
 
 ### Parameters

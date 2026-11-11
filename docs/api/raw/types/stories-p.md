@@ -24,7 +24,7 @@ Constructor of [`PeerStories`](../base/stories-p.md#peerstories).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CAE68768`
 
 ### Parameters

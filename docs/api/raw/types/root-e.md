@@ -36,6 +36,7 @@
 - [`ExportedChatlistInvite`](#exportedchatlistinvite)
 - [`ExportedContactToken`](#exportedcontacttoken)
 - [`ExportedMessageLink`](#exportedmessagelink)
+- [`ExportedNoPaidMessagesToken`](#exportednopaidmessagestoken)
 - [`ExportedStoryLink`](#exportedstorylink)
 
 ## EmailVerificationApple
@@ -55,7 +56,7 @@ Constructor of [`EmailVerification`](../base/root-e.md#emailverification).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `96D074FD`
 
 ### Parameters
@@ -82,7 +83,7 @@ Constructor of [`EmailVerification`](../base/root-e.md#emailverification).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `922E55A9`
 
 ### Parameters
@@ -109,7 +110,7 @@ Constructor of [`EmailVerification`](../base/root-e.md#emailverification).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DB909EC2`
 
 ### Parameters
@@ -136,7 +137,7 @@ Constructor of [`EmailVerifyPurpose`](../base/root-e.md#emailverifypurpose).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `527D22EB`
 
 ### Parameters
@@ -166,7 +167,7 @@ Constructor of [`EmailVerifyPurpose`](../base/root-e.md#emailverifypurpose).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `4345BE73`
 
 ### Parameters
@@ -196,7 +197,7 @@ Constructor of [`EmailVerifyPurpose`](../base/root-e.md#emailverifypurpose).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BBF51685`
 
 ### Parameters
@@ -227,7 +228,7 @@ Constructor of [`EmojiGroup`](../base/root-e.md#emojigroup).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7A9ABDA9`
 
 ### Parameters
@@ -265,7 +266,7 @@ Constructor of [`EmojiGroup`](../base/root-e.md#emojigroup).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `80D26CC7`
 
 ### Parameters
@@ -302,7 +303,7 @@ Constructor of [`EmojiGroup`](../base/root-e.md#emojigroup).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `93BCF34`
 
 ### Parameters
@@ -336,7 +337,7 @@ Constructor of [`EmojiKeyword`](../base/root-e.md#emojikeyword).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D5B3B9F9`
 
 ### Parameters
@@ -370,7 +371,7 @@ Constructor of [`EmojiKeyword`](../base/root-e.md#emojikeyword).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `236DF622`
 
 ### Parameters
@@ -406,7 +407,7 @@ Constructor of [`EmojiKeywordsDifference`](../base/root-e.md#emojikeywordsdiffer
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5CC761BD`
 
 ### Parameters
@@ -445,7 +446,7 @@ Constructor of [`EmojiLanguage`](../base/root-e.md#emojilanguage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B3FB5361`
 
 ### Parameters
@@ -479,7 +480,7 @@ Constructor of [`EmojiList`](../base/root-e.md#emojilist).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7A1E11D1`
 
 ### Parameters
@@ -512,7 +513,7 @@ Constructor of [`EmojiList`](../base/root-e.md#emojilist).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `481EADFA`
 
 ### Parameters
@@ -545,7 +546,7 @@ Constructor of [`EmojiStatus`](../base/root-e.md#emojistatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E7FF068A`
 
 ### Parameters
@@ -587,7 +588,7 @@ Constructor of [`EmojiStatus`](../base/root-e.md#emojistatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7184603B`
 
 ### Parameters
@@ -641,7 +642,7 @@ Constructor of [`EmojiStatus`](../base/root-e.md#emojistatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2DE11AAE`
 
 ### Parameters
@@ -667,7 +668,7 @@ Constructor of [`EmojiURL`](../base/root-e.md#emojiurl).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A575739D`
 
 ### Parameters
@@ -706,7 +707,7 @@ Constructor of [`EncryptedChat`](../base/root-e.md#encryptedchat).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `61F0D4C7`
 
 ### Parameters
@@ -758,7 +759,7 @@ Constructor of [`EncryptedChat`](../base/root-e.md#encryptedchat).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1E1C7C45`
 
 ### Parameters
@@ -791,7 +792,7 @@ Constructor of [`EncryptedChat`](../base/root-e.md#encryptedchat).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AB7EC0A0`
 
 ### Parameters
@@ -830,7 +831,7 @@ Constructor of [`EncryptedChat`](../base/root-e.md#encryptedchat).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `48F1D94C`
 
 ### Parameters
@@ -885,7 +886,7 @@ Constructor of [`EncryptedChat`](../base/root-e.md#encryptedchat).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `66B25953`
 
 ### Parameters
@@ -934,7 +935,7 @@ Constructor of [`EncryptedFile`](../base/root-e.md#encryptedfile).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A8008CD8`
 
 ### Parameters
@@ -976,7 +977,7 @@ Constructor of [`EncryptedFile`](../base/root-e.md#encryptedfile).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C21F497E`
 
 ### Parameters
@@ -1012,7 +1013,7 @@ Constructor of [`EncryptedMessage`](../base/root-e.md#encryptedmessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `ED18C118`
 
 ### Parameters
@@ -1057,7 +1058,7 @@ Constructor of [`EncryptedMessage`](../base/root-e.md#encryptedmessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `23734B06`
 
 ### Parameters
@@ -1113,7 +1114,7 @@ Constructor of [`EphemeralMessage`](../base/root-e.md#ephemeralmessage).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DD27BEE9`
 
 ### Parameters
@@ -1196,7 +1197,7 @@ Constructor of [`ExportedChatlistInvite`](../base/root-e.md#exportedchatlistinvi
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C5181AC`
 
 ### Parameters
@@ -1236,7 +1237,7 @@ Constructor of [`ExportedContactToken`](../base/root-e.md#exportedcontacttoken).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `41BF109B`
 
 ### Parameters
@@ -1273,7 +1274,7 @@ Constructor of [`ExportedMessageLink`](../base/root-e.md#exportedmessagelink).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `5DAB1AF4`
 
 ### Parameters
@@ -1282,6 +1283,47 @@ Constructor of [`ExportedMessageLink`](../base/root-e.md#exportedmessagelink).
   N/A
 
 - **`html`** (`str`)
+  N/A
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## ExportedNoPaidMessagesToken
+
+**Qualified name:** `pyrogram.raw.types.ExportedNoPaidMessagesToken`  
+**Constructor ID:** `0x695dd042`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    token: str,
+    url: str,
+    expires: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`ExportedNoPaidMessagesToken`](../base/root-e.md#exportednopaidmessagestoken).
+
+### Details
+
+- Layer: `233`
+- ID: `695DD042`
+
+### Parameters
+
+- **`token`** (`str`)
+  N/A
+
+- **`url`** (`str`)
+  N/A
+
+- **`expires`** (`int` `32-bit`, *optional*)
   N/A
 
 Functions:
@@ -1306,7 +1348,7 @@ Constructor of [`ExportedStoryLink`](../base/root-e.md#exportedstorylink).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3FC9053B`
 
 ### Parameters

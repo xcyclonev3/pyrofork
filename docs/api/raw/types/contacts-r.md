@@ -24,7 +24,7 @@ Constructor of [`ResolvedPeer`](../base/contacts-r.md#resolvedpeer).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7F077AD9`
 
 ### Parameters

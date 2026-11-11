@@ -24,7 +24,7 @@ Constructor of [`JoinAsPeers`](../base/phone-j.md#joinaspeers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AFE5623F`
 
 ### Parameters

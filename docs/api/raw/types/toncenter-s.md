@@ -23,7 +23,7 @@ Constructor of [`StreamingUrl`](../base/toncenter-s.md#streamingurl).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `19887601`
 
 ### Parameters

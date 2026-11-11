@@ -43,7 +43,7 @@ Constructor of [`SendAsPeers`](../base/channels-s.md#sendaspeers).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F496B0C6`
 
 ### Parameters
@@ -79,7 +79,7 @@ Constructor of [`SponsoredMessageReportResult`](../base/channels-s.md#sponsoredm
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3E3BCF2F`
 
 ### Parameters
@@ -112,7 +112,7 @@ Constructor of [`SponsoredMessageReportResult`](../base/channels-s.md#sponsoredm
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `846F9E42`
 
 ### Parameters
@@ -145,7 +145,7 @@ Constructor of [`SponsoredMessageReportResult`](../base/channels-s.md#sponsoredm
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AD798849`
 
 ### Parameters

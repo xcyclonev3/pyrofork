@@ -10,7 +10,8 @@
 def __init__(
     *,
     title: str,
-    entities: list = None
+    entities: list = None,
+    id: int = None
 ): ...
 ```
 
@@ -25,5 +26,10 @@ Contains information about a todo task.
 
 - **`entities`** (List of [`MessageEntity`](../messages_and_media/MessageEntity.md))
   Entities in the title of the task.
+
+- **`id`** (`int`, *optional*)
+  Unique identifier of the task, positive and unique among the tasks of the checklist. By default, tasks are
+  numbered in order. When editing a checklist, a task keeps its completion with its id: give new tasks ids
+  the checklist never had.
 
 _Source: `pyrogram/types/input_message_content/input_todo_task.py`._

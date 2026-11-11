@@ -24,7 +24,7 @@ Constructor of [`Tones`](../base/aicompose-t.md#tones).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6C9D0EFE`
 
 ### Parameters
@@ -60,7 +60,7 @@ Constructor of [`Tones`](../base/aicompose-t.md#tones).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C1F46103`
 
 ### Parameters

@@ -18,7 +18,7 @@ Constructors:
     This base type has 1 constructor available.
 
 Functions:
-    This object can be returned by 1 function.
+    This object can be returned by 2 functions.
 
 ---
 

@@ -21,6 +21,7 @@
 - [`ExportedChatlistInvite`](#exportedchatlistinvite)
 - [`ExportedContactToken`](#exportedcontacttoken)
 - [`ExportedMessageLink`](#exportedmessagelink)
+- [`ExportedNoPaidMessagesToken`](#exportednopaidmessagestoken)
 - [`ExportedStoryLink`](#exportedstorylink)
 
 ## EmailVerification
@@ -325,6 +326,26 @@ Functions:
 ## ExportedMessageLink
 
 **Qualified name:** `pyrogram.raw.base.ExportedMessageLink`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## ExportedNoPaidMessagesToken
+
+**Qualified name:** `pyrogram.raw.base.ExportedNoPaidMessagesToken`
 
 ### Constructor
 

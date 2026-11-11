@@ -23,7 +23,7 @@ Constructor of [`ExportedChatlistInvite`](../base/chatlists-e.md#exportedchatlis
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `10E6E3A6`
 
 ### Parameters
@@ -61,7 +61,7 @@ Constructor of [`ExportedInvites`](../base/chatlists-e.md#exportedinvites).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `10AB6DC7`
 
 ### Parameters

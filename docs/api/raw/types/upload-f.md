@@ -24,7 +24,7 @@ Constructor of [`File`](../base/upload-f.md#file).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `96A18D5`
 
 ### Parameters
@@ -67,7 +67,7 @@ Constructor of [`File`](../base/upload-f.md#file).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F18CDA44`
 
 ### Parameters

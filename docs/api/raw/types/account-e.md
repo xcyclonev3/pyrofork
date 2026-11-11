@@ -38,7 +38,7 @@ Constructor of [`EmailVerified`](../base/account-e.md#emailverified).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2B96CD1B`
 
 ### Parameters
@@ -72,7 +72,7 @@ Constructor of [`EmailVerified`](../base/account-e.md#emailverified).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E1BB0D61`
 
 ### Parameters
@@ -109,7 +109,7 @@ Constructor of [`EmojiStatuses`](../base/account-e.md#emojistatuses).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `90C467D1`
 
 ### Parameters
@@ -142,7 +142,7 @@ Constructor of [`EmojiStatuses`](../base/account-e.md#emojistatuses).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D08CE645`
 
 ### Parameters

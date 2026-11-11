@@ -50,7 +50,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3DBC0415`
 
 ### Parameters
@@ -73,7 +73,7 @@ Telegram API function.
 ## AcceptUrlAuth
 
 **Qualified name:** `pyrogram.raw.functions.messages.AcceptUrlAuth`  
-**Constructor ID:** `0x67a3f0de`
+**Constructor ID:** `0x18dd4e92`
 
 ### Constructor
 
@@ -86,7 +86,8 @@ def __init__(
     msg_id: Optional[int] = None,
     button_id: Optional[int] = None,
     url: Optional[str] = None,
-    match_code: Optional[str] = None
+    match_code: Optional[str] = None,
+    tonconnect_session: 'raw.base.InputTonConnectOauthSession' = None
 ) -> None: ...
 ```
 
@@ -94,8 +95,8 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
-- ID: `67A3F0DE`
+- Layer: `233`
+- ID: `18DD4E92`
 
 ### Parameters
 
@@ -118,6 +119,9 @@ Telegram API function.
   N/A
 
 - **`match_code`** (`str`, *optional*)
+  N/A
+
+- **`tonconnect_session`** ([`InputTonConnectOauthSession`](../base/root-i.md#inputtonconnectoauthsession), *optional*)
   N/A
 
 ### Returns
@@ -146,7 +150,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `CBC6D107`
 
 ### Parameters
@@ -186,7 +190,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `19BC4B6D`
 
 ### Parameters
@@ -226,7 +230,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `21A61057`
 
 ### Parameters

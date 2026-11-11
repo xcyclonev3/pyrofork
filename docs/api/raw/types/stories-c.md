@@ -19,7 +19,7 @@ Constructor of [`CanSendStoryCount`](../base/stories-c.md#cansendstorycount).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C387C04E`
 
 ### Parameters

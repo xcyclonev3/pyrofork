@@ -26,7 +26,7 @@ Constructor of [`Authorization`](../base/auth-a.md#authorization).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2EA2C0D4`
 
 ### Parameters
@@ -68,7 +68,7 @@ Constructor of [`Authorization`](../base/auth-a.md#authorization).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `44747E9A`
 
 ### Parameters

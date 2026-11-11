@@ -2,6 +2,58 @@
 
 # Raw Functions — Payments — D
 
+## Contents
+
+- [DeleteStarGift](#deletestargift)
+  - [Constructor](#constructor)
+  - [Details](#details)
+  - [Parameters](#parameters)
+  - [Returns](#returns)
+- [DeleteStarGiftCollection](#deletestargiftcollection)
+  - [Constructor](#constructor-1)
+  - [Details](#details-1)
+  - [Parameters](#parameters-1)
+  - [Returns](#returns-1)
+- [DepositStarGift](#depositstargift)
+  - [Constructor](#constructor-2)
+  - [Details](#details-2)
+  - [Parameters](#parameters-2)
+  - [Returns](#returns-2)
+- [DisplayStarGift](#displaystargift)
+  - [Constructor](#constructor-3)
+  - [Details](#details-3)
+  - [Parameters](#parameters-3)
+  - [Returns](#returns-3)
+
+## DeleteStarGift
+
+**Qualified name:** `pyrogram.raw.functions.payments.DeleteStarGift`  
+**Constructor ID:** `0x3cdaf8aa`
+
+### Constructor
+
+```python
+def __init__(*, stargift: 'raw.base.InputSavedStarGift') -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `3CDAF8AA`
+
+### Parameters
+
+- **`stargift`** ([`InputSavedStarGift`](../base/root-i.md#inputsavedstargift))
+  N/A
+
+### Returns
+
+`bool`
+
+---
+
 ## DeleteStarGiftCollection
 
 **Qualified name:** `pyrogram.raw.functions.payments.DeleteStarGiftCollection`  
@@ -21,7 +73,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AD5648E8`
 
 ### Parameters
@@ -30,6 +82,82 @@ Telegram API function.
   N/A
 
 - **`collection_id`** (`int` `32-bit`)
+  N/A
+
+### Returns
+
+`bool`
+
+---
+
+## DepositStarGift
+
+**Qualified name:** `pyrogram.raw.functions.payments.DepositStarGift`  
+**Constructor ID:** `0xc0a2ea9f`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    peer: 'raw.base.InputPeer',
+    slug: str,
+    hide_sender: Optional[bool] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `C0A2EA9F`
+
+### Parameters
+
+- **`peer`** ([`InputPeer`](../base/root-i.md#inputpeer))
+  N/A
+
+- **`slug`** (`str`)
+  N/A
+
+- **`hide_sender`** (`bool`, *optional*)
+  N/A
+
+### Returns
+
+[`payments.StarGiftDepositPayload`](../base/payments-s.md#stargiftdepositpayload)
+
+---
+
+## DisplayStarGift
+
+**Qualified name:** `pyrogram.raw.functions.payments.DisplayStarGift`  
+**Constructor ID:** `0x4aa5f0fe`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    slug: str,
+    peer: 'raw.base.InputPeer' = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `233`
+- ID: `4AA5F0FE`
+
+### Parameters
+
+- **`slug`** (`str`)
+  N/A
+
+- **`peer`** ([`InputPeer`](../base/root-i.md#inputpeer), *optional*)
   N/A
 
 ### Returns

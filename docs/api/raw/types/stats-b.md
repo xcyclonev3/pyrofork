@@ -43,7 +43,7 @@ Constructor of [`BroadcastStats`](../base/stats-b.md#broadcaststats).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `396CA5FC`
 
 ### Parameters

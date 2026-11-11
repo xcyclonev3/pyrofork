@@ -23,7 +23,7 @@ Constructor of [`UserAddresses`](../base/wallet-u.md#useraddresses).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `928E7B55`
 
 ### Parameters

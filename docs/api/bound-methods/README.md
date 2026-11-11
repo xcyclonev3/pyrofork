@@ -2,6 +2,7 @@
 
 # Bound Methods
 
+- [AcceptedGiftTypes](AcceptedGiftTypes/README.md)
 - [Birthday](Birthday/README.md)
 - [BotCommand](BotCommand/README.md)
 - [BotCommandScope](BotCommandScope/README.md)
@@ -90,6 +91,7 @@
 - [LabeledPrice](LabeledPrice/README.md)
 - [Link](Link/README.md)
 - [LoginUrl](LoginUrl/README.md)
+- [MaskPosition](MaskPosition/README.md)
 - [MediaAreaCoordinates](MediaAreaCoordinates/README.md)
 - [MenuButton](MenuButton/README.md)
 - [MenuButtonCommands](MenuButtonCommands/README.md)
@@ -104,6 +106,8 @@
 - [ReplyKeyboardMarkup](ReplyKeyboardMarkup/README.md)
 - [ReplyKeyboardRemove](ReplyKeyboardRemove/README.md)
 - [RequestedUser](RequestedUser/README.md)
+- [RichMessageCopy](RichMessageCopy/README.md)
+- [RichMessageCopyWriter](RichMessageCopyWriter/README.md)
 - [RichMessageSource](RichMessageSource/README.md)
 - [RichMessageSourceBlocks](RichMessageSourceBlocks/README.md)
 - [RichMessageSourceHtml](RichMessageSourceHtml/README.md)
@@ -126,6 +130,7 @@
 - [RichTextReferenceLink](RichTextReferenceLink/README.md)
 - [RichTextUrl](RichTextUrl/README.md)
 - [RichTexts](RichTexts/README.md)
+- [SharedWidgetQuery](SharedWidgetQuery/README.md)
 - [ShippingOption](ShippingOption/README.md)
 - [ShippingQuery](ShippingQuery/README.md)
 - [StoriesPrivacyRules](StoriesPrivacyRules/README.md)
@@ -135,3 +140,4 @@
 - [TonWalletOwnershipProof](TonWalletOwnershipProof/README.md)
 - [Update](Update/README.md)
 - [User](User/README.md)
+- [WidgetQuery](WidgetQuery/README.md)

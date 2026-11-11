@@ -31,7 +31,7 @@ async def copy_message(
     protect_content: bool = None,
     allow_paid_broadcast: bool = None,
     invert_media: bool = None,
-    reply_markup: Union['types.InlineKeyboardMarkup', 'types.ReplyKeyboardMarkup', 'types.ReplyKeyboardRemove', 'types.ForceReply'] = None
+    reply_markup: Union['types.InlineKeyboardMarkup', 'types.ReplyKeyboardMarkup', 'types.ReplyKeyboardRemove', 'types.ForceReply'] = object
 ) -> 'types.Message': ...
 ```
 
@@ -110,6 +110,11 @@ link to the original message.
 - **`reply_markup`** ([`InlineKeyboardMarkup`](../../types/bots_and_keyboards/InlineKeyboardMarkup.md) | [`ReplyKeyboardMarkup`](../../types/bots_and_keyboards/ReplyKeyboardMarkup.md) | [`ReplyKeyboardRemove`](../../types/bots_and_keyboards/ReplyKeyboardRemove.md) | [`ForceReply`](../../types/bots_and_keyboards/ForceReply.md), *optional*)
   Additional interface options. An object for an inline keyboard, custom reply keyboard,
   instructions to remove reply keyboard or to force a reply from the user.
+  If not specified, the original reply markup is kept, as all the content of the message.
+  Pass None to remove the reply markup.
+  Of a message this account didn't send (or that wasn't sent via this bot), only the buttons that
+  don't act on behalf of the bot that sent it are kept: links, copy buttons and user profiles, and
+  login buttons as links. Callbacks, web apps, inline queries, games and payments are disabled.
 
 ### Returns
 

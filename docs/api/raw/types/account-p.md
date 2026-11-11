@@ -50,7 +50,7 @@ Constructor of [`PaidMessagesRevenue`](../base/account-p.md#paidmessagesrevenue)
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1E109708`
 
 ### Parameters
@@ -80,7 +80,7 @@ Constructor of [`PasskeyRegistrationOptions`](../base/account-p.md#passkeyregist
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E16B5CE1`
 
 ### Parameters
@@ -110,7 +110,7 @@ Constructor of [`Passkeys`](../base/account-p.md#passkeys).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F8E0AA1C`
 
 ### Parameters
@@ -155,7 +155,7 @@ Constructor of [`Password`](../base/account-p.md#password).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `957B50FB`
 
 ### Parameters
@@ -228,7 +228,7 @@ Constructor of [`PasswordInputSettings`](../base/account-p.md#passwordinputsetti
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `C23727C9`
 
 ### Parameters
@@ -271,7 +271,7 @@ Constructor of [`PasswordSettings`](../base/account-p.md#passwordsettings).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9A5C33E5`
 
 ### Parameters
@@ -309,7 +309,7 @@ Constructor of [`PrivacyRules`](../base/account-p.md#privacyrules).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `50A04E45`
 
 ### Parameters

@@ -24,7 +24,7 @@ Constructor of [`BotInfo`](../base/bots-b.md#botinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `E8A775B0`
 
 ### Parameters

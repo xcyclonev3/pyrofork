@@ -49,7 +49,7 @@ Constructor of [`GroupCall`](../base/phone-g.md#groupcall).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9E727AAD`
 
 ### Parameters
@@ -97,7 +97,7 @@ Constructor of [`GroupCallStars`](../base/phone-g.md#groupcallstars).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `9D1DBD26`
 
 ### Parameters
@@ -136,7 +136,7 @@ Constructor of [`GroupCallStreamChannels`](../base/phone-g.md#groupcallstreamcha
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D0E482B2`
 
 ### Parameters
@@ -170,7 +170,7 @@ Constructor of [`GroupCallStreamRtmpUrl`](../base/phone-g.md#groupcallstreamrtmp
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2DBF3432`
 
 ### Parameters
@@ -211,7 +211,7 @@ Constructor of [`GroupParticipants`](../base/phone-g.md#groupparticipants).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `F47751B6`
 
 ### Parameters

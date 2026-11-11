@@ -42,7 +42,7 @@ Constructor of [`CheckCanSendGiftResult`](../base/payments-c.md#checkcansendgift
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `D5E58274`
 
 ### Parameters
@@ -72,7 +72,7 @@ Constructor of [`CheckCanSendGiftResult`](../base/payments-c.md#checkcansendgift
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `374FA7AD`
 
 ### Parameters
@@ -112,7 +112,7 @@ Constructor of [`CheckedGiftCode`](../base/payments-c.md#checkedgiftcode).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `EB983F8F`
 
 ### Parameters
@@ -171,7 +171,7 @@ Constructor of [`ConnectedStarRefBots`](../base/payments-c.md#connectedstarrefbo
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `98D5EA1D`
 
 ### Parameters
@@ -207,7 +207,7 @@ Constructor of [`CurrencyRates`](../base/payments-c.md#currencyrates).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `BBCCE4C2`
 
 ### Parameters

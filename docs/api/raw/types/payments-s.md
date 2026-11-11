@@ -12,6 +12,7 @@
 - [`StarGiftAuctionState`](#stargiftauctionstate)
 - [`StarGiftCollections`](#stargiftcollections)
 - [`StarGiftCollectionsNotModified`](#stargiftcollectionsnotmodified)
+- [`StarGiftDepositPayload`](#stargiftdepositpayload)
 - [`StarGifts`](#stargifts)
 - [`StarGiftsNotModified`](#stargiftsnotmodified)
 - [`StarGiftUpgradeAttributes`](#stargiftupgradeattributes)
@@ -44,7 +45,7 @@ Constructor of [`SavedInfo`](../base/payments-s.md#savedinfo).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `FB8FE43C`
 
 ### Parameters
@@ -85,7 +86,7 @@ Constructor of [`SavedStarGifts`](../base/payments-s.md#savedstargifts).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `95F389B1`
 
 ### Parameters
@@ -135,7 +136,7 @@ Constructor of [`StarGiftActiveAuctions`](../base/payments-s.md#stargiftactiveau
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `AEF6ABBC`
 
 ### Parameters
@@ -171,7 +172,7 @@ Constructor of [`StarGiftActiveAuctions`](../base/payments-s.md#stargiftactiveau
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `DB33DAD0`
 
 ### Parameters
@@ -205,7 +206,7 @@ Constructor of [`StarGiftAuctionAcquiredGifts`](../base/payments-s.md#stargiftau
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `7D5BD1F0`
 
 ### Parameters
@@ -249,7 +250,7 @@ Constructor of [`StarGiftAuctionState`](../base/payments-s.md#stargiftauctionsta
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6B39F4EC`
 
 ### Parameters
@@ -294,7 +295,7 @@ Constructor of [`StarGiftCollections`](../base/payments-s.md#stargiftcollections
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `8A2932F3`
 
 ### Parameters
@@ -324,12 +325,53 @@ Constructor of [`StarGiftCollections`](../base/payments-s.md#stargiftcollections
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A0BA4F17`
 
 ### Parameters
 
 No parameters required.
+
+Functions:
+    This object can be returned by 1 function.
+
+---
+
+## StarGiftDepositPayload
+
+**Qualified name:** `pyrogram.raw.types.payments.StarGiftDepositPayload`  
+**Constructor ID:** `0x725bb4eb`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    nft_address: str,
+    payload: bytes,
+    amount: int
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`StarGiftDepositPayload`](../base/payments-s.md#stargiftdepositpayload).
+
+### Details
+
+- Layer: `233`
+- ID: `725BB4EB`
+
+### Parameters
+
+- **`nft_address`** (`str`)
+  N/A
+
+- **`payload`** (`bytes`)
+  N/A
+
+- **`amount`** (`int` `64-bit`)
+  N/A
 
 Functions:
     This object can be returned by 1 function.
@@ -359,7 +401,7 @@ Constructor of [`StarGifts`](../base/payments-s.md#stargifts).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `2ED82995`
 
 ### Parameters
@@ -398,7 +440,7 @@ Constructor of [`StarGifts`](../base/payments-s.md#stargifts).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `A388A368`
 
 ### Parameters
@@ -427,7 +469,7 @@ Constructor of [`StarGiftUpgradeAttributes`](../base/payments-s.md#stargiftupgra
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `46C6E36F`
 
 ### Parameters
@@ -462,7 +504,7 @@ Constructor of [`StarGiftUpgradePreview`](../base/payments-s.md#stargiftupgradep
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `3DE1DFED`
 
 ### Parameters
@@ -498,7 +540,7 @@ Constructor of [`StarGiftWithdrawalUrl`](../base/payments-s.md#stargiftwithdrawa
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `84AA3A9C`
 
 ### Parameters
@@ -528,7 +570,7 @@ Constructor of [`StarsRevenueAdsAccountUrl`](../base/payments-s.md#starsrevenuea
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `394E7F21`
 
 ### Parameters
@@ -564,7 +606,7 @@ Constructor of [`StarsRevenueStats`](../base/payments-s.md#starsrevenuestats).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6C207376`
 
 ### Parameters
@@ -603,7 +645,7 @@ Constructor of [`StarsRevenueWithdrawalUrl`](../base/payments-s.md#starsrevenuew
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `1DAB80B7`
 
 ### Parameters
@@ -643,7 +685,7 @@ Constructor of [`StarsStatus`](../base/payments-s.md#starsstatus).
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `6C9CE8ED`
 
 ### Parameters
@@ -700,7 +742,7 @@ Constructor of [`SuggestedStarRefBots`](../base/payments-s.md#suggestedstarrefbo
 
 ### Details
 
-- Layer: `230`
+- Layer: `233`
 - ID: `B4D5D859`
 
 ### Parameters
