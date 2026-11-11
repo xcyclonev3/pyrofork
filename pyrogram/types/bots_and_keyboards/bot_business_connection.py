@@ -17,10 +17,16 @@
 #  along with Pyrogram.  If not, see <http://www.gnu.org/licenses/>.
 
 import datetime
+import logging
+from typing import Dict
+
 import pyrogram
-from pyrogram import raw, utils
+from pyrogram import raw, types, utils
+from pyrogram.errors import RPCError
 
 from ..object import Object
+
+log = logging.getLogger(__name__)
 
 
 class BotBusinessConnection(Object):
@@ -44,6 +50,9 @@ class BotBusinessConnection(Object):
 
         is_disabled (``bool``, *optional*):
             Whether the connection is disabled.
+
+        rights (:obj:`~pyrogram.types.BusinessBotRights`, *optional*):
+            The rights of the bot over the business account.
     """
     def __init__(
         self,
@@ -54,7 +63,8 @@ class BotBusinessConnection(Object):
         dc_id: int,
         date: "datetime.datetime",
         can_reply: bool = None,
-        is_disabled: bool = None
+        is_disabled: bool = None,
+        rights: "types.BusinessBotRights" = None
     ):
         super().__init__(client)
 
@@ -64,18 +74,37 @@ class BotBusinessConnection(Object):
         self.date = date
         self.can_reply = can_reply
         self.is_disabled = is_disabled
+        self.rights = rights
 
     @staticmethod
     async def _parse(
         client: "pyrogram.Client",
-        bot_connection: "raw.types.BotBusinessConnection"
+        bot_connection: "raw.types.BotBusinessConnection",
+        users: Dict[int, "raw.base.User"] = None
     ) -> "BotBusinessConnection":
+        # The user comes along with updates and answers: it's only asked for otherwise
+        user = types.User._parse(client, (users or {}).get(bot_connection.user_id))
+
+        if user is None:
+            try:
+                user = await client.get_users(bot_connection.user_id)
+            except RPCError as e:
+                log.warning("The user %s of a business connection can't be read: %r", bot_connection.user_id, e)
+
+        if user is None:
+            # Only its id is known, which is what queries through the connection need
+            user = types.User(id=bot_connection.user_id, client=client)
+
+        rights = types.BusinessBotRights._parse(bot_connection.rights)
+
         return BotBusinessConnection(
-            bot_connection_id = bot_connection.connection_id,
-            user = await client.get_users(bot_connection.user_id),
-            dc_id = bot_connection.dc_id,
-            date = utils.timestamp_to_datetime(bot_connection.date),
-            can_reply = bot_connection.can_reply,
-            is_disabled = bot_connection.disabled,
+            bot_connection_id=bot_connection.connection_id,
+            user=user,
+            dc_id=bot_connection.dc_id,
+            date=utils.timestamp_to_datetime(bot_connection.date),
+            # botBusinessConnection has no can_reply since its rights came
+            can_reply=rights.can_reply if rights else False,
+            is_disabled=bot_connection.disabled,
+            rights=rights,
             client=client
         )

@@ -41,6 +41,11 @@ from .internals import MsgId, MsgFactory
 
 log = logging.getLogger(__name__)
 
+# Queries that only wrap another one, which is the one errors and logs are about
+WRAPPERS = (
+    raw.functions.InvokeWithoutUpdates, raw.functions.InvokeWithTakeout, raw.functions.InvokeWithBusinessConnection
+)
+
 
 class Result:
     def __init__(self):
@@ -446,7 +451,8 @@ class Session:
                 raise TimeoutError("Request timed out")
 
             if isinstance(result, raw.types.RpcError):
-                if isinstance(data, (raw.functions.InvokeWithoutUpdates, raw.functions.InvokeWithTakeout)):
+                # The error is caused by the query, not by the wrappers around it
+                while isinstance(data, WRAPPERS):
                     data = data.query
 
                 RPCError.raise_it(result, type(data))
@@ -483,10 +489,10 @@ class Session:
         except asyncio.TimeoutError:
             pass
 
-        if isinstance(query, (raw.functions.InvokeWithoutUpdates, raw.functions.InvokeWithTakeout)):
-            inner_query = query.query
-        else:
-            inner_query = query
+        inner_query = query
+
+        while isinstance(inner_query, WRAPPERS):
+            inner_query = inner_query.query
 
         query_name = ".".join(inner_query.QUALNAME.split(".")[1:])
 

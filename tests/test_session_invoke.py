@@ -71,3 +71,37 @@ def test_a_retried_request_still_raises_flood_waits_over_its_sleep_threshold(mon
     result, slept = invoke_with_answers([OSError("reset"), errors.FloodWait(value=30)], monkeypatch, sleep_threshold=20)
 
     assert isinstance(result, errors.FloodWait) and 30 not in slept
+
+
+def test_logs_name_the_query_inside_its_wrappers(monkeypatch, caplog):
+    real_sleep = asyncio.sleep
+
+    async def fast_sleep(seconds, *args, **kwargs):
+        await real_sleep(0)
+
+    monkeypatch.setattr(asyncio, "sleep", fast_sleep)
+    answers = [errors.FloodWait(value=3), "answer"]
+
+    async def send(query, *args, **kwargs):
+        answer = answers.pop(0)
+
+        if isinstance(answer, Exception):
+            raise answer
+
+        return answer
+
+    async def main():
+        client = pyrogram.Client("invoke", api_id=1, api_hash="x", in_memory=True)
+        session = Session(client, 2, bytes(range(256)), False)
+        session.is_started.set()
+        session.send = send
+        query = raw.functions.InvokeWithoutUpdates(query=raw.functions.InvokeWithBusinessConnection(
+            connection_id="c", query=raw.functions.Ping(ping_id=1)
+        ))
+        return await session.invoke(query, sleep_threshold=10)
+
+    with caplog.at_level("WARNING"):
+        assert asyncio.run(main()) == "answer"
+
+    # Not the wrappers: the business connection used to be named instead of the query
+    assert 'required by "Ping"' in caplog.text

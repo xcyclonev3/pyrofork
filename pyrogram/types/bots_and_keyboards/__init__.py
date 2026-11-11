@@ -21,6 +21,7 @@ from .bot_access_settings import BotAccessSettings
 from .bot_allowed import BotAllowed
 from .bot_app import BotApp
 from .bot_business_connection import BotBusinessConnection
+from .business_bot_rights import BusinessBotRights
 from .bot_command import BotCommand
 from .bot_command_scope import BotCommandScope
 from .bot_command_scope_all_chat_administrators import BotCommandScopeAllChatAdministrators
@@ -70,6 +71,7 @@ __all__ = [
     "BotAllowed",
     "BotApp",
     "BotBusinessConnection",
+    "BusinessBotRights",
     "CallbackGame",
     "CallbackQuery",
     "CollectibleItemInfo",

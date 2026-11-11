@@ -290,10 +290,11 @@ class Dispatcher:
             )
 
         async def bot_business_connect_parser(update, users, chats):
-            return (
-                await pyrogram.types.BotBusinessConnection._parse(self.client, update.connection),
-                BotBusinessConnectHandler
-            )
+            connection = await pyrogram.types.BotBusinessConnection._parse(self.client, update.connection, users)
+            # Queries through the connection go to its data center (Client.invoke)
+            self.client.business_user_connection_cache[connection.bot_connection_id] = connection
+
+            return connection, BotBusinessConnectHandler
 
         async def purchased_paid_media_parser(update, users, chats):
             return (

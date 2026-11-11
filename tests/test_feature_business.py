@@ -399,3 +399,147 @@ def test_business_account_methods_through_the_real_invoke(media):
     assert [type(request) for request in wrapped] == [raw.functions.InvokeWithBusinessConnection] * 7
     assert {request.connection_id for request in wrapped} == {CONNECTION}
     assert wrapped[0].query.peer.write() == USER.write()
+
+
+def test_older_business_methods_through_the_real_invoke():
+    # They passed business_connection_id to Client.invoke(), which didn't take it: TypeError on every call
+    session = RecordingSession({
+        raw.functions.account.GetBotBusinessConnection: RAW_CONNECTION,
+        raw.functions.messages.DeleteMessages: raw.types.messages.AffectedMessages(pts=1, pts_count=1),
+        raw.functions.payments.GetStarsStatus: raw.types.payments.StarsStatus(
+            balance=raw.types.StarsAmount(amount=42, nanos=0), chats=[], users=[]
+        ),
+    })
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = session
+    client.is_connected = True
+
+    async def main():
+        await client.storage.open()
+        try:
+            return (
+                await client.delete_business_messages(CONNECTION, [1, 2]),
+                await client.get_business_account_star_balance(CONNECTION),
+                await client.get_business_connection(CONNECTION)
+            )
+        finally:
+            await client.storage.close()
+
+    deleted, balance, connection = asyncio.run(main())
+
+    assert balance == 42 and connection.user.id == 7 and connection.dc_id == 2
+    # The connection has no rights here: it can't reply
+    assert connection.can_reply is False and connection.rights is None
+    # The connection is read once to find its data center, and kept for the queries that follow;
+    # get_business_connection itself always asks Telegram
+    read, delete, read_for_balance, get_balance, read_again = session.sent
+    assert all(isinstance(r, raw.functions.account.GetBotBusinessConnection) for r in (read, read_for_balance, read_again))
+    assert isinstance(delete, raw.functions.InvokeWithBusinessConnection) and delete.connection_id == CONNECTION
+    assert isinstance(delete.query, raw.functions.messages.DeleteMessages) and delete.query.id == [1, 2]
+    assert isinstance(get_balance, raw.functions.InvokeWithBusinessConnection)
+    assert isinstance(get_balance.query, raw.functions.payments.GetStarsStatus)
+
+
+def test_a_business_connection_with_its_rights_and_without_asking_for_its_user():
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    update = roundtrip(raw.types.UpdateBotBusinessConnect(
+        connection=raw.types.BotBusinessConnection(
+            connection_id=CONNECTION, user_id=7, dc_id=4, date=0,
+            rights=raw.types.BusinessBotRights(reply=True, read_messages=True, transfer_stars=True)
+        ),
+        qts=1
+    ))
+
+    connection, _ = asyncio.run(client.dispatcher.update_parsers[type(update)](update, {7: roundtrip(RAW_BUSINESS_USER)}, {}))
+
+    rights = connection.rights
+    assert connection.user.first_name == "Jane" and connection.can_reply is True
+    assert (rights.can_reply, rights.can_read_messages, rights.can_transfer_stars) == (True, True, True)
+    assert rights.can_edit_bio is False and rights.can_manage_stories is False
+
+
+def test_invoke_wraps_a_query_for_a_business_connection():
+    session = RecordingSession({
+        raw.functions.account.GetBotBusinessConnection: RAW_CONNECTION,
+        raw.functions.messages.ReadHistory: AFFECTED_MESSAGES
+    })
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = session
+    client.is_connected = True
+
+    async def main():
+        await client.storage.open()
+        try:
+            await client.invoke(raw.functions.messages.ReadHistory(peer=raw.types.InputPeerSelf(), max_id=1),
+                                business_connection_id=CONNECTION)
+            await client.invoke(raw.functions.messages.ReadHistory(peer=raw.types.InputPeerSelf(), max_id=1))
+        finally:
+            await client.storage.close()
+
+    asyncio.run(main())
+
+    _, wrapped, plain = session.sent
+    assert isinstance(wrapped, raw.functions.InvokeWithBusinessConnection) and wrapped.connection_id == CONNECTION
+    assert isinstance(wrapped.query, raw.functions.messages.ReadHistory)
+    assert isinstance(plain, raw.functions.messages.ReadHistory)
+
+
+@pytest.mark.parametrize("dc_id, on_main", [(2, True), (4, False)], ids=["same data center", "other data center"])
+def test_queries_through_a_connection_go_to_its_data_center(monkeypatch, dc_id, on_main):
+    other = RecordingSession({raw.functions.messages.ReadHistory: AFFECTED_MESSAGES})
+    asked = []
+
+    async def get_session(client, session_dc_id, is_media=True):
+        asked.append((session_dc_id, is_media))
+        return other
+
+    monkeypatch.setattr("pyrogram.methods.messages.inline_session.get_session", get_session)
+    main = RecordingSession({raw.functions.messages.ReadHistory: AFFECTED_MESSAGES})
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = main
+    client.is_connected = True
+    # A connection already known from an update
+    client.business_user_connection_cache[CONNECTION] = types.BotBusinessConnection(
+        bot_connection_id=CONNECTION, user=types.User(id=7), dc_id=dc_id, date=None
+    )
+
+    async def main_():
+        await client.storage.open()
+        await client.storage.dc_id(2)
+        await client.fetch_peers([RAW_BUSINESS_USER])
+        try:
+            await client.read_business_message(CONNECTION, 7, 42)
+        finally:
+            await client.storage.close()
+
+    asyncio.run(main_())
+
+    assert (len(main.sent), len(other.sent)) == ((1, 0) if on_main else (0, 1))
+    assert asked == ([] if on_main else [(4, False)])
+
+
+def test_a_connection_that_cannot_be_read_leaves_queries_on_the_main_data_center():
+    class Refusing(RecordingSession):
+        async def invoke(self, query, *args, **kwargs):
+            if isinstance(query, raw.functions.account.GetBotBusinessConnection):
+                self.sent.append(query)
+                raise pyrogram.errors.BusinessConnectionInvalid()
+
+            return await super().invoke(query, *args, **kwargs)
+
+    session = Refusing({raw.functions.messages.ReadHistory: AFFECTED_MESSAGES})
+    client = pyrogram.Client("business", api_id=1, api_hash="x", in_memory=True)
+    client.session = session
+    client.is_connected = True
+
+    async def main():
+        await client.storage.open()
+        await client.fetch_peers([RAW_BUSINESS_USER])
+        try:
+            return await client.read_business_message(CONNECTION, 7, 42)
+        finally:
+            await client.storage.close()
+
+    # Telegram answers about the connection itself, on the main data center
+    assert asyncio.run(main()) is True
+    assert isinstance(session.sent[-1], raw.functions.InvokeWithBusinessConnection)

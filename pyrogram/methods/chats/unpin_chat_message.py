@@ -22,8 +22,6 @@ from typing import Union
 import pyrogram
 from pyrogram import raw
 
-from ..messages.inline_session import get_session
-
 
 class UnpinChatMessage:
     async def unpin_chat_message(
@@ -64,19 +62,8 @@ class UnpinChatMessage:
             unpin=True
         )
         
-        session = None
-        business_connection = None
         if business_connection_id:
-            business_connection = self.business_user_connection_cache[business_connection_id]
-            if not business_connection:
-                business_connection = await self.get_business_connection(business_connection_id)
-            session = await get_session(
-                self,
-                business_connection._raw.connection.dc_id
-            )
-
-        if business_connection_id:
-            await session.invoke(
+            await self.invoke(
                 raw.functions.InvokeWithBusinessConnection(
                     query=rpc,
                     connection_id=business_connection_id

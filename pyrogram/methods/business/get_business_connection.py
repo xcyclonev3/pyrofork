@@ -49,7 +49,11 @@ class GetBusinessConnection:
                     raw.types.UpdateBotBusinessConnect
                 )
             ):
-                return await types.BotBusinessConnection._parse(
+                connection = await types.BotBusinessConnection._parse(
                     client=self,
-                    bot_connection=i.connection
+                    bot_connection=i.connection,
+                    users={u.id: u for u in r.users}
                 )
+                self.business_user_connection_cache[business_connection_id] = connection
+
+                return connection

@@ -104,23 +104,15 @@ class SetBusinessAccountProfilePhoto:
 
         # As TDLib does for the Bot API, the photo isn't set through the business connection: the bot uploads it
         # and names the business account as the user whose photo it sets, so the account is read from the connection
-        r = await self.invoke(
-            raw.functions.account.GetBotBusinessConnection(
-                connection_id=business_connection_id
-            )
+        connection = (
+            self.business_user_connection_cache[business_connection_id]
+            or await self.get_business_connection(business_connection_id)
         )
 
-        user_id = next(
-            (
-                update.connection.user_id
-                for update in getattr(r, "updates", [])
-                if isinstance(update, raw.types.UpdateBotBusinessConnect)
-            ),
-            None
-        )
-
-        if user_id is None:
+        if connection is None:
             raise ValueError(f"The business connection {business_connection_id} wasn't found")
+
+        user_id = connection.user.id
 
         peer = await self.resolve_peer(user_id)
 
