@@ -199,6 +199,34 @@ class User(Object, Update):
         is_guard_bot (``bool``, *optional*):
             True, if the bot can be the guard bot of chats, approving the join requests of new members.
             For bots only.
+
+        can_join_groups (``bool``, *optional*):
+            True, if the bot can be added to groups.
+            For bots only.
+
+        can_read_all_group_messages (``bool``, *optional*):
+            True, if privacy mode is disabled for the bot.
+            For bots only.
+
+        supports_inline_queries (``bool``, *optional*):
+            True, if the bot supports inline queries.
+            For bots only.
+
+        inline_query_placeholder (``str``, *optional*):
+            Placeholder for inline queries, shown in the input field after the bot's username.
+            For bots that support inline queries only.
+
+        needs_inline_query_location (``bool``, *optional*):
+            True, if the bot requests the location of the user with every inline query.
+            For bots only.
+
+        has_main_web_app (``bool``, *optional*):
+            True, if the bot has a main Web App.
+            For bots only.
+
+        has_topic_sidebar (``bool``, *optional*):
+            True, if the topics of the private chat with the bot are shown in a sidebar.
+            For bots only.
     """
 
     def __init__(
@@ -242,7 +270,14 @@ class User(Object, Update):
         allows_users_to_create_topics: bool = None,
         can_manage_bots: bool = None,
         supports_guest_queries: bool = None,
-        is_guard_bot: bool = None
+        is_guard_bot: bool = None,
+        can_join_groups: bool = None,
+        can_read_all_group_messages: bool = None,
+        supports_inline_queries: bool = None,
+        inline_query_placeholder: str = None,
+        needs_inline_query_location: bool = None,
+        has_main_web_app: bool = None,
+        has_topic_sidebar: bool = None
     ):
         super().__init__(client)
 
@@ -284,6 +319,13 @@ class User(Object, Update):
         self.can_manage_bots = can_manage_bots
         self.supports_guest_queries = supports_guest_queries
         self.is_guard_bot = is_guard_bot
+        self.can_join_groups = can_join_groups
+        self.can_read_all_group_messages = can_read_all_group_messages
+        self.supports_inline_queries = supports_inline_queries
+        self.inline_query_placeholder = inline_query_placeholder
+        self.needs_inline_query_location = needs_inline_query_location
+        self.has_main_web_app = has_main_web_app
+        self.has_topic_sidebar = has_topic_sidebar
 
     @property
     def full_name(self) -> str:
@@ -370,6 +412,14 @@ class User(Object, Update):
             can_manage_bots=user.bot_can_manage_bots if user.bot else None,
             supports_guest_queries=user.bot_guestchat if user.bot else None,
             is_guard_bot=user.bot_guard if user.bot else None,
+            # As TDLib's userTypeBot: an inline placeholder, even an empty one, means inline mode
+            can_join_groups=not user.bot_nochats if user.bot else None,
+            can_read_all_group_messages=user.bot_chat_history if user.bot else None,
+            supports_inline_queries=user.bot_inline_placeholder is not None if user.bot else None,
+            inline_query_placeholder=user.bot_inline_placeholder or None if user.bot else None,
+            needs_inline_query_location=user.bot_inline_geo if user.bot else None,
+            has_main_web_app=user.bot_has_main_app if user.bot else None,
+            has_topic_sidebar=user.bot_forum_sidebar if user.bot else None,
             client=client
         )
 

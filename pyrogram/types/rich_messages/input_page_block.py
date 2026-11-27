@@ -343,23 +343,42 @@ class InputPageBlockBlockQuote(InputPageBlock):
 
 
 class InputPageBlockExpandableBlockQuote(InputPageBlock):
-    """An expandable block quote.
+    """An expandable block quote: of a text, or, since Bot API 10.5, of any blocks.
 
     Parameters:
-        text (:obj:`~pyrogram.types.RichText` | ``str``):
-            Quote text.
+        text (:obj:`~pyrogram.types.RichText` | ``str``, *optional*):
+            Quote text. Pass either *text* or *blocks*.
 
         credit (:obj:`~pyrogram.types.RichText` | ``str``, *optional*):
             Quote credit.
+
+        blocks (List of :obj:`~pyrogram.types.InputPageBlock`, *optional*):
+            Quote blocks, instead of *text*.
     """
 
-    def __init__(self, text: Union["RichText", str], credit: Union["RichText", str] = None):
+    def __init__(
+        self,
+        text: Union["RichText", str] = None,
+        credit: Union["RichText", str] = None,
+        blocks: List["InputPageBlock"] = None
+    ):
         super().__init__()
+
+        if (text is None) == (blocks is None):
+            raise ValueError("Pass either text or blocks")
 
         self.text = text
         self.credit = credit
+        self.blocks = blocks
 
     async def write(self, writer) -> "raw.base.PageBlock":
+        if self.blocks is not None:
+            return raw.types.PageBlockBlockquoteBlocks(
+                collapsed=True,
+                blocks=await write_blocks(writer, self.blocks),
+                caption=await write_rich_text(writer, self.credit)
+            )
+
         return raw.types.PageBlockBlockquote(
             collapsed=True,
             text=await write_rich_text(writer, self.text),

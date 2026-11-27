@@ -265,11 +265,18 @@ class PageBlock(Object):
 
         if isinstance(block, raw.types.PageBlockBlockquote):
             if block.collapsed:
-                return PageBlockExpandableBlockQuote(text=text(block.text), credit=credit(block.caption))
+                quote_text = text(block.text)
+
+                return PageBlockExpandableBlockQuote(
+                    blocks=[PageBlockParagraph(text=quote_text)], text=quote_text, credit=credit(block.caption)
+                )
 
             return PageBlockBlockQuote(blocks=[PageBlockParagraph(text=text(block.text))], credit=credit(block.caption))
 
         if isinstance(block, raw.types.PageBlockBlockquoteBlocks):
+            if block.collapsed:
+                return PageBlockExpandableBlockQuote(blocks=blocks(block.blocks), credit=credit(block.caption))
+
             return PageBlockBlockQuote(blocks=blocks(block.blocks), credit=credit(block.caption))
 
         if isinstance(block, raw.types.PageBlockPullquote):
@@ -643,16 +650,20 @@ class PageBlockExpandableBlockQuote(PageBlock):
     """An expandable block quote.
 
     Parameters:
-        text (:obj:`~pyrogram.types.RichText`):
-            Text of the quote.
+        blocks (List of :obj:`~pyrogram.types.PageBlock`):
+            Quote blocks.
+
+        text (:obj:`~pyrogram.types.RichText`, *optional*):
+            Text of the quote, when it's only a text (then also its only block).
 
         credit (:obj:`~pyrogram.types.RichText`, *optional*):
             Quote credit.
     """
 
-    def __init__(self, *, text: "RichText", credit: "RichText" = None):
+    def __init__(self, *, blocks: List["PageBlock"] = None, text: "RichText" = None, credit: "RichText" = None):
         super().__init__()
 
+        self.blocks = blocks
         self.text = text
         self.credit = credit
 

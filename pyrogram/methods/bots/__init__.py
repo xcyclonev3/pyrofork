@@ -53,7 +53,9 @@ from .set_chat_menu_button import SetChatMenuButton
 from .set_game_score import SetGameScore
 from .get_owned_bots import GetOwnedBots
 from .get_similar_bots import GetSimilarBots
+from .invite_users_to_bot import InviteUsersToBot
 from .set_managed_bot_access_settings import SetManagedBotAccessSettings
+from .set_my_settings import SetMySettings
 from .set_user_emoji_status import SetUserEmojiStatus
 from .share_chat_with_bot import ShareChatWithBot
 from .share_users_with_bot import ShareUsersWithBot
@@ -106,5 +108,7 @@ class Bots(
     RemoveChatVerification,
     SetUserEmojiStatus,
     SavePreparedInlineMessage,
+    SetMySettings,
+    InviteUsersToBot,
 ):
     pass

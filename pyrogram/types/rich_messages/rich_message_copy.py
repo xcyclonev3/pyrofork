@@ -283,7 +283,7 @@ class RichMessageCopyWriter:
 
         if isinstance(block, b.PageBlockBlockquoteBlocks):
             return b.PageBlockBlockquoteBlocks(
-                blocks=await self.blocks(block.blocks), caption=await self.text(block.caption)
+                collapsed=block.collapsed, blocks=await self.blocks(block.blocks), caption=await self.text(block.caption)
             )
 
         if isinstance(block, b.PageBlockList):

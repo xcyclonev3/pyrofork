@@ -990,6 +990,9 @@ class Message(Object, Update):
             elif isinstance(action, raw.types.MessageActionBotAllowed):
                 bot_allowed = types.BotAllowed._parse(client, action)
                 service_type = enums.MessageServiceType.BOT_ALLOWED
+            elif isinstance(action, raw.types.MessageActionBotInvite):
+                bot_allowed = types.BotAllowed(inviter=types.User._parse_id(client, users, action.inviter_id))
+                service_type = enums.MessageServiceType.BOT_ALLOWED
             elif isinstance(action, raw.types.MessageActionRequestedPeer) or isinstance(action, raw.types.MessageActionRequestedPeerSentMe):
                 chats_shared = await types.RequestedChats._parse(client, action)
                 service_type = enums.MessageServiceType.CHAT_SHARED

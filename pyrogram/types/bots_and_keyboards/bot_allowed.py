@@ -26,7 +26,8 @@ from ..object import Object
 
 class BotAllowed(Object):
     
-    """Contains information about a allowed bot.
+    """Contains information about a allowed bot: a user allowed it to write, or its owner invited the user to the
+    private chat with it.
 
     Parameters:
         attach_menu (``bool``, *optional*):
@@ -40,6 +41,10 @@ class BotAllowed(Object):
 
         app (:obj:`~pyrogram.types.BotApp`, *optional*):
             The app of the bot.
+
+        inviter (:obj:`~pyrogram.types.User`, *optional*):
+            The owner of the bot, if they invited the user to the private chat with the bot
+            (see :meth:`~pyrogram.Client.invite_users_to_bot`).
     """
     
     def __init__(
@@ -48,7 +53,8 @@ class BotAllowed(Object):
         attach_menu: Optional[bool] = None,
         from_request: Optional[bool] = None,
         domain: Optional[str] = None,
-        app: Optional["types.BotApp"] = None
+        app: Optional["types.BotApp"] = None,
+        inviter: Optional["types.User"] = None
     ):
         super().__init__()
     
@@ -56,6 +62,7 @@ class BotAllowed(Object):
         self.from_request = from_request
         self.domain = domain
         self.app = app
+        self.inviter = inviter
     
     @staticmethod
     def _parse(client: "pyrogram.Client", bot_allowed: "raw.types.BotAllowed") -> "BotAllowed":
