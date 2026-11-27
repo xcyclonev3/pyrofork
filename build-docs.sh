@@ -9,10 +9,12 @@ shift || true
 case "$action" in
     check)
         python3 compiler/docs/markdown.py --check "$@"
+        python3 compiler/docs/ai_reference.py --check
         python3 compiler/docs/validate.py
         ;;
     generate)
         python3 compiler/docs/markdown.py "$@"
+        python3 compiler/docs/ai_reference.py
         python3 compiler/docs/validate.py
         ;;
     *)

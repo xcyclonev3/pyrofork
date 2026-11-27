@@ -440,6 +440,11 @@ def rst_to_markdown(text: str, source_path: Path, output_path: Path) -> str:
     return "\n".join(output) + "\n"
 
 
+# Raw names as Python has them: the short names of raw objects of a namespace (pyrogram.raw.types.Messages for
+# pyrogram.raw.types.messages.Messages) only resolve links in docstrings, and stay out of the manifest
+RAW_QUALIFIED = set()
+
+
 def add_symbol(name: str, path: Path, target_anchor: str | None = None):
     SYMBOL_PATHS[name] = (path, target_anchor)
 
@@ -659,6 +664,7 @@ def build_pages():
                 group = f"{namespace}/{cls.name[0].lower()}"
                 output = DOCS / "api" / "raw" / area / f"{group.replace('/', '-')}.md"
                 qualified = f"pyrogram.raw.{area}.{namespace if namespace != 'root' else ''}.{cls.name}".replace("..", ".")
+                RAW_QUALIFIED.add(qualified)
                 add_symbol(qualified, output, slug(cls.name))
                 add_symbol(f"pyrogram.raw.{area}.{cls.name}", output, slug(cls.name))
                 add_symbol(cls.name, output, slug(cls.name))
@@ -769,6 +775,7 @@ def build_pages():
                 count = anchor_counts.get(base_anchor, 0)
                 anchor_counts[base_anchor] = count + 1
                 anchor = base_anchor if count == 0 else f"{base_anchor}-{count}"
+                RAW_QUALIFIED.add(qualified)
                 add_symbol(qualified, output, anchor)
                 add_symbol(f"pyrogram.raw.{area}.{name}", output, anchor)
                 add_symbol(name, output, anchor)
@@ -999,20 +1006,41 @@ def build_pages():
     body += "\n".join(f"- [{name}]({relative_link(api_path, target)})" for name, target in api_links)
     put(pages, api_path, page("API Reference", body))
 
+    # One short page per namespace, so that a reader (or an AI) opens only the one it needs
     manifest_path = DOCS / "api" / "manifest.md"
     inventory = sorted((name, target, anchor) for name, (target, anchor) in SYMBOL_PATHS.items()
-                       if name.startswith("pyrogram."))
+                       if name.startswith("pyrogram.")
+                       and (not name.startswith("pyrogram.raw.") or name in RAW_QUALIFIED
+                            or name.startswith("pyrogram.raw.core.")))
+    groups = defaultdict(list)
+    for name, target, anchor in inventory:
+        prefix, slug_name = manifest_group(name)
+        groups[(slug_name, prefix)].append((name[len(prefix):], target, anchor))
+    index_rows = []
+    for (slug_name, prefix), symbols in sorted(groups.items()):
+        group_path = DOCS / "api" / "symbols" / f"{slug_name}.md"
+        group_body = (f"Symbols of {code(prefix.rstrip('.'))}, without that prefix: {len(symbols)}.\n\n"
+                      + "\n".join(f"- [{code(short)}]({relative_link(group_path, target, anchor)})"
+                                   for short, target, anchor in symbols))
+        put(pages, group_path, page(f"API Manifest: {prefix.rstrip('.')}", group_body))
+        index_rows.append(f"| [{code(prefix.rstrip('.'))}]({relative_link(manifest_path, group_path)}) | {len(symbols)} |")
     manifest_body = (
         f"Generated from the Python source tree. The generator's `--check` mode compares this manifest and every "
-        f"generated page with the current source.\n\n**Qualified API symbols:** {len(inventory)}.\n\n"
-        "| Qualified symbol | Reference |\n| --- | --- |\n"
-    )
-    manifest_body += "\n".join(
-        f"| {code(name)} | [{target.relative_to(DOCS).as_posix()}]({relative_link(manifest_path, target, anchor)}) |"
-        for name, target, anchor in inventory
+        f"generated page with the current source.\n\n**Qualified API symbols:** {len(inventory)}. Each namespace "
+        f"has its own page.\n\n| Namespace | Symbols |\n| --- | --- |\n" + "\n".join(index_rows)
     )
     put(pages, manifest_path, page("Generated API Manifest", manifest_body))
     return pages
+
+
+def manifest_group(name: str) -> tuple[str, str]:
+    """The namespace of a qualified symbol in the manifest: its prefix and the name of its page."""
+    parts = name.split(".")
+    if parts[1] == "raw" and len(parts) > 3:
+        return f"pyrogram.raw.{parts[2]}.", f"raw-{parts[2]}"
+    if parts[1] in {"Client", "types", "errors", "enums", "filters", "handlers"} and len(parts) > 2:
+        return f"pyrogram.{parts[1]}.", parts[1].lower()
+    return "pyrogram.", "pyrogram"
 
 
 def build_generated_sources():
@@ -1058,6 +1086,7 @@ def main():
     args = parser.parse_args()
     build_generated_sources()
     SYMBOL_PATHS.clear()
+    RAW_QUALIFIED.clear()
     REFERENCE_DEFS.clear()
     return apply_pages(build_pages(), args.check)
 

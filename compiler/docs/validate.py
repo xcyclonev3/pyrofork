@@ -32,6 +32,7 @@ FENCE = chr(96) * 3
 FENCE_LINE = re.compile(r"^(\x60{3,}|~{3,})(.*)$")
 LINK = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 HTML_LINK = re.compile(r"(?:href|src)=\"([^\"]+)\"")
+INLINE_CODE = re.compile(r"(\x60+)[^\n]*?\1")
 HEADING = re.compile(r"^#{1,6}\s+(.+?)\s*#*\s*$")
 RST = re.compile(r"^\s*\.\.\s+[a-zA-Z0-9_-]+\s*:{1,2}(?:\s|$)|:[a-zA-Z][a-zA-Z0-9_-]*:`")
 
@@ -100,7 +101,7 @@ def local_target(source: Path, url: str) -> tuple[Path | None, str | None]:
 
 
 def main() -> int:
-    files = sorted({ROOT / "README.md", *DOCS.rglob("*.md")})
+    files = sorted({ROOT / "README.md", ROOT / "AI_GUIDE.md", *DOCS.rglob("*.md")})
     errors: list[str] = []
     for path in files:
         rel = path.relative_to(ROOT)
@@ -155,8 +156,10 @@ def main() -> int:
         if h1 != 1:
             errors.append(f"{rel}: expected one H1, found {h1}")
 
-        urls = [match.group(1) for match in LINK.finditer(text)]
-        urls.extend(match.group(1) for match in HTML_LINK.finditer(text))
+        # Markdown shown in inline code (`[text](url)`) is not a link
+        linked_text = INLINE_CODE.sub("", text)
+        urls = [match.group(1) for match in LINK.finditer(linked_text)]
+        urls.extend(match.group(1) for match in HTML_LINK.finditer(linked_text))
         for url in urls:
             target, fragment = local_target(path, url)
             if target is None:
