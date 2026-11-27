@@ -11,6 +11,10 @@
 - [`StarGiftAuctionState`](#stargiftauctionstate)
 - [`StarGiftCollections`](#stargiftcollections)
 - [`StarGiftDepositPayload`](#stargiftdepositpayload)
+- [`StarGiftOnchainOfferTx`](#stargiftonchainoffertx)
+- [`StarGiftOnchainOfferTxInitState`](#stargiftonchainoffertxinitstate)
+- [`StarGiftOnchainOfferTxMessage`](#stargiftonchainoffertxmessage)
+- [`StarGiftOnchainSalePayload`](#stargiftonchainsalepayload)
 - [`StarGifts`](#stargifts)
 - [`StarGiftUpgradeAttributes`](#stargiftupgradeattributes)
 - [`StarGiftUpgradePreview`](#stargiftupgradepreview)
@@ -158,6 +162,80 @@ Constructors:
 
 Functions:
     This object can be returned by 1 function.
+
+---
+
+## StarGiftOnchainOfferTx
+
+**Qualified name:** `pyrogram.raw.base.payments.StarGiftOnchainOfferTx`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+Functions:
+    This object can be returned by 3 functions.
+
+---
+
+## StarGiftOnchainOfferTxInitState
+
+**Qualified name:** `pyrogram.raw.base.payments.StarGiftOnchainOfferTxInitState`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+---
+
+## StarGiftOnchainOfferTxMessage
+
+**Qualified name:** `pyrogram.raw.base.payments.StarGiftOnchainOfferTxMessage`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+---
+
+## StarGiftOnchainSalePayload
+
+**Qualified name:** `pyrogram.raw.base.payments.StarGiftOnchainSalePayload`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 2 constructors available.
+
+Functions:
+    This object can be returned by 3 functions.
 
 ---
 

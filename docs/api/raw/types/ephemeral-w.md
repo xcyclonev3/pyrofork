@@ -23,7 +23,7 @@ Constructor of [`WelcomeMessages`](../base/ephemeral-w.md#welcomemessages).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `104FC872`
 
 ### Parameters
@@ -56,7 +56,7 @@ Constructor of [`WelcomeMessages`](../base/ephemeral-w.md#welcomemessages).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `59FFDB31`
 
 ### Parameters

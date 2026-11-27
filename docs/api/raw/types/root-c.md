@@ -139,7 +139,7 @@ Constructor of [`CdnConfig`](../base/root-c.md#cdnconfig).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5725E40A`
 
 ### Parameters
@@ -173,7 +173,7 @@ Constructor of [`CdnPublicKey`](../base/root-c.md#cdnpublickey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C982EABA`
 
 ### Parameters
@@ -258,7 +258,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7AD15240`
 
 ### Parameters
@@ -447,7 +447,7 @@ Constructor of [`ChannelAdminLogEvent`](../base/root-c.md#channeladminlogevent).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1FAD68CD`
 
 ### Parameters
@@ -487,7 +487,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `55188A2E`
 
 ### Parameters
@@ -521,7 +521,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BE4E0EF8`
 
 ### Parameters
@@ -555,7 +555,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3EA9FEB1`
 
 ### Parameters
@@ -589,7 +589,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `46D840AB`
 
 ### Parameters
@@ -623,7 +623,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6E941A38`
 
 ### Parameters
@@ -657,7 +657,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `50C7AC8`
 
 ### Parameters
@@ -691,7 +691,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E6B76AE`
 
 ### Parameters
@@ -725,7 +725,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5796E780`
 
 ### Parameters
@@ -759,7 +759,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `434BD2AF`
 
 ### Parameters
@@ -793,7 +793,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5E477B25`
 
 ### Parameters
@@ -827,7 +827,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B1C3CAA7`
 
 ### Parameters
@@ -861,7 +861,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E6DFB825`
 
 ### Parameters
@@ -895,7 +895,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6A4AFC38`
 
 ### Parameters
@@ -929,7 +929,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F04FB3A9`
 
 ### Parameters
@@ -963,7 +963,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `31BB5D52`
 
 ### Parameters
@@ -993,7 +993,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `58707D28`
 
 ### Parameters
@@ -1024,7 +1024,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2DF5FC0A`
 
 ### Parameters
@@ -1054,7 +1054,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `42E047BB`
 
 ### Parameters
@@ -1081,7 +1081,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AE168909`
 
 ### Parameters
@@ -1108,7 +1108,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DB9F9140`
 
 ### Parameters
@@ -1139,7 +1139,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `709B2405`
 
 ### Parameters
@@ -1173,7 +1173,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F06FE208`
 
 ### Parameters
@@ -1203,7 +1203,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5A50FCA4`
 
 ### Parameters
@@ -1234,7 +1234,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E90EBB59`
 
 ### Parameters
@@ -1264,7 +1264,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `410A134E`
 
 ### Parameters
@@ -1296,7 +1296,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5806B4EC`
 
 ### Parameters
@@ -1329,7 +1329,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E31C34D8`
 
 ### Parameters
@@ -1356,7 +1356,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `183040D3`
 
 ### Parameters
@@ -1386,7 +1386,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FE9FC158`
 
 ### Parameters
@@ -1420,7 +1420,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AFB6144A`
 
 ### Parameters
@@ -1450,7 +1450,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F89777F2`
 
 ### Parameters
@@ -1476,7 +1476,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F92424D2`
 
 ### Parameters
@@ -1507,7 +1507,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `64642DB3`
 
 ### Parameters
@@ -1541,7 +1541,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D5676710`
 
 ### Parameters
@@ -1575,7 +1575,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E6D83D7E`
 
 ### Parameters
@@ -1605,7 +1605,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E64429C0`
 
 ### Parameters
@@ -1632,7 +1632,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E7F6847`
 
 ### Parameters
@@ -1663,7 +1663,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5D8D353B`
 
 ### Parameters
@@ -1693,7 +1693,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `278F2868`
 
 ### Parameters
@@ -1720,7 +1720,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `23209745`
 
 ### Parameters
@@ -1747,7 +1747,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8F079643`
 
 ### Parameters
@@ -1774,7 +1774,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `64F36DFC`
 
 ### Parameters
@@ -1801,7 +1801,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C517F77E`
 
 ### Parameters
@@ -1828,7 +1828,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2CC6383`
 
 ### Parameters
@@ -1855,7 +1855,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `56D6A247`
 
 ### Parameters
@@ -1882,7 +1882,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1B7907AE`
 
 ### Parameters
@@ -1909,7 +1909,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CB2AC766`
 
 ### Parameters
@@ -1936,7 +1936,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5F5C95F1`
 
 ### Parameters
@@ -1963,7 +1963,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `60A79C79`
 
 ### Parameters
@@ -1990,7 +1990,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `26AE0971`
 
 ### Parameters
@@ -2021,7 +2021,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `53909779`
 
 ### Parameters
@@ -2051,7 +2051,7 @@ Constructor of [`ChannelAdminLogEventAction`](../base/root-c.md#channeladminloge
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E9E82C18`
 
 ### Parameters
@@ -2100,7 +2100,7 @@ Constructor of [`ChannelAdminLogEventsFilter`](../base/root-c.md#channeladminlog
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EA107AE4`
 
 ### Parameters
@@ -2193,7 +2193,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `17D493D5`
 
 ### Parameters
@@ -2309,7 +2309,7 @@ Constructor of [`ChatFull`](../base/messages-c.md#chatfull).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C4C4DD40`
 
 ### Parameters
@@ -2544,7 +2544,7 @@ Constructor of [`ChannelLocation`](../base/root-c.md#channellocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `209B82DB`
 
 ### Parameters
@@ -2574,7 +2574,7 @@ Constructor of [`ChannelLocation`](../base/root-c.md#channellocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BFB5AD8B`
 
 ### Parameters
@@ -2604,7 +2604,7 @@ Constructor of [`ChannelMessagesFilter`](../base/root-c.md#channelmessagesfilter
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CD77D957`
 
 ### Parameters
@@ -2634,7 +2634,7 @@ Constructor of [`ChannelMessagesFilter`](../base/root-c.md#channelmessagesfilter
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `94D42EE7`
 
 ### Parameters
@@ -2666,7 +2666,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1BD54456`
 
 ### Parameters
@@ -2712,7 +2712,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `34C3BB53`
 
 ### Parameters
@@ -2768,7 +2768,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D5F0AD91`
 
 ### Parameters
@@ -2815,7 +2815,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2FE601D3`
 
 ### Parameters
@@ -2848,7 +2848,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1B03F006`
 
 ### Parameters
@@ -2875,7 +2875,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B4608969`
 
 ### Parameters
@@ -2901,7 +2901,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1427A5E1`
 
 ### Parameters
@@ -2928,7 +2928,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B0D1865B`
 
 ### Parameters
@@ -2954,7 +2954,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BB6AE88D`
 
 ### Parameters
@@ -2989,7 +2989,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A9478A1A`
 
 ### Parameters
@@ -3031,7 +3031,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A3B54985`
 
 ### Parameters
@@ -3062,7 +3062,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E04B5CEB`
 
 ### Parameters
@@ -3092,7 +3092,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DE3F3C79`
 
 ### Parameters
@@ -3118,7 +3118,7 @@ Constructor of [`ChannelParticipantsFilter`](../base/root-c.md#channelparticipan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `656AC4B`
 
 ### Parameters
@@ -3162,7 +3162,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `41CBF256`
 
 ### Parameters
@@ -3252,7 +3252,7 @@ Constructor of [`ChatAdminRights`](../base/root-c.md#chatadminrights).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5FB224D5`
 
 ### Parameters
@@ -3338,7 +3338,7 @@ Constructor of [`ChatAdminWithInvites`](../base/root-c.md#chatadminwithinvites).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F2ECEF23`
 
 ### Parameters
@@ -3397,7 +3397,7 @@ Constructor of [`ChatBannedRights`](../base/root-c.md#chatbannedrights).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9F120418`
 
 ### Parameters
@@ -3493,7 +3493,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `29562865`
 
 ### Parameters
@@ -3524,7 +3524,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6592A1A7`
 
 ### Parameters
@@ -3577,7 +3577,7 @@ Constructor of [`ChatFull`](../base/messages-c.md#chatfull).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2633421B`
 
 ### Parameters
@@ -3684,7 +3684,7 @@ Constructor of [`ChatInvite`](../base/root-c.md#chatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5C9D3702`
 
 ### Parameters
@@ -3765,7 +3765,7 @@ Constructor of [`ChatInvite`](../base/root-c.md#chatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5A686D7C`
 
 ### Parameters
@@ -3811,7 +3811,7 @@ Constructor of [`ExportedChatInvite`](../base/messages-e.md#exportedchatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A22CBD96`
 
 ### Parameters
@@ -3888,7 +3888,7 @@ Constructor of [`ChatInviteImporter`](../base/root-c.md#chatinviteimporter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8C5ADFD9`
 
 ### Parameters
@@ -3934,7 +3934,7 @@ Constructor of [`ChatInvite`](../base/root-c.md#chatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `61695CB0`
 
 ### Parameters
@@ -3967,7 +3967,7 @@ Constructor of [`ExportedChatInvite`](../base/messages-e.md#exportedchatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ED107AB7`
 
 ### Parameters
@@ -3996,7 +3996,7 @@ Constructor of [`ChatOnlines`](../base/root-c.md#chatonlines).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F041E250`
 
 ### Parameters
@@ -4032,7 +4032,7 @@ Constructor of [`ChatParticipant`](../base/root-c.md#chatparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `38E79FDE`
 
 ### Parameters
@@ -4074,7 +4074,7 @@ Constructor of [`ChatParticipant`](../base/root-c.md#chatparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `360D5D2`
 
 ### Parameters
@@ -4114,7 +4114,7 @@ Constructor of [`ChatParticipant`](../base/root-c.md#chatparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E1F867B8`
 
 ### Parameters
@@ -4149,7 +4149,7 @@ Constructor of [`ChatParticipants`](../base/root-c.md#chatparticipants).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3CBC93F8`
 
 ### Parameters
@@ -4186,7 +4186,7 @@ Constructor of [`ChatParticipants`](../base/root-c.md#chatparticipants).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8763D3E1`
 
 ### Parameters
@@ -4222,7 +4222,7 @@ Constructor of [`ChatPhoto`](../base/root-c.md#chatphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1C6E1C11`
 
 ### Parameters
@@ -4258,7 +4258,7 @@ Constructor of [`ChatPhoto`](../base/root-c.md#chatphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `37C1011C`
 
 ### Parameters
@@ -4284,7 +4284,7 @@ Constructor of [`ChatReactions`](../base/root-c.md#chatreactions).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `52928BCA`
 
 ### Parameters
@@ -4311,7 +4311,7 @@ Constructor of [`ChatReactions`](../base/root-c.md#chatreactions).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EAFC32BC`
 
 ### Parameters
@@ -4337,7 +4337,7 @@ Constructor of [`ChatReactions`](../base/root-c.md#chatreactions).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `661D4037`
 
 ### Parameters
@@ -4364,7 +4364,7 @@ Constructor of [`ChatTheme`](../base/root-c.md#chattheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C3DFFC04`
 
 ### Parameters
@@ -4395,7 +4395,7 @@ Constructor of [`ChatTheme`](../base/root-c.md#chattheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3458F9C8`
 
 ### Parameters
@@ -4431,7 +4431,7 @@ Constructor of [`ClientDHInnerData`](../base/root-c.md#clientdhinnerdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6643B654`
 
 ### Parameters
@@ -4478,7 +4478,7 @@ Constructor of [`CodeSettings`](../base/root-c.md#codesettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AD253D78`
 
 ### Parameters
@@ -4542,7 +4542,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `65EFE954`
 
 ### Parameters
@@ -4604,7 +4604,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FD3CDAB8`
 
 ### Parameters
@@ -4623,7 +4623,7 @@ Constructor of [`Chat`](../base/root-c.md#chat).
 ## CommunityFull
 
 **Qualified name:** `pyrogram.raw.types.CommunityFull`  
-**Constructor ID:** `0xcbb7a507`
+**Constructor ID:** `0x706702fb`
 
 ### Constructor
 
@@ -4634,6 +4634,7 @@ def __init__(
     about: str,
     chat_photo: 'raw.base.Photo',
     linked_peers: List['raw.base.CommunityPeer'],
+    notify_settings: 'raw.base.PeerNotifySettings' = None,
     admins_count: Optional[int] = None,
     kicked_count: Optional[int] = None,
     peer_link_requests_pending: Optional[int] = None
@@ -4646,8 +4647,8 @@ Constructor of [`ChatFull`](../base/messages-c.md#chatfull).
 
 ### Details
 
-- Layer: `233`
-- ID: `CBB7A507`
+- Layer: `234`
+- ID: `706702FB`
 
 ### Parameters
 
@@ -4661,6 +4662,9 @@ Constructor of [`ChatFull`](../base/messages-c.md#chatfull).
   N/A
 
 - **`linked_peers`** (List of [`CommunityPeer`](../base/root-c.md#communitypeer))
+  N/A
+
+- **`notify_settings`** ([`PeerNotifySettings`](../base/root-p.md#peernotifysettings), *optional*)
   N/A
 
 - **`admins_count`** (`int` `32-bit`, *optional*)
@@ -4696,7 +4700,7 @@ Constructor of [`CommunityPeer`](../base/root-c.md#communitypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `76141EBD`
 
 ### Parameters
@@ -4735,7 +4739,7 @@ Constructor of [`CommunityPeerRequest`](../base/root-c.md#communitypeerrequest).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7BEAFA85`
 
 ### Parameters
@@ -4800,6 +4804,7 @@ def __init__(
     revoke_pm_inbox: Optional[bool] = None,
     blocked_mode: Optional[bool] = None,
     force_try_ipv6: Optional[bool] = None,
+    fpnv_allowed: Optional[bool] = None,
     tmp_sessions: Optional[int] = None,
     autoupdate_url_prefix: Optional[str] = None,
     gif_search_username: Optional[str] = None,
@@ -4820,7 +4825,7 @@ Constructor of [`Config`](../base/root-c.md#config).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CC1A241E`
 
 ### Parameters
@@ -4933,6 +4938,9 @@ Constructor of [`Config`](../base/root-c.md#config).
 - **`force_try_ipv6`** (`bool`, *optional*)
   N/A
 
+- **`fpnv_allowed`** (`bool`, *optional*)
+  N/A
+
 - **`tmp_sessions`** (`int` `32-bit`, *optional*)
   N/A
 
@@ -4996,7 +5004,7 @@ Constructor of [`ConnectedBot`](../base/root-c.md#connectedbot).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `33ED001`
 
 ### Parameters
@@ -5048,7 +5056,7 @@ Constructor of [`ConnectedBotStarRef`](../base/root-c.md#connectedbotstarref).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `19A13F71`
 
 ### Parameters
@@ -5100,7 +5108,7 @@ Constructor of [`Contact`](../base/root-c.md#contact).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `145ADE0B`
 
 ### Parameters
@@ -5134,7 +5142,7 @@ Constructor of [`ContactBirthday`](../base/root-c.md#contactbirthday).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1D998733`
 
 ### Parameters
@@ -5168,7 +5176,7 @@ Constructor of [`ContactStatus`](../base/root-c.md#contactstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `16D9703B`
 
 ### Parameters
@@ -5205,7 +5213,7 @@ Constructor of [`CurrencyRate`](../base/root-c.md#currencyrate).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `30D9743C`
 
 ### Parameters

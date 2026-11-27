@@ -50,7 +50,7 @@ Constructor of [`LabeledPrice`](../base/root-l.md#labeledprice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CB296BF8`
 
 ### Parameters
@@ -86,7 +86,7 @@ Constructor of [`LangPackDifference`](../base/root-l.md#langpackdifference).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F385C1F6`
 
 ### Parameters
@@ -138,7 +138,7 @@ Constructor of [`LangPackLanguage`](../base/root-l.md#langpacklanguage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EECA5CE3`
 
 ### Parameters
@@ -202,7 +202,7 @@ Constructor of [`LangPackString`](../base/root-l.md#langpackstring).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CAD181F6`
 
 ### Parameters
@@ -235,7 +235,7 @@ Constructor of [`LangPackString`](../base/root-l.md#langpackstring).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2979EEB2`
 
 ### Parameters
@@ -274,7 +274,7 @@ Constructor of [`LangPackString`](../base/root-l.md#langpackstring).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C47AC9F`
 
 ### Parameters

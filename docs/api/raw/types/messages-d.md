@@ -56,7 +56,7 @@ Constructor of [`DhConfig`](../base/messages-d.md#dhconfig).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2C221EDD`
 
 ### Parameters
@@ -95,7 +95,7 @@ Constructor of [`DhConfig`](../base/messages-d.md#dhconfig).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C0E24635`
 
 ### Parameters
@@ -129,7 +129,7 @@ Constructor of [`DialogFilters`](../base/messages-d.md#dialogfilters).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2AD93719`
 
 ### Parameters
@@ -148,7 +148,7 @@ Functions:
 ## Dialogs
 
 **Qualified name:** `pyrogram.raw.types.messages.Dialogs`  
-**Constructor ID:** `0x15ba6c40`
+**Constructor ID:** `0x2dfdd993`
 
 ### Constructor
 
@@ -158,7 +158,8 @@ def __init__(
     dialogs: List['raw.base.Dialog'],
     messages: List['raw.base.Message'],
     chats: List['raw.base.Chat'],
-    users: List['raw.base.User']
+    users: List['raw.base.User'],
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -168,8 +169,8 @@ Constructor of [`Dialogs`](../base/messages-d.md#dialogs).
 
 ### Details
 
-- Layer: `233`
-- ID: `15BA6C40`
+- Layer: `234`
+- ID: `2DFDD993`
 
 ### Parameters
 
@@ -183,6 +184,9 @@ Constructor of [`Dialogs`](../base/messages-d.md#dialogs).
   N/A
 
 - **`users`** (List of [`User`](../base/root-u.md#user))
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:
@@ -207,7 +211,7 @@ Constructor of [`Dialogs`](../base/messages-d.md#dialogs).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F0E3E596`
 
 ### Parameters
@@ -223,7 +227,7 @@ Functions:
 ## DialogsSlice
 
 **Qualified name:** `pyrogram.raw.types.messages.DialogsSlice`  
-**Constructor ID:** `0x71e094f3`
+**Constructor ID:** `0xd1747044`
 
 ### Constructor
 
@@ -234,7 +238,8 @@ def __init__(
     dialogs: List['raw.base.Dialog'],
     messages: List['raw.base.Message'],
     chats: List['raw.base.Chat'],
-    users: List['raw.base.User']
+    users: List['raw.base.User'],
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -244,8 +249,8 @@ Constructor of [`Dialogs`](../base/messages-d.md#dialogs).
 
 ### Details
 
-- Layer: `233`
-- ID: `71E094F3`
+- Layer: `234`
+- ID: `D1747044`
 
 ### Parameters
 
@@ -262,6 +267,9 @@ Constructor of [`Dialogs`](../base/messages-d.md#dialogs).
   N/A
 
 - **`users`** (List of [`User`](../base/root-u.md#user))
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:
@@ -295,7 +303,7 @@ Constructor of [`DiscussionMessage`](../base/messages-d.md#discussionmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A6341782`
 
 ### Parameters

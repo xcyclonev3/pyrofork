@@ -4,6 +4,7 @@
 
 ## Contents
 
+- [`WalletOnchainGiftAction`](#walletonchaingiftaction)
 - [`WalletOwnershipProof`](#walletownershipproof)
 - [`WalletState`](#walletstate)
 - [`WalletTransaction`](#wallettransaction)
@@ -19,6 +20,23 @@
 - [`WebViewMessageSent`](#webviewmessagesent)
 - [`WebViewResult`](#webviewresult)
 - [`WidgetQueryType`](#widgetquerytype)
+
+## WalletOnchainGiftAction
+
+**Qualified name:** `pyrogram.raw.base.WalletOnchainGiftAction`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 8 constructors available.
+
+---
 
 ## WalletOwnershipProof
 
@@ -87,7 +105,7 @@ def __init__(): ...
 Telegram API base type.
 
 Constructors:
-    This base type has 6 constructors available.
+    This base type has 7 constructors available.
 
 ---
 

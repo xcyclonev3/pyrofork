@@ -42,7 +42,7 @@ Constructor of [`CodeType`](../base/auth-c.md#codetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `741CD3E3`
 
 ### Parameters
@@ -68,7 +68,7 @@ Constructor of [`CodeType`](../base/auth-c.md#codetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `226CCEFB`
 
 ### Parameters
@@ -94,7 +94,7 @@ Constructor of [`CodeType`](../base/auth-c.md#codetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6ED998C`
 
 ### Parameters
@@ -120,7 +120,7 @@ Constructor of [`CodeType`](../base/auth-c.md#codetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D61AD6EE`
 
 ### Parameters
@@ -146,7 +146,7 @@ Constructor of [`CodeType`](../base/auth-c.md#codetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `72A3158C`
 
 ### Parameters

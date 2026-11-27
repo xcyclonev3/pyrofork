@@ -56,7 +56,7 @@ Constructors:
     This base type has 7 constructors available.
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -96,7 +96,7 @@ Constructors:
     This base type has 2 constructors available.
 
 Functions:
-    This object can be returned by 10 functions.
+    This object can be returned by 11 functions.
 
 ---
 

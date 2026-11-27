@@ -58,7 +58,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7F1D072F`
 
 ### Parameters
@@ -101,7 +101,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F731A9F4`
 
 ### Parameters
@@ -140,7 +140,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7F4B690A`
 
 ### Parameters
@@ -172,7 +172,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5B118126`
 
 ### Parameters
@@ -205,7 +205,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E306D3A`
 
 ### Parameters
@@ -241,7 +241,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `36E5BF4D`
 
 ### Parameters
@@ -273,7 +273,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `36A73F77`
 
 ### Parameters
@@ -306,7 +306,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1720B4D8`
 
 ### Parameters
@@ -343,7 +343,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9EC44F93`
 
 ### Parameters
@@ -383,7 +383,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BA4A3B5B`
 
 ### Parameters
@@ -418,7 +418,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5A954C0`
 
 ### Parameters
@@ -447,7 +447,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `55A5BB66`
 
 ### Parameters
@@ -481,7 +481,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3B1ADF37`
 
 ### Parameters
@@ -521,7 +521,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E7841F0`
 
 ### Parameters
@@ -560,7 +560,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8B716587`
 
 ### Parameters
@@ -592,7 +592,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `60331907`
 
 ### Parameters
@@ -626,7 +626,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `78337739`
 
 ### Parameters
@@ -667,7 +667,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FC78AF9B`
 
 ### Parameters
@@ -705,7 +705,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4B0C8C0F`
 
 ### Parameters
@@ -739,7 +739,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5A6D7395`
 
 ### Parameters
@@ -778,7 +778,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DDBCD819`
 
 ### Parameters
@@ -815,7 +815,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3F64C076`
 
 ### Parameters
@@ -854,7 +854,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4067C5E6`
 
 ### Parameters
@@ -886,7 +886,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CF1592DB`
 
 ### Parameters
@@ -919,7 +919,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `12CBF0C4`
 
 ### Parameters
@@ -961,7 +961,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `53618BCE`
 
 ### Parameters
@@ -1016,7 +1016,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BA9EE679`
 
 ### Parameters
@@ -1056,7 +1056,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F64DAF43`
 
 ### Parameters
@@ -1100,7 +1100,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C9E01E7B`
 
 ### Parameters
@@ -1158,7 +1158,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `413A3E73`
 
 ### Parameters
@@ -1218,7 +1218,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `894CC99C`
 
 ### Parameters
@@ -1273,7 +1273,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `269DC2C1`
 
 ### Parameters

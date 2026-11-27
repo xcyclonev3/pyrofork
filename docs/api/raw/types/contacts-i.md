@@ -25,7 +25,7 @@ Constructor of [`ImportedContacts`](../base/contacts-i.md#importedcontacts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `77D01C3B`
 
 ### Parameters

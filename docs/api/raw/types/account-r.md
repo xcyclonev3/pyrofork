@@ -38,7 +38,7 @@ Constructor of [`ResetPasswordResult`](../base/account-r.md#resetpasswordresult)
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E3779861`
 
 ### Parameters
@@ -68,7 +68,7 @@ Constructor of [`ResetPasswordResult`](../base/account-r.md#resetpasswordresult)
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E926D63E`
 
 ### Parameters
@@ -97,7 +97,7 @@ Constructor of [`ResetPasswordResult`](../base/account-r.md#resetpasswordresult)
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E9EFFC7D`
 
 ### Parameters
@@ -134,7 +134,7 @@ Constructor of [`ResolvedBusinessChatLinks`](../base/account-r.md#resolvedbusine
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9A23AF21`
 
 ### Parameters

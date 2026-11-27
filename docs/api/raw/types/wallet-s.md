@@ -23,7 +23,7 @@ Constructor of [`SecretPhraseParts`](../base/wallet-s.md#secretphraseparts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E6D0EF01`
 
 ### Parameters

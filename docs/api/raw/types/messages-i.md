@@ -24,7 +24,7 @@ Constructor of [`InactiveChats`](../base/messages-i.md#inactivechats).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A927FEC5`
 
 ### Parameters
@@ -64,7 +64,7 @@ Constructor of [`InvitedUsers`](../base/messages-i.md#invitedusers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7F5DEFA6`
 
 ### Parameters

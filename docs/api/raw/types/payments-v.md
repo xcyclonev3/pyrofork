@@ -23,7 +23,7 @@ Constructor of [`ValidatedRequestedInfo`](../base/payments-v.md#validatedrequest
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D1451883`
 
 ### Parameters

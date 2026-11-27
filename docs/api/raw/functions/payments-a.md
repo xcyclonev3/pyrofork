@@ -2,6 +2,58 @@
 
 # Raw Functions — Payments — A
 
+## Contents
+
+- [AcceptStarGiftOnchainOffer](#acceptstargiftonchainoffer)
+  - [Constructor](#constructor)
+  - [Details](#details)
+  - [Parameters](#parameters)
+  - [Returns](#returns)
+- [ApplyGiftCode](#applygiftcode)
+  - [Constructor](#constructor-1)
+  - [Details](#details-1)
+  - [Parameters](#parameters-1)
+  - [Returns](#returns-1)
+- [AssignAppStoreTransaction](#assignappstoretransaction)
+  - [Constructor](#constructor-2)
+  - [Details](#details-2)
+  - [Parameters](#parameters-2)
+  - [Returns](#returns-2)
+- [AssignPlayMarketTransaction](#assignplaymarkettransaction)
+  - [Constructor](#constructor-3)
+  - [Details](#details-3)
+  - [Parameters](#parameters-3)
+  - [Returns](#returns-3)
+
+## AcceptStarGiftOnchainOffer
+
+**Qualified name:** `pyrogram.raw.functions.payments.AcceptStarGiftOnchainOffer`  
+**Constructor ID:** `0xfbba9ede`
+
+### Constructor
+
+```python
+def __init__(*, offer_msg_id: int) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `FBBA9EDE`
+
+### Parameters
+
+- **`offer_msg_id`** (`int` `32-bit`)
+  N/A
+
+### Returns
+
+[`payments.StarGiftOnchainOfferTx`](../base/payments-s.md#stargiftonchainoffertx)
+
+---
+
 ## ApplyGiftCode
 
 **Qualified name:** `pyrogram.raw.functions.payments.ApplyGiftCode`  
@@ -17,7 +69,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F6E26854`
 
 ### Parameters
@@ -50,7 +102,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `80ED747D`
 
 ### Parameters
@@ -86,7 +138,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DFFD50D3`
 
 ### Parameters

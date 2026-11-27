@@ -4,7 +4,7 @@
 
 Generated from the Python source tree. The generator's `--check` mode compares this manifest and every generated page with the current source.
 
-**Qualified API symbols:** 6825.
+**Qualified API symbols:** 6885.
 
 | Qualified symbol | Reference |
 | --- | --- |
@@ -277,6 +277,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.import_contacts` | [api/methods/contacts/import_contacts.md](methods/contacts/import_contacts.md) |
 | `pyrogram.Client.init_firebase_pnv_login` | [api/methods/auth/init_firebase_pnv_login.md](methods/auth/init_firebase_pnv_login.md) |
 | `pyrogram.Client.initialize` | [api/methods/auth/initialize.md](methods/auth/initialize.md) |
+| `pyrogram.Client.invite_users_to_bot` | [api/methods/bots/invite_users_to_bot.md](methods/bots/invite_users_to_bot.md) |
 | `pyrogram.Client.invoke` | [api/methods/advanced/invoke.md](methods/advanced/invoke.md) |
 | `pyrogram.Client.join_chat` | [api/methods/chats/join_chat.md](methods/chats/join_chat.md) |
 | `pyrogram.Client.leave_chat` | [api/methods/chats/leave_chat.md](methods/chats/leave_chat.md) |
@@ -438,6 +439,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.Client.set_game_score` | [api/methods/bots/set_game_score.md](methods/bots/set_game_score.md) |
 | `pyrogram.Client.set_gift_resale_price` | [api/methods/payments/set_gift_resale_price.md](methods/payments/set_gift_resale_price.md) |
 | `pyrogram.Client.set_managed_bot_access_settings` | [api/methods/bots/set_managed_bot_access_settings.md](methods/bots/set_managed_bot_access_settings.md) |
+| `pyrogram.Client.set_my_settings` | [api/methods/bots/set_my_settings.md](methods/bots/set_my_settings.md) |
 | `pyrogram.Client.set_pinned_gifts` | [api/methods/payments/set_pinned_gifts.md](methods/payments/set_pinned_gifts.md) |
 | `pyrogram.Client.set_profile_photo` | [api/methods/users/set_profile_photo.md](methods/users/set_profile_photo.md) |
 | `pyrogram.Client.set_send_as_chat` | [api/methods/chats/set_send_as_chat.md](methods/chats/set_send_as_chat.md) |
@@ -1598,6 +1600,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.InlineBotWebView` | [api/raw/base/root-i.md](raw/base/root-i.md#inlinebotwebview) |
 | `pyrogram.raw.base.InlineButtonType` | [api/raw/base/root-i.md](raw/base/root-i.md#inlinebuttontype) |
 | `pyrogram.raw.base.InlineQueryPeerType` | [api/raw/base/root-i.md](raw/base/root-i.md#inlinequerypeertype) |
+| `pyrogram.raw.base.InputAiComposeStyle` | [api/raw/base/root-i.md](raw/base/root-i.md#inputaicomposestyle) |
 | `pyrogram.raw.base.InputAiComposeTone` | [api/raw/base/root-i.md](raw/base/root-i.md#inputaicomposetone) |
 | `pyrogram.raw.base.InputAppEvent` | [api/raw/base/root-i.md](raw/base/root-i.md#inputappevent) |
 | `pyrogram.raw.base.InputBotApp` | [api/raw/base/root-i.md](raw/base/root-i.md#inputbotapp) |
@@ -1906,6 +1909,10 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.StarGiftCollection` | [api/raw/base/root-s.md](raw/base/root-s.md#stargiftcollection) |
 | `pyrogram.raw.base.StarGiftCollections` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftcollections) |
 | `pyrogram.raw.base.StarGiftDepositPayload` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftdepositpayload) |
+| `pyrogram.raw.base.StarGiftOnchainOfferTx` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainoffertx) |
+| `pyrogram.raw.base.StarGiftOnchainOfferTxInitState` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainoffertxinitstate) |
+| `pyrogram.raw.base.StarGiftOnchainOfferTxMessage` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainoffertxmessage) |
+| `pyrogram.raw.base.StarGiftOnchainSalePayload` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainsalepayload) |
 | `pyrogram.raw.base.StarGiftUpgradeAttributes` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.base.StarGiftUpgradePreview` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradepreview) |
 | `pyrogram.raw.base.StarGiftUpgradePrice` | [api/raw/base/root-s.md](raw/base/root-s.md#stargiftupgradeprice) |
@@ -1987,6 +1994,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.TopPeers` | [api/raw/base/contacts-t.md](raw/base/contacts-t.md#toppeers) |
 | `pyrogram.raw.base.Transactions` | [api/raw/base/wallet-t.md](raw/base/wallet-t.md#transactions) |
 | `pyrogram.raw.base.TranscribedAudio` | [api/raw/base/messages-t.md](raw/base/messages-t.md#transcribedaudio) |
+| `pyrogram.raw.base.TranscriptionModel` | [api/raw/base/root-t.md](raw/base/root-t.md#transcriptionmodel) |
 | `pyrogram.raw.base.TranslatedRichMessage` | [api/raw/base/messages-t.md](raw/base/messages-t.md#translatedrichmessage) |
 | `pyrogram.raw.base.TranslatedText` | [api/raw/base/messages-t.md](raw/base/messages-t.md#translatedtext) |
 | `pyrogram.raw.base.UniqueStarGift` | [api/raw/base/payments-u.md](raw/base/payments-u.md#uniquestargift) |
@@ -2009,6 +2017,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.WallPaper` | [api/raw/base/root-w.md](raw/base/root-w.md#wallpaper) |
 | `pyrogram.raw.base.WallPaperSettings` | [api/raw/base/root-w.md](raw/base/root-w.md#wallpapersettings) |
 | `pyrogram.raw.base.WallPapers` | [api/raw/base/account-w.md](raw/base/account-w.md#wallpapers) |
+| `pyrogram.raw.base.WalletOnchainGiftAction` | [api/raw/base/root-w.md](raw/base/root-w.md#walletonchaingiftaction) |
 | `pyrogram.raw.base.WalletOwnershipProof` | [api/raw/base/root-w.md](raw/base/root-w.md#walletownershipproof) |
 | `pyrogram.raw.base.WalletState` | [api/raw/base/root-w.md](raw/base/root-w.md#walletstate) |
 | `pyrogram.raw.base.WalletTransaction` | [api/raw/base/root-w.md](raw/base/root-w.md#wallettransaction) |
@@ -2202,6 +2211,10 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.base.payments.StarGiftAuctionState` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftauctionstate) |
 | `pyrogram.raw.base.payments.StarGiftCollections` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftcollections) |
 | `pyrogram.raw.base.payments.StarGiftDepositPayload` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftdepositpayload) |
+| `pyrogram.raw.base.payments.StarGiftOnchainOfferTx` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainoffertx) |
+| `pyrogram.raw.base.payments.StarGiftOnchainOfferTxInitState` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainoffertxinitstate) |
+| `pyrogram.raw.base.payments.StarGiftOnchainOfferTxMessage` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainoffertxmessage) |
+| `pyrogram.raw.base.payments.StarGiftOnchainSalePayload` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftonchainsalepayload) |
 | `pyrogram.raw.base.payments.StarGiftUpgradeAttributes` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.base.payments.StarGiftUpgradePreview` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftupgradepreview) |
 | `pyrogram.raw.base.payments.StarGiftWithdrawalUrl` | [api/raw/base/payments-s.md](raw/base/payments-s.md#stargiftwithdrawalurl) |
@@ -2306,6 +2319,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.AcceptContact` | [api/raw/functions/contacts-a.md](raw/functions/contacts-a.md#acceptcontact) |
 | `pyrogram.raw.functions.AcceptEncryption` | [api/raw/functions/messages-a.md](raw/functions/messages-a.md#acceptencryption) |
 | `pyrogram.raw.functions.AcceptLoginToken` | [api/raw/functions/auth-a.md](raw/functions/auth-a.md#acceptlogintoken) |
+| `pyrogram.raw.functions.AcceptStarGiftOnchainOffer` | [api/raw/functions/payments-a.md](raw/functions/payments-a.md#acceptstargiftonchainoffer) |
 | `pyrogram.raw.functions.AcceptTermsOfService` | [api/raw/functions/help-a.md](raw/functions/help-a.md#accepttermsofservice) |
 | `pyrogram.raw.functions.AcceptUrlAuth` | [api/raw/functions/messages-a.md](raw/functions/messages-a.md#accepturlauth) |
 | `pyrogram.raw.functions.ActivateStealthMode` | [api/raw/functions/stories-a.md](raw/functions/stories-a.md#activatestealthmode) |
@@ -2326,11 +2340,14 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.Block` | [api/raw/functions/contacts-b.md](raw/functions/contacts-b.md#block) |
 | `pyrogram.raw.functions.BlockFromReplies` | [api/raw/functions/contacts-b.md](raw/functions/contacts-b.md#blockfromreplies) |
 | `pyrogram.raw.functions.BotCancelStarsSubscription` | [api/raw/functions/payments-b.md](raw/functions/payments-b.md#botcancelstarssubscription) |
+| `pyrogram.raw.functions.BuyStarGiftOnchain` | [api/raw/functions/payments-b.md](raw/functions/payments-b.md#buystargiftonchain) |
 | `pyrogram.raw.functions.CanPurchaseStore` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#canpurchasestore) |
 | `pyrogram.raw.functions.CanSendMessage` | [api/raw/functions/bots-c.md](raw/functions/bots-c.md#cansendmessage) |
 | `pyrogram.raw.functions.CanSendStory` | [api/raw/functions/stories-c.md](raw/functions/stories-c.md#cansendstory) |
 | `pyrogram.raw.functions.CancelCode` | [api/raw/functions/auth-c.md](raw/functions/auth-c.md#cancelcode) |
 | `pyrogram.raw.functions.CancelPasswordEmail` | [api/raw/functions/account-c.md](raw/functions/account-c.md#cancelpasswordemail) |
+| `pyrogram.raw.functions.CancelStarGiftOnchainOffer` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#cancelstargiftonchainoffer) |
+| `pyrogram.raw.functions.CancelStarGiftOnchainSale` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#cancelstargiftonchainsale) |
 | `pyrogram.raw.functions.CancelWebTokenAuthorization` | [api/raw/functions/auth-c.md](raw/functions/auth-c.md#cancelwebtokenauthorization) |
 | `pyrogram.raw.functions.ChangeAuthorizationSettings` | [api/raw/functions/account-c.md](raw/functions/account-c.md#changeauthorizationsettings) |
 | `pyrogram.raw.functions.ChangePhone` | [api/raw/functions/account-c.md](raw/functions/account-c.md#changephone) |
@@ -2386,6 +2403,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.DeactivateAllUsernames` | [api/raw/functions/channels-d.md](raw/functions/channels-d.md#deactivateallusernames) |
 | `pyrogram.raw.functions.DeclineConferenceCallInvite` | [api/raw/functions/phone-d.md](raw/functions/phone-d.md#declineconferencecallinvite) |
 | `pyrogram.raw.functions.DeclinePasswordReset` | [api/raw/functions/account-d.md](raw/functions/account-d.md#declinepasswordreset) |
+| `pyrogram.raw.functions.DeclineStarGiftOnchainOffer` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#declinestargiftonchainoffer) |
 | `pyrogram.raw.functions.DeclineUrlAuth` | [api/raw/functions/messages-d.md](raw/functions/messages-d.md#declineurlauth) |
 | `pyrogram.raw.functions.DeleteAccount` | [api/raw/functions/account-d.md](raw/functions/account-d.md#deleteaccount) |
 | `pyrogram.raw.functions.DeleteAlbum` | [api/raw/functions/stories-d.md](raw/functions/stories-d.md#deletealbum) |
@@ -2778,6 +2796,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.GetTransactionsByIDs` | [api/raw/functions/wallet-g.md](raw/functions/wallet-g.md#gettransactionsbyids) |
 | `pyrogram.raw.functions.GetTransactionsByMsgHash` | [api/raw/functions/wallet-g.md](raw/functions/wallet-g.md#gettransactionsbymsghash) |
 | `pyrogram.raw.functions.GetTranscriptionLangs` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettranscriptionlangs) |
+| `pyrogram.raw.functions.GetTranscriptionModels` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettranscriptionmodels) |
 | `pyrogram.raw.functions.GetUniqueGiftChatThemes` | [api/raw/functions/account-g.md](raw/functions/account-g.md#getuniquegiftchatthemes) |
 | `pyrogram.raw.functions.GetUniqueStarGift` | [api/raw/functions/payments-g.md](raw/functions/payments-g.md#getuniquestargift) |
 | `pyrogram.raw.functions.GetUniqueStarGiftValueInfo` | [api/raw/functions/payments-g.md](raw/functions/payments-g.md#getuniquestargiftvalueinfo) |
@@ -2825,6 +2844,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.InviteConferenceCallParticipant` | [api/raw/functions/phone-i.md](raw/functions/phone-i.md#inviteconferencecallparticipant) |
 | `pyrogram.raw.functions.InviteToChannel` | [api/raw/functions/channels-i.md](raw/functions/channels-i.md#invitetochannel) |
 | `pyrogram.raw.functions.InviteToGroupCall` | [api/raw/functions/phone-i.md](raw/functions/phone-i.md#invitetogroupcall) |
+| `pyrogram.raw.functions.InviteUsersToBot` | [api/raw/functions/messages-i.md](raw/functions/messages-i.md#inviteuserstobot) |
 | `pyrogram.raw.functions.InvokeAfterMsg` | [api/raw/functions/root-i.md](raw/functions/root-i.md#invokeaftermsg) |
 | `pyrogram.raw.functions.InvokeAfterMsgs` | [api/raw/functions/root-i.md](raw/functions/root-i.md#invokeaftermsgs) |
 | `pyrogram.raw.functions.InvokeWebViewCustomMethod` | [api/raw/functions/bots-i.md](raw/functions/bots-i.md#invokewebviewcustommethod) |
@@ -2988,6 +3008,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.SendScreenshotNotification` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#sendscreenshotnotification) |
 | `pyrogram.raw.functions.SendSignalingData` | [api/raw/functions/phone-s.md](raw/functions/phone-s.md#sendsignalingdata) |
 | `pyrogram.raw.functions.SendStarGiftOffer` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendstargiftoffer) |
+| `pyrogram.raw.functions.SendStarGiftOnchainOffer` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendstargiftonchainoffer) |
 | `pyrogram.raw.functions.SendStarsForm` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendstarsform) |
 | `pyrogram.raw.functions.SendStory` | [api/raw/functions/stories-s.md](raw/functions/stories-s.md#sendstory) |
 | `pyrogram.raw.functions.SendTransfer` | [api/raw/functions/wallet-s.md](raw/functions/wallet-s.md#sendtransfer) |
@@ -3008,12 +3029,14 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.SetBotInfo` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotinfo) |
 | `pyrogram.raw.functions.SetBotMenuButton` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotmenubutton) |
 | `pyrogram.raw.functions.SetBotPrecheckoutResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotprecheckoutresults) |
+| `pyrogram.raw.functions.SetBotSettings` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotsettings) |
 | `pyrogram.raw.functions.SetBotShippingResults` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotshippingresults) |
 | `pyrogram.raw.functions.SetBotUpdatesStatus` | [api/raw/functions/help-s.md](raw/functions/help-s.md#setbotupdatesstatus) |
 | `pyrogram.raw.functions.SetBotWidgetQueryAnswer` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setbotwidgetqueryanswer) |
 | `pyrogram.raw.functions.SetCallRating` | [api/raw/functions/phone-s.md](raw/functions/phone-s.md#setcallrating) |
 | `pyrogram.raw.functions.SetCardStickers` | [api/raw/functions/wallet-s.md](raw/functions/wallet-s.md#setcardstickers) |
 | `pyrogram.raw.functions.SetChatAvailableReactions` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchatavailablereactions) |
+| `pyrogram.raw.functions.SetChatStyle` | [api/raw/functions/aicompose-s.md](raw/functions/aicompose-s.md#setchatstyle) |
 | `pyrogram.raw.functions.SetChatTheme` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchattheme) |
 | `pyrogram.raw.functions.SetChatWallPaper` | [api/raw/functions/messages-s.md](raw/functions/messages-s.md#setchatwallpaper) |
 | `pyrogram.raw.functions.SetClientDHParams` | [api/raw/functions/root-s.md](raw/functions/root-s.md#setclientdhparams) |
@@ -3132,6 +3155,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.UpdateSavedReactionTag` | [api/raw/functions/messages-u.md](raw/functions/messages-u.md#updatesavedreactiontag) |
 | `pyrogram.raw.functions.UpdateSettings` | [api/raw/functions/smsjobs-u.md](raw/functions/smsjobs-u.md#updatesettings) |
 | `pyrogram.raw.functions.UpdateStarGiftCollection` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftcollection) |
+| `pyrogram.raw.functions.UpdateStarGiftOnchainPrice` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftonchainprice) |
 | `pyrogram.raw.functions.UpdateStarGiftPrice` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftprice) |
 | `pyrogram.raw.functions.UpdateStarRefProgram` | [api/raw/functions/bots-u.md](raw/functions/bots-u.md#updatestarrefprogram) |
 | `pyrogram.raw.functions.UpdateStatus` | [api/raw/functions/account-u.md](raw/functions/account-u.md#updatestatus) |
@@ -3154,6 +3178,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.VerifyPhone` | [api/raw/functions/account-v.md](raw/functions/account-v.md#verifyphone) |
 | `pyrogram.raw.functions.ViewSponsoredMessage` | [api/raw/functions/messages-v.md](raw/functions/messages-v.md#viewsponsoredmessage) |
 | `pyrogram.raw.functions.WithdrawStarGift` | [api/raw/functions/payments-w.md](raw/functions/payments-w.md#withdrawstargift) |
+| `pyrogram.raw.functions.WithdrawStarsRevenueToWallet` | [api/raw/functions/payments-w.md](raw/functions/payments-w.md#withdrawstarsrevenuetowallet) |
 | `pyrogram.raw.functions.account.AcceptAuthorization` | [api/raw/functions/account-a.md](raw/functions/account-a.md#acceptauthorization) |
 | `pyrogram.raw.functions.account.CancelPasswordEmail` | [api/raw/functions/account-c.md](raw/functions/account-c.md#cancelpasswordemail) |
 | `pyrogram.raw.functions.account.ChangeAuthorizationSettings` | [api/raw/functions/account-c.md](raw/functions/account-c.md#changeauthorizationsettings) |
@@ -3288,6 +3313,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.aicompose.GetToneExample` | [api/raw/functions/aicompose-g.md](raw/functions/aicompose-g.md#gettoneexample) |
 | `pyrogram.raw.functions.aicompose.GetTones` | [api/raw/functions/aicompose-g.md](raw/functions/aicompose-g.md#gettones) |
 | `pyrogram.raw.functions.aicompose.SaveTone` | [api/raw/functions/aicompose-s.md](raw/functions/aicompose-s.md#savetone) |
+| `pyrogram.raw.functions.aicompose.SetChatStyle` | [api/raw/functions/aicompose-s.md](raw/functions/aicompose-s.md#setchatstyle) |
 | `pyrogram.raw.functions.aicompose.UpdateTone` | [api/raw/functions/aicompose-u.md](raw/functions/aicompose-u.md#updatetone) |
 | `pyrogram.raw.functions.auth.AcceptLoginToken` | [api/raw/functions/auth-a.md](raw/functions/auth-a.md#acceptlogintoken) |
 | `pyrogram.raw.functions.auth.BindTempAuthKey` | [api/raw/functions/auth-b.md](raw/functions/auth-b.md#bindtempauthkey) |
@@ -3353,6 +3379,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.bots.SetBotGroupDefaultAdminRights` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotgroupdefaultadminrights) |
 | `pyrogram.raw.functions.bots.SetBotInfo` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotinfo) |
 | `pyrogram.raw.functions.bots.SetBotMenuButton` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotmenubutton) |
+| `pyrogram.raw.functions.bots.SetBotSettings` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setbotsettings) |
 | `pyrogram.raw.functions.bots.SetCustomVerification` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setcustomverification) |
 | `pyrogram.raw.functions.bots.SetJoinChatResults` | [api/raw/functions/bots-s.md](raw/functions/bots-s.md#setjoinchatresults) |
 | `pyrogram.raw.functions.bots.ToggleUserEmojiStatusPermission` | [api/raw/functions/bots-t.md](raw/functions/bots-t.md#toggleuseremojistatuspermission) |
@@ -3657,6 +3684,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.GetSuggestedDialogFilters` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getsuggesteddialogfilters) |
 | `pyrogram.raw.functions.messages.GetTopReactions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettopreactions) |
 | `pyrogram.raw.functions.messages.GetTranscriptionLangs` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettranscriptionlangs) |
+| `pyrogram.raw.functions.messages.GetTranscriptionModels` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#gettranscriptionmodels) |
 | `pyrogram.raw.functions.messages.GetUnreadMentions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getunreadmentions) |
 | `pyrogram.raw.functions.messages.GetUnreadPollVotes` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getunreadpollvotes) |
 | `pyrogram.raw.functions.messages.GetUnreadReactions` | [api/raw/functions/messages-g.md](raw/functions/messages-g.md#getunreadreactions) |
@@ -3669,6 +3697,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.ImportChatInvite` | [api/raw/functions/messages-i.md](raw/functions/messages-i.md#importchatinvite) |
 | `pyrogram.raw.functions.messages.InitHistoryImport` | [api/raw/functions/messages-i.md](raw/functions/messages-i.md#inithistoryimport) |
 | `pyrogram.raw.functions.messages.InstallStickerSet` | [api/raw/functions/messages-i.md](raw/functions/messages-i.md#installstickerset) |
+| `pyrogram.raw.functions.messages.InviteUsersToBot` | [api/raw/functions/messages-i.md](raw/functions/messages-i.md#inviteuserstobot) |
 | `pyrogram.raw.functions.messages.MarkDialogUnread` | [api/raw/functions/messages-m.md](raw/functions/messages-m.md#markdialogunread) |
 | `pyrogram.raw.functions.messages.MigrateChat` | [api/raw/functions/messages-m.md](raw/functions/messages-m.md#migratechat) |
 | `pyrogram.raw.functions.messages.ProlongWebView` | [api/raw/functions/messages-p.md](raw/functions/messages-p.md#prolongwebview) |
@@ -3777,11 +3806,15 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.messages.UploadImportedMedia` | [api/raw/functions/messages-u.md](raw/functions/messages-u.md#uploadimportedmedia) |
 | `pyrogram.raw.functions.messages.UploadMedia` | [api/raw/functions/messages-u.md](raw/functions/messages-u.md#uploadmedia) |
 | `pyrogram.raw.functions.messages.ViewSponsoredMessage` | [api/raw/functions/messages-v.md](raw/functions/messages-v.md#viewsponsoredmessage) |
+| `pyrogram.raw.functions.payments.AcceptStarGiftOnchainOffer` | [api/raw/functions/payments-a.md](raw/functions/payments-a.md#acceptstargiftonchainoffer) |
 | `pyrogram.raw.functions.payments.ApplyGiftCode` | [api/raw/functions/payments-a.md](raw/functions/payments-a.md#applygiftcode) |
 | `pyrogram.raw.functions.payments.AssignAppStoreTransaction` | [api/raw/functions/payments-a.md](raw/functions/payments-a.md#assignappstoretransaction) |
 | `pyrogram.raw.functions.payments.AssignPlayMarketTransaction` | [api/raw/functions/payments-a.md](raw/functions/payments-a.md#assignplaymarkettransaction) |
 | `pyrogram.raw.functions.payments.BotCancelStarsSubscription` | [api/raw/functions/payments-b.md](raw/functions/payments-b.md#botcancelstarssubscription) |
+| `pyrogram.raw.functions.payments.BuyStarGiftOnchain` | [api/raw/functions/payments-b.md](raw/functions/payments-b.md#buystargiftonchain) |
 | `pyrogram.raw.functions.payments.CanPurchaseStore` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#canpurchasestore) |
+| `pyrogram.raw.functions.payments.CancelStarGiftOnchainOffer` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#cancelstargiftonchainoffer) |
+| `pyrogram.raw.functions.payments.CancelStarGiftOnchainSale` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#cancelstargiftonchainsale) |
 | `pyrogram.raw.functions.payments.ChangeStarsSubscription` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#changestarssubscription) |
 | `pyrogram.raw.functions.payments.CheckCanSendGift` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#checkcansendgift) |
 | `pyrogram.raw.functions.payments.CheckGiftCode` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#checkgiftcode) |
@@ -3791,6 +3824,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.payments.CraftStarGift` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#craftstargift) |
 | `pyrogram.raw.functions.payments.CreateOnrampSession` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#createonrampsession) |
 | `pyrogram.raw.functions.payments.CreateStarGiftCollection` | [api/raw/functions/payments-c.md](raw/functions/payments-c.md#createstargiftcollection) |
+| `pyrogram.raw.functions.payments.DeclineStarGiftOnchainOffer` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#declinestargiftonchainoffer) |
 | `pyrogram.raw.functions.payments.DeleteStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#deletestargift) |
 | `pyrogram.raw.functions.payments.DeleteStarGiftCollection` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#deletestargiftcollection) |
 | `pyrogram.raw.functions.payments.DepositStarGift` | [api/raw/functions/payments-d.md](raw/functions/payments-d.md#depositstargift) |
@@ -3844,15 +3878,18 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.functions.payments.SaveStarGift` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#savestargift) |
 | `pyrogram.raw.functions.payments.SendPaymentForm` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendpaymentform) |
 | `pyrogram.raw.functions.payments.SendStarGiftOffer` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendstargiftoffer) |
+| `pyrogram.raw.functions.payments.SendStarGiftOnchainOffer` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendstargiftonchainoffer) |
 | `pyrogram.raw.functions.payments.SendStarsForm` | [api/raw/functions/payments-s.md](raw/functions/payments-s.md#sendstarsform) |
 | `pyrogram.raw.functions.payments.ToggleChatStarGiftNotifications` | [api/raw/functions/payments-t.md](raw/functions/payments-t.md#togglechatstargiftnotifications) |
 | `pyrogram.raw.functions.payments.ToggleStarGiftsPinnedToTop` | [api/raw/functions/payments-t.md](raw/functions/payments-t.md#togglestargiftspinnedtotop) |
 | `pyrogram.raw.functions.payments.TransferStarGift` | [api/raw/functions/payments-t.md](raw/functions/payments-t.md#transferstargift) |
 | `pyrogram.raw.functions.payments.UpdateStarGiftCollection` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftcollection) |
+| `pyrogram.raw.functions.payments.UpdateStarGiftOnchainPrice` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftonchainprice) |
 | `pyrogram.raw.functions.payments.UpdateStarGiftPrice` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#updatestargiftprice) |
 | `pyrogram.raw.functions.payments.UpgradeStarGift` | [api/raw/functions/payments-u.md](raw/functions/payments-u.md#upgradestargift) |
 | `pyrogram.raw.functions.payments.ValidateRequestedInfo` | [api/raw/functions/payments-v.md](raw/functions/payments-v.md#validaterequestedinfo) |
 | `pyrogram.raw.functions.payments.WithdrawStarGift` | [api/raw/functions/payments-w.md](raw/functions/payments-w.md#withdrawstargift) |
+| `pyrogram.raw.functions.payments.WithdrawStarsRevenueToWallet` | [api/raw/functions/payments-w.md](raw/functions/payments-w.md#withdrawstarsrevenuetowallet) |
 | `pyrogram.raw.functions.phone.AcceptCall` | [api/raw/functions/phone-a.md](raw/functions/phone-a.md#acceptcall) |
 | `pyrogram.raw.functions.phone.CheckGroupCall` | [api/raw/functions/phone-c.md](raw/functions/phone-c.md#checkgroupcall) |
 | `pyrogram.raw.functions.phone.ConfirmCall` | [api/raw/functions/phone-c.md](raw/functions/phone-c.md#confirmcall) |
@@ -4469,6 +4506,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.InlineQueryPeerTypeMegagroup` | [api/raw/types/root-i.md](raw/types/root-i.md#inlinequerypeertypemegagroup) |
 | `pyrogram.raw.types.InlineQueryPeerTypePM` | [api/raw/types/root-i.md](raw/types/root-i.md#inlinequerypeertypepm) |
 | `pyrogram.raw.types.InlineQueryPeerTypeSameBotPM` | [api/raw/types/root-i.md](raw/types/root-i.md#inlinequerypeertypesamebotpm) |
+| `pyrogram.raw.types.InputAiComposeStyle` | [api/raw/types/root-i.md](raw/types/root-i.md#inputaicomposestyle) |
 | `pyrogram.raw.types.InputAiComposeToneDefault` | [api/raw/types/root-i.md](raw/types/root-i.md#inputaicomposetonedefault) |
 | `pyrogram.raw.types.InputAiComposeToneID` | [api/raw/types/root-i.md](raw/types/root-i.md#inputaicomposetoneid) |
 | `pyrogram.raw.types.InputAiComposeToneSingleUse` | [api/raw/types/root-i.md](raw/types/root-i.md#inputaicomposetonesingleuse) |
@@ -4785,6 +4823,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.Message` | [api/raw/types/root-m.md](raw/types/root-m.md#message) |
 | `pyrogram.raw.types.MessageActionBoostApply` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionboostapply) |
 | `pyrogram.raw.types.MessageActionBotAllowed` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionbotallowed) |
+| `pyrogram.raw.types.MessageActionBotInvite` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionbotinvite) |
 | `pyrogram.raw.types.MessageActionChangeCommunity` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionchangecommunity) |
 | `pyrogram.raw.types.MessageActionChangeCreator` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionchangecreator) |
 | `pyrogram.raw.types.MessageActionChannelCreate` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionchannelcreate) |
@@ -4840,6 +4879,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.MessageActionSetChatWallPaper` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionsetchatwallpaper) |
 | `pyrogram.raw.types.MessageActionSetMessagesTTL` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionsetmessagesttl) |
 | `pyrogram.raw.types.MessageActionStarGift` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionstargift) |
+| `pyrogram.raw.types.MessageActionStarGiftOnchainOffer` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionstargiftonchainoffer) |
 | `pyrogram.raw.types.MessageActionStarGiftPurchaseOffer` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionstargiftpurchaseoffer) |
 | `pyrogram.raw.types.MessageActionStarGiftPurchaseOfferDeclined` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionstargiftpurchaseofferdeclined) |
 | `pyrogram.raw.types.MessageActionStarGiftUnique` | [api/raw/types/root-m.md](raw/types/root-m.md#messageactionstargiftunique) |
@@ -5355,6 +5395,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.StarGiftCollections` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollections) |
 | `pyrogram.raw.types.StarGiftCollectionsNotModified` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollectionsnotmodified) |
 | `pyrogram.raw.types.StarGiftDepositPayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftdepositpayload) |
+| `pyrogram.raw.types.StarGiftOnchainFixedSalePayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainfixedsalepayload) |
+| `pyrogram.raw.types.StarGiftOnchainOfferTx` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainoffertx) |
+| `pyrogram.raw.types.StarGiftOnchainOfferTxInitState` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainoffertxinitstate) |
+| `pyrogram.raw.types.StarGiftOnchainOfferTxMessage` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainoffertxmessage) |
+| `pyrogram.raw.types.StarGiftOnchainSalePayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainsalepayload) |
 | `pyrogram.raw.types.StarGiftUnique` | [api/raw/types/root-s.md](raw/types/root-s.md#stargiftunique) |
 | `pyrogram.raw.types.StarGiftUpgradeAttributes` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.types.StarGiftUpgradePreview` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradepreview) |
@@ -5507,6 +5552,7 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.TopPeersNotModified` | [api/raw/types/contacts-t.md](raw/types/contacts-t.md#toppeersnotmodified) |
 | `pyrogram.raw.types.Transactions` | [api/raw/types/wallet-t.md](raw/types/wallet-t.md#transactions) |
 | `pyrogram.raw.types.TranscribedAudio` | [api/raw/types/messages-t.md](raw/types/messages-t.md#transcribedaudio) |
+| `pyrogram.raw.types.TranscriptionModel` | [api/raw/types/root-t.md](raw/types/root-t.md#transcriptionmodel) |
 | `pyrogram.raw.types.TranslateResult` | [api/raw/types/messages-t.md](raw/types/messages-t.md#translateresult) |
 | `pyrogram.raw.types.TranslatedRichMessage` | [api/raw/types/messages-t.md](raw/types/messages-t.md#translatedrichmessage) |
 | `pyrogram.raw.types.UniqueStarGift` | [api/raw/types/payments-u.md](raw/types/payments-u.md#uniquestargift) |
@@ -5725,12 +5771,21 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.WallPaperSettings` | [api/raw/types/root-w.md](raw/types/root-w.md#wallpapersettings) |
 | `pyrogram.raw.types.WallPapers` | [api/raw/types/account-w.md](raw/types/account-w.md#wallpapers) |
 | `pyrogram.raw.types.WallPapersNotModified` | [api/raw/types/account-w.md](raw/types/account-w.md#wallpapersnotmodified) |
+| `pyrogram.raw.types.WalletOnchainGiftActionBuy` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionbuy) |
+| `pyrogram.raw.types.WalletOnchainGiftActionChangePrice` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionchangeprice) |
+| `pyrogram.raw.types.WalletOnchainGiftActionDelist` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactiondelist) |
+| `pyrogram.raw.types.WalletOnchainGiftActionOfferAccept` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionofferaccept) |
+| `pyrogram.raw.types.WalletOnchainGiftActionOfferCancel` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionoffercancel) |
+| `pyrogram.raw.types.WalletOnchainGiftActionOfferCreate` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionoffercreate) |
+| `pyrogram.raw.types.WalletOnchainGiftActionOfferDecline` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionofferdecline) |
+| `pyrogram.raw.types.WalletOnchainGiftActionOfferExpire` | [api/raw/types/root-w.md](raw/types/root-w.md#walletonchaingiftactionofferexpire) |
 | `pyrogram.raw.types.WalletOwnershipProof` | [api/raw/types/root-w.md](raw/types/root-w.md#walletownershipproof) |
 | `pyrogram.raw.types.WalletState` | [api/raw/types/root-w.md](raw/types/root-w.md#walletstate) |
 | `pyrogram.raw.types.WalletStateEmpty` | [api/raw/types/root-w.md](raw/types/root-w.md#walletstateempty) |
 | `pyrogram.raw.types.WalletTransaction` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransaction) |
 | `pyrogram.raw.types.WalletTransactionPeerAddress` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeeraddress) |
 | `pyrogram.raw.types.WalletTransactionPeerChannel` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeerchannel) |
+| `pyrogram.raw.types.WalletTransactionPeerOnchainGift` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeeronchaingift) |
 | `pyrogram.raw.types.WalletTransactionPeerOnramp` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeeronramp) |
 | `pyrogram.raw.types.WalletTransactionPeerTelegramGift` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeertelegramgift) |
 | `pyrogram.raw.types.WalletTransactionPeerUnsupported` | [api/raw/types/root-w.md](raw/types/root-w.md#wallettransactionpeerunsupported) |
@@ -6030,6 +6085,11 @@ Generated from the Python source tree. The generator's `--check` mode compares t
 | `pyrogram.raw.types.payments.StarGiftCollections` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollections) |
 | `pyrogram.raw.types.payments.StarGiftCollectionsNotModified` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftcollectionsnotmodified) |
 | `pyrogram.raw.types.payments.StarGiftDepositPayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftdepositpayload) |
+| `pyrogram.raw.types.payments.StarGiftOnchainFixedSalePayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainfixedsalepayload) |
+| `pyrogram.raw.types.payments.StarGiftOnchainOfferTx` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainoffertx) |
+| `pyrogram.raw.types.payments.StarGiftOnchainOfferTxInitState` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainoffertxinitstate) |
+| `pyrogram.raw.types.payments.StarGiftOnchainOfferTxMessage` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainoffertxmessage) |
+| `pyrogram.raw.types.payments.StarGiftOnchainSalePayload` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftonchainsalepayload) |
 | `pyrogram.raw.types.payments.StarGiftUpgradeAttributes` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradeattributes) |
 | `pyrogram.raw.types.payments.StarGiftUpgradePreview` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftupgradepreview) |
 | `pyrogram.raw.types.payments.StarGiftWithdrawalUrl` | [api/raw/types/payments-s.md](raw/types/payments-s.md#stargiftwithdrawalurl) |

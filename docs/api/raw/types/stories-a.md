@@ -42,7 +42,7 @@ Constructor of [`Albums`](../base/stories-a.md#albums).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C3987A3A`
 
 ### Parameters
@@ -75,7 +75,7 @@ Constructor of [`Albums`](../base/stories-a.md#albums).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `564EDAEB`
 
 ### Parameters
@@ -113,7 +113,7 @@ Constructor of [`AllStories`](../base/stories-a.md#allstories).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6EFC5E81`
 
 ### Parameters
@@ -165,7 +165,7 @@ Constructor of [`AllStories`](../base/stories-a.md#allstories).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1158FE3E`
 
 ### Parameters

@@ -20,7 +20,7 @@
 ## ChannelDifference
 
 **Qualified name:** `pyrogram.raw.types.updates.ChannelDifference`  
-**Constructor ID:** `0x2064674e`
+**Constructor ID:** `0xd29de13d`
 
 ### Constructor
 
@@ -33,7 +33,8 @@ def __init__(
     chats: List['raw.base.Chat'],
     users: List['raw.base.User'],
     final: Optional[bool] = None,
-    timeout: Optional[int] = None
+    timeout: Optional[int] = None,
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -43,8 +44,8 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
 
 ### Details
 
-- Layer: `233`
-- ID: `2064674E`
+- Layer: `234`
+- ID: `D29DE13D`
 
 ### Parameters
 
@@ -67,6 +68,9 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
   N/A
 
 - **`timeout`** (`int` `32-bit`, *optional*)
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:
@@ -96,7 +100,7 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E11AFFB`
 
 ### Parameters
@@ -118,7 +122,7 @@ Functions:
 ## ChannelDifferenceTooLong
 
 **Qualified name:** `pyrogram.raw.types.updates.ChannelDifferenceTooLong`  
-**Constructor ID:** `0xa4bcc6fe`
+**Constructor ID:** `0x15b37781`
 
 ### Constructor
 
@@ -130,7 +134,8 @@ def __init__(
     chats: List['raw.base.Chat'],
     users: List['raw.base.User'],
     final: Optional[bool] = None,
-    timeout: Optional[int] = None
+    timeout: Optional[int] = None,
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -140,8 +145,8 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
 
 ### Details
 
-- Layer: `233`
-- ID: `A4BCC6FE`
+- Layer: `234`
+- ID: `15B37781`
 
 ### Parameters
 
@@ -161,6 +166,9 @@ Constructor of [`ChannelDifference`](../base/updates-c.md#channeldifference).
   N/A
 
 - **`timeout`** (`int` `32-bit`, *optional*)
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:

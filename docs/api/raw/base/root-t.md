@@ -18,6 +18,7 @@
 - [`TopPeer`](#toppeer)
 - [`TopPeerCategory`](#toppeercategory)
 - [`TopPeerCategoryPeers`](#toppeercategorypeers)
+- [`TranscriptionModel`](#transcriptionmodel)
 
 ## TextWithEntities
 
@@ -266,3 +267,23 @@ Telegram API base type.
 
 Constructors:
     This base type has 1 constructor available.
+
+---
+
+## TranscriptionModel
+
+**Qualified name:** `pyrogram.raw.base.TranscriptionModel`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
+
+Functions:
+    This object can be returned by 1 function.

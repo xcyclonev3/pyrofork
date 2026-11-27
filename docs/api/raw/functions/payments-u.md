@@ -9,16 +9,21 @@
   - [Details](#details)
   - [Parameters](#parameters)
   - [Returns](#returns)
-- [UpdateStarGiftPrice](#updatestargiftprice)
+- [UpdateStarGiftOnchainPrice](#updatestargiftonchainprice)
   - [Constructor](#constructor-1)
   - [Details](#details-1)
   - [Parameters](#parameters-1)
   - [Returns](#returns-1)
-- [UpgradeStarGift](#upgradestargift)
+- [UpdateStarGiftPrice](#updatestargiftprice)
   - [Constructor](#constructor-2)
   - [Details](#details-2)
   - [Parameters](#parameters-2)
   - [Returns](#returns-2)
+- [UpgradeStarGift](#upgradestargift)
+  - [Constructor](#constructor-3)
+  - [Details](#details-3)
+  - [Parameters](#parameters-3)
+  - [Returns](#returns-3)
 
 ## UpdateStarGiftCollection
 
@@ -43,7 +48,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4FDDBEE7`
 
 ### Parameters
@@ -72,6 +77,42 @@ Telegram API function.
 
 ---
 
+## UpdateStarGiftOnchainPrice
+
+**Qualified name:** `pyrogram.raw.functions.payments.UpdateStarGiftOnchainPrice`  
+**Constructor ID:** `0xc240e3cf`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    slug: str,
+    amount: int
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `C240E3CF`
+
+### Parameters
+
+- **`slug`** (`str`)
+  N/A
+
+- **`amount`** (`int` `64-bit`)
+  N/A
+
+### Returns
+
+[`payments.StarGiftOnchainSalePayload`](../base/payments-s.md#stargiftonchainsalepayload)
+
+---
+
 ## UpdateStarGiftPrice
 
 **Qualified name:** `pyrogram.raw.functions.payments.UpdateStarGiftPrice`  
@@ -91,7 +132,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EDBE6CCB`
 
 ### Parameters
@@ -127,7 +168,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AED6E4F5`
 
 ### Parameters

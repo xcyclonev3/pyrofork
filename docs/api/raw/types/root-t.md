@@ -59,6 +59,7 @@
 - [`TopPeerCategoryGroups`](#toppeercategorygroups)
 - [`TopPeerCategoryPeers`](#toppeercategorypeers)
 - [`TopPeerCategoryPhoneCalls`](#toppeercategoryphonecalls)
+- [`TranscriptionModel`](#transcriptionmodel)
 
 ## TextAnchor
 
@@ -81,7 +82,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `35553762`
 
 ### Parameters
@@ -111,7 +112,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C556A45D`
 
 ### Parameters
@@ -138,7 +139,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `24C26789`
 
 ### Parameters
@@ -165,7 +166,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AC6A83AA`
 
 ### Parameters
@@ -192,7 +193,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B956812D`
 
 ### Parameters
@@ -219,7 +220,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6724ABC4`
 
 ### Parameters
@@ -246,7 +247,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2FF29D3`
 
 ### Parameters
@@ -278,7 +279,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AFC79CD6`
 
 ### Parameters
@@ -311,7 +312,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7B9E1801`
 
 ### Parameters
@@ -338,7 +339,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7E6260D7`
 
 ### Parameters
@@ -369,7 +370,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A26156C0`
 
 ### Parameters
@@ -409,7 +410,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A5B45E2B`
 
 ### Parameters
@@ -461,7 +462,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9686CB50`
 
 ### Parameters
@@ -495,7 +496,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DE5A0DD6`
 
 ### Parameters
@@ -525,7 +526,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DC3D824F`
 
 ### Parameters
@@ -551,7 +552,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C3F19B9`
 
 ### Parameters
@@ -578,7 +579,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `519524EA`
 
 ### Parameters
@@ -610,7 +611,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `81CCF4F`
 
 ### Parameters
@@ -643,7 +644,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D912A59C`
 
 ### Parameters
@@ -670,7 +671,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `34B8621`
 
 ### Parameters
@@ -697,7 +698,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D2EAC97`
 
 ### Parameters
@@ -724,7 +725,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CD24CF44`
 
 ### Parameters
@@ -755,7 +756,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1A9FBFC`
 
 ### Parameters
@@ -789,7 +790,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1CCB966A`
 
 ### Parameters
@@ -819,7 +820,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `744694E0`
 
 ### Parameters
@@ -846,7 +847,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4C2A5D62`
 
 ### Parameters
@@ -873,7 +874,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9BF8BB95`
 
 ### Parameters
@@ -900,7 +901,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ED6A8504`
 
 ### Parameters
@@ -927,7 +928,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C7FB5E01`
 
 ### Parameters
@@ -954,7 +955,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3CD2A36A`
 
 ### Parameters
@@ -981,7 +982,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C12622C4`
 
 ### Parameters
@@ -1013,7 +1014,7 @@ Constructor of [`RichText`](../base/root-r.md#richtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3C2884C1`
 
 ### Parameters
@@ -1050,7 +1051,7 @@ Constructor of [`TextWithEntities`](../base/root-t.md#textwithentities).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `751F3146`
 
 ### Parameters
@@ -1096,7 +1097,7 @@ Constructor of [`Theme`](../base/root-t.md#theme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A00E67D6`
 
 ### Parameters
@@ -1164,7 +1165,7 @@ Constructor of [`ThemeSettings`](../base/root-t.md#themesettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FA58B6D4`
 
 ### Parameters
@@ -1211,7 +1212,7 @@ Constructor of [`Timezone`](../base/root-t.md#timezone).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FF9289F5`
 
 ### Parameters
@@ -1249,7 +1250,7 @@ Constructor of [`TodoCompletion`](../base/root-t.md#todocompletion).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `221BB5E4`
 
 ### Parameters
@@ -1286,7 +1287,7 @@ Constructor of [`TodoItem`](../base/root-t.md#todoitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CBA9A52F`
 
 ### Parameters
@@ -1322,7 +1323,7 @@ Constructor of [`TodoList`](../base/root-t.md#todolist).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `49B92A26`
 
 ### Parameters
@@ -1363,7 +1364,7 @@ Constructor of [`TonConnectManifest`](../base/root-t.md#tonconnectmanifest).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `12229264`
 
 ### Parameters
@@ -1396,7 +1397,7 @@ Constructor of [`TonConnectNextEventId`](../base/root-t.md#tonconnectnexteventid
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `582464E3`
 
 ### Parameters
@@ -1434,7 +1435,7 @@ Constructor of [`TonConnectRequest`](../base/root-t.md#tonconnectrequest).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A15F8513`
 
 ### Parameters
@@ -1488,7 +1489,7 @@ Constructor of [`TonConnectSession`](../base/root-t.md#tonconnectsession).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `126556C6`
 
 ### Parameters
@@ -1549,7 +1550,7 @@ Constructor of [`TopPeer`](../base/root-t.md#toppeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EDCDC05B`
 
 ### Parameters
@@ -1579,7 +1580,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FD9E7BEC`
 
 ### Parameters
@@ -1605,7 +1606,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C24F3DD`
 
 ### Parameters
@@ -1631,7 +1632,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `148677E2`
 
 ### Parameters
@@ -1657,7 +1658,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AB661B5B`
 
 ### Parameters
@@ -1683,7 +1684,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `161D9628`
 
 ### Parameters
@@ -1709,7 +1710,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `637B7ED`
 
 ### Parameters
@@ -1735,7 +1736,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FBEEC0F0`
 
 ### Parameters
@@ -1761,7 +1762,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A8406CA9`
 
 ### Parameters
@@ -1787,7 +1788,7 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BD17A14A`
 
 ### Parameters
@@ -1818,7 +1819,7 @@ Constructor of [`TopPeerCategoryPeers`](../base/root-t.md#toppeercategorypeers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FB834291`
 
 ### Parameters
@@ -1851,9 +1852,50 @@ Constructor of [`TopPeerCategory`](../base/root-t.md#toppeercategory).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1E76A78C`
 
 ### Parameters
 
 No parameters required.
+
+---
+
+## TranscriptionModel
+
+**Qualified name:** `pyrogram.raw.types.TranscriptionModel`  
+**Constructor ID:** `0x00c16f15`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    document: 'raw.base.Document',
+    languages: List[str],
+    version: int
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`TranscriptionModel`](../base/root-t.md#transcriptionmodel).
+
+### Details
+
+- Layer: `234`
+- ID: `C16F15`
+
+### Parameters
+
+- **`document`** ([`Document`](../base/root-d.md#document))
+  N/A
+
+- **`languages`** (List of `str`)
+  N/A
+
+- **`version`** (`int` `32-bit`)
+  N/A
+
+Functions:
+    This object can be returned by 1 function.

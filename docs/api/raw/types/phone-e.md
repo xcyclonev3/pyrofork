@@ -19,7 +19,7 @@ Constructor of [`ExportedGroupCallInvite`](../base/phone-e.md#exportedgroupcalli
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `204BD158`
 
 ### Parameters

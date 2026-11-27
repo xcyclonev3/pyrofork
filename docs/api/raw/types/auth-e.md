@@ -23,7 +23,7 @@ Constructor of [`ExportedAuthorization`](../base/auth-e.md#exportedauthorization
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B434E2B8`
 
 ### Parameters

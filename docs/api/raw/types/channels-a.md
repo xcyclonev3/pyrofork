@@ -24,7 +24,7 @@ Constructor of [`AdminLogResults`](../base/channels-a.md#adminlogresults).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ED8AF74D`
 
 ### Parameters

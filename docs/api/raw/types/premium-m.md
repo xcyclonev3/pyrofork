@@ -24,7 +24,7 @@ Constructor of [`MyBoosts`](../base/premium-m.md#myboosts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9AE228E2`
 
 ### Parameters

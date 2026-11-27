@@ -56,7 +56,7 @@ Constructor of [`DataJSON`](../base/root-d.md#datajson).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7D748D04`
 
 ### Parameters
@@ -98,7 +98,7 @@ Constructor of [`DcOption`](../base/root-d.md#dcoption).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `18B7A10D`
 
 ### Parameters
@@ -152,7 +152,7 @@ Constructor of [`DefaultHistoryTTL`](../base/root-d.md#defaulthistoryttl).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `43B46B20`
 
 ### Parameters
@@ -182,7 +182,7 @@ Constructor of [`DestroyAuthKeyRes`](../base/root-d.md#destroyauthkeyres).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EA109B13`
 
 ### Parameters
@@ -211,7 +211,7 @@ Constructor of [`DestroyAuthKeyRes`](../base/root-d.md#destroyauthkeyres).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `0A9F2259`
 
 ### Parameters
@@ -240,7 +240,7 @@ Constructor of [`DestroyAuthKeyRes`](../base/root-d.md#destroyauthkeyres).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F660E1D4`
 
 ### Parameters
@@ -269,7 +269,7 @@ Constructor of [`DestroySessionRes`](../base/root-d.md#destroysessionres).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `62D350C9`
 
 ### Parameters
@@ -299,7 +299,7 @@ Constructor of [`DestroySessionRes`](../base/root-d.md#destroysessionres).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E22045FC`
 
 ### Parameters
@@ -334,7 +334,7 @@ Constructor of [`SetClientDHParamsAnswer`](../base/root-s.md#setclientdhparamsan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A69DAE02`
 
 ### Parameters
@@ -375,7 +375,7 @@ Constructor of [`SetClientDHParamsAnswer`](../base/root-s.md#setclientdhparamsan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3BCBF734`
 
 ### Parameters
@@ -416,7 +416,7 @@ Constructor of [`SetClientDHParamsAnswer`](../base/root-s.md#setclientdhparamsan
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `46DC1FB9`
 
 ### Parameters
@@ -470,7 +470,7 @@ Constructor of [`Dialog`](../base/root-d.md#dialog).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FC89F7F3`
 
 ### Parameters
@@ -547,7 +547,7 @@ Constructor of [`Dialog`](../base/root-d.md#dialog).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F78A0973`
 
 ### Parameters
@@ -598,7 +598,7 @@ Constructor of [`DialogFilter`](../base/root-d.md#dialogfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AA472651`
 
 ### Parameters
@@ -680,7 +680,7 @@ Constructor of [`DialogFilter`](../base/root-d.md#dialogfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `96537BD7`
 
 ### Parameters
@@ -728,7 +728,7 @@ Constructor of [`DialogFilter`](../base/root-d.md#dialogfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `363293AE`
 
 ### Parameters
@@ -758,7 +758,7 @@ Constructor of [`DialogFilterSuggested`](../base/root-d.md#dialogfiltersuggested
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `77744D4A`
 
 ### Parameters
@@ -801,7 +801,7 @@ Constructor of [`Dialog`](../base/root-d.md#dialog).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `71BD134C`
 
 ### Parameters
@@ -849,7 +849,7 @@ Constructor of [`DialogPeer`](../base/root-d.md#dialogpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E56DBF05`
 
 ### Parameters
@@ -879,7 +879,7 @@ Constructor of [`DialogPeer`](../base/root-d.md#dialogpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2F65C8E4`
 
 ### Parameters
@@ -909,7 +909,7 @@ Constructor of [`DialogPeer`](../base/root-d.md#dialogpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `514519E2`
 
 ### Parameters
@@ -946,7 +946,7 @@ Constructor of [`DisallowedGiftsSettings`](../base/root-d.md#disallowedgiftssett
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `71F276C4`
 
 ### Parameters
@@ -997,7 +997,7 @@ Constructor of [`Document`](../base/root-d.md#document).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8FD4C4D8`
 
 ### Parameters
@@ -1054,7 +1054,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `11B58939`
 
 ### Parameters
@@ -1087,7 +1087,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9852F9C6`
 
 ### Parameters
@@ -1132,7 +1132,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FD149899`
 
 ### Parameters
@@ -1168,7 +1168,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `15590068`
 
 ### Parameters
@@ -1195,7 +1195,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9801D2F7`
 
 ### Parameters
@@ -1225,7 +1225,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C37C15C`
 
 ### Parameters
@@ -1261,7 +1261,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6319D612`
 
 ### Parameters
@@ -1308,7 +1308,7 @@ Constructor of [`DocumentAttribute`](../base/root-d.md#documentattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `43C57C48`
 
 ### Parameters
@@ -1359,7 +1359,7 @@ Constructor of [`Document`](../base/root-d.md#document).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `36F8C871`
 
 ### Parameters
@@ -1375,7 +1375,7 @@ Functions:
 ## DraftMessage
 
 **Qualified name:** `pyrogram.raw.types.DraftMessage`  
-**Constructor ID:** `0x60fe3294`
+**Constructor ID:** `0x9cb1d4fa`
 
 ### Constructor
 
@@ -1391,7 +1391,8 @@ def __init__(
     media: 'raw.base.InputMedia' = None,
     effect: Optional[int] = None,
     suggested_post: 'raw.base.SuggestedPost' = None,
-    rich_message: 'raw.base.RichMessage' = None
+    rich_message: 'raw.base.RichMessage' = None,
+    ai_style: 'raw.base.InputAiComposeStyle' = None
 ) -> None: ...
 ```
 
@@ -1401,8 +1402,8 @@ Constructor of [`DraftMessage`](../base/root-d.md#draftmessage).
 
 ### Details
 
-- Layer: `233`
-- ID: `60FE3294`
+- Layer: `234`
+- ID: `9CB1D4FA`
 
 ### Parameters
 
@@ -1436,17 +1437,24 @@ Constructor of [`DraftMessage`](../base/root-d.md#draftmessage).
 - **`rich_message`** ([`RichMessage`](../base/root-r.md#richmessage), *optional*)
   N/A
 
+- **`ai_style`** ([`InputAiComposeStyle`](../base/root-i.md#inputaicomposestyle), *optional*)
+  N/A
+
 ---
 
 ## DraftMessageEmpty
 
 **Qualified name:** `pyrogram.raw.types.DraftMessageEmpty`  
-**Constructor ID:** `0x1b0c841a`
+**Constructor ID:** `0x22c44bc8`
 
 ### Constructor
 
 ```python
-def __init__(*, date: Optional[int] = None) -> None: ...
+def __init__(
+    *,
+    date: Optional[int] = None,
+    ai_style: 'raw.base.InputAiComposeStyle' = None
+) -> None: ...
 ```
 
 Telegram API type.
@@ -1455,10 +1463,13 @@ Constructor of [`DraftMessage`](../base/root-d.md#draftmessage).
 
 ### Details
 
-- Layer: `233`
-- ID: `1B0C841A`
+- Layer: `234`
+- ID: `22C44BC8`
 
 ### Parameters
 
 - **`date`** (`int` `32-bit`, *optional*)
+  N/A
+
+- **`ai_style`** ([`InputAiComposeStyle`](../base/root-i.md#inputaicomposestyle), *optional*)
   N/A

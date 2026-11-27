@@ -9,6 +9,7 @@
 - [`InlineBotWebView`](#inlinebotwebview)
 - [`InlineButtonType`](#inlinebuttontype)
 - [`InlineQueryPeerType`](#inlinequerypeertype)
+- [`InputAiComposeStyle`](#inputaicomposestyle)
 - [`InputAiComposeTone`](#inputaicomposetone)
 - [`InputAppEvent`](#inputappevent)
 - [`InputBotApp`](#inputbotapp)
@@ -161,6 +162,23 @@ Telegram API base type.
 
 Constructors:
     This base type has 6 constructors available.
+
+---
+
+## InputAiComposeStyle
+
+**Qualified name:** `pyrogram.raw.base.InputAiComposeStyle`
+
+### Constructor
+
+```python
+def __init__(): ...
+```
+
+Telegram API base type.
+
+Constructors:
+    This base type has 1 constructor available.
 
 ---
 

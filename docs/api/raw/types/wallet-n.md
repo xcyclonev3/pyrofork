@@ -38,7 +38,7 @@ Constructor of [`NftAttribute`](../base/wallet-n.md#nftattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4C1EF10E`
 
 ### Parameters
@@ -83,7 +83,7 @@ Constructor of [`NftItem`](../base/wallet-n.md#nftitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `173DFAF3`
 
 ### Parameters
@@ -150,7 +150,7 @@ Constructor of [`NftItems`](../base/wallet-n.md#nftitems).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `794D486F`
 
 ### Parameters

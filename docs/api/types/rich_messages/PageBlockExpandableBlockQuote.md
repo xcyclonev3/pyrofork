@@ -9,7 +9,8 @@
 ```python
 def __init__(
     *,
-    text: 'RichText',
+    blocks: List['PageBlock'] = None,
+    text: 'RichText' = None,
     credit: 'RichText' = None
 ): ...
 ```
@@ -20,8 +21,11 @@ An expandable block quote.
 
 ### Parameters
 
-- **`text`** ([`RichText`](RichText.md))
-  Text of the quote.
+- **`blocks`** (List of [`PageBlock`](PageBlock.md))
+  Quote blocks.
+
+- **`text`** ([`RichText`](RichText.md), *optional*)
+  Text of the quote, when it's only a text (then also its only block).
 
 - **`credit`** ([`RichText`](RichText.md), *optional*)
   Quote credit.

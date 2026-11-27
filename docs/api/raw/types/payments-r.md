@@ -29,7 +29,7 @@ Constructor of [`ResaleStarGifts`](../base/payments-r.md#resalestargifts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `947A12DF`
 
 ### Parameters

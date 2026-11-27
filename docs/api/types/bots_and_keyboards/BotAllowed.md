@@ -12,13 +12,15 @@ def __init__(
     attach_menu: Optional[bool] = None,
     from_request: Optional[bool] = None,
     domain: Optional[str] = None,
-    app: Optional['types.BotApp'] = None
+    app: Optional['types.BotApp'] = None,
+    inviter: Optional['types.User'] = None
 ): ...
 ```
 
 ## Documentation
 
-Contains information about a allowed bot.
+Contains information about a allowed bot: a user allowed it to write, or its owner invited the user to the
+private chat with it.
 
 ### Parameters
 
@@ -33,5 +35,9 @@ Contains information about a allowed bot.
 
 - **`app`** ([`BotApp`](BotApp.md), *optional*)
   The app of the bot.
+
+- **`inviter`** ([`User`](../user_and_chats/User.md), *optional*)
+  The owner of the bot, if they invited the user to the private chat with the bot
+  (see [`invite_users_to_bot`](../../methods/bots/invite_users_to_bot.md)).
 
 _Source: `pyrogram/types/bots_and_keyboards/bot_allowed.py`._

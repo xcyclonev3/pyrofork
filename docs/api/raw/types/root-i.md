@@ -23,6 +23,7 @@
 - [`InlineQueryPeerTypeMegagroup`](#inlinequerypeertypemegagroup)
 - [`InlineQueryPeerTypePM`](#inlinequerypeertypepm)
 - [`InlineQueryPeerTypeSameBotPM`](#inlinequerypeertypesamebotpm)
+- [`InputAiComposeStyle`](#inputaicomposestyle)
 - [`InputAiComposeToneDefault`](#inputaicomposetonedefault)
 - [`InputAiComposeToneID`](#inputaicomposetoneid)
 - [`InputAiComposeToneSingleUse`](#inputaicomposetonesingleuse)
@@ -319,7 +320,7 @@ Constructor of [`ImportedContact`](../base/root-i.md#importedcontact).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C13E3C50`
 
 ### Parameters
@@ -353,7 +354,7 @@ Constructor of [`InlineBotSwitchPM`](../base/root-i.md#inlinebotswitchpm).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3C20629F`
 
 ### Parameters
@@ -387,7 +388,7 @@ Constructor of [`InlineBotWebView`](../base/root-i.md#inlinebotwebview).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B57295D5`
 
 ### Parameters
@@ -417,7 +418,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `48BAD7A5`
 
 ### Parameters
@@ -447,7 +448,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2955BC38`
 
 ### Parameters
@@ -477,7 +478,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B41D3272`
 
 ### Parameters
@@ -504,7 +505,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A438619D`
 
 ### Parameters
@@ -530,7 +531,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5CD3709D`
 
 ### Parameters
@@ -561,7 +562,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `93773FF5`
 
 ### Parameters
@@ -594,7 +595,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ECA4F8D4`
 
 ### Parameters
@@ -626,7 +627,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BFD02DA2`
 
 ### Parameters
@@ -659,7 +660,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3FA33FCF`
 
 ### Parameters
@@ -686,7 +687,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3BCAB5B4`
 
 ### Parameters
@@ -713,7 +714,7 @@ Constructor of [`InlineQueryPeerType`](../base/root-i.md#inlinequerypeertype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E3B2D0C`
 
 ### Parameters
@@ -739,7 +740,7 @@ Constructor of [`InlineQueryPeerType`](../base/root-i.md#inlinequerypeertype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6334EE9A`
 
 ### Parameters
@@ -765,7 +766,7 @@ Constructor of [`InlineQueryPeerType`](../base/root-i.md#inlinequerypeertype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D766C50A`
 
 ### Parameters
@@ -791,7 +792,7 @@ Constructor of [`InlineQueryPeerType`](../base/root-i.md#inlinequerypeertype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5EC4BE43`
 
 ### Parameters
@@ -817,7 +818,7 @@ Constructor of [`InlineQueryPeerType`](../base/root-i.md#inlinequerypeertype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `833C0FAC`
 
 ### Parameters
@@ -843,12 +844,54 @@ Constructor of [`InlineQueryPeerType`](../base/root-i.md#inlinequerypeertype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3081ED9D`
 
 ### Parameters
 
 No parameters required.
+
+---
+
+## InputAiComposeStyle
+
+**Qualified name:** `pyrogram.raw.types.InputAiComposeStyle`  
+**Constructor ID:** `0xa82101f0`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    emojify: Optional[bool] = None,
+    proofread: Optional[bool] = None,
+    tone: 'raw.base.InputAiComposeTone' = None,
+    to_lang: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`InputAiComposeStyle`](../base/root-i.md#inputaicomposestyle).
+
+### Details
+
+- Layer: `234`
+- ID: `A82101F0`
+
+### Parameters
+
+- **`emojify`** (`bool`, *optional*)
+  N/A
+
+- **`proofread`** (`bool`, *optional*)
+  N/A
+
+- **`tone`** ([`InputAiComposeTone`](../base/root-i.md#inputaicomposetone), *optional*)
+  N/A
+
+- **`to_lang`** (`str`, *optional*)
+  N/A
 
 ---
 
@@ -869,7 +912,7 @@ Constructor of [`InputAiComposeTone`](../base/root-i.md#inputaicomposetone).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1FE9A9BF`
 
 ### Parameters
@@ -900,7 +943,7 @@ Constructor of [`InputAiComposeTone`](../base/root-i.md#inputaicomposetone).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `773C080`
 
 ### Parameters
@@ -930,7 +973,7 @@ Constructor of [`InputAiComposeTone`](../base/root-i.md#inputaicomposetone).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E0C35AF`
 
 ### Parameters
@@ -957,7 +1000,7 @@ Constructor of [`InputAiComposeTone`](../base/root-i.md#inputaicomposetone).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1FA01357`
 
 ### Parameters
@@ -990,7 +1033,7 @@ Constructor of [`InputAppEvent`](../base/root-i.md#inputappevent).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1D1B1245`
 
 ### Parameters
@@ -1030,7 +1073,7 @@ Constructor of [`InputBotApp`](../base/root-i.md#inputbotapp).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A920BD7A`
 
 ### Parameters
@@ -1064,7 +1107,7 @@ Constructor of [`InputBotApp`](../base/root-i.md#inputbotapp).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `908C0407`
 
 ### Parameters
@@ -1094,7 +1137,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4B425864`
 
 ### Parameters
@@ -1126,7 +1169,7 @@ Constructor of [`InputBotInlineMessageID`](../base/root-i.md#inputbotinlinemessa
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `890C3D89`
 
 ### Parameters
@@ -1168,7 +1211,7 @@ Constructor of [`InputBotInlineMessageID`](../base/root-i.md#inputbotinlinemessa
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B6D915D7`
 
 ### Parameters
@@ -1213,7 +1256,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3380C786`
 
 ### Parameters
@@ -1256,7 +1299,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A6EDBFFD`
 
 ### Parameters
@@ -1302,7 +1345,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `96929A85`
 
 ### Parameters
@@ -1351,7 +1394,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D7E78225`
 
 ### Parameters
@@ -1408,7 +1451,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `417BBF11`
 
 ### Parameters
@@ -1463,7 +1506,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDDCC510`
 
 ### Parameters
@@ -1515,7 +1558,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B43DF56C`
 
 ### Parameters
@@ -1552,7 +1595,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3DCD7A87`
 
 ### Parameters
@@ -1604,7 +1647,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F597A3F0`
 
 ### Parameters
@@ -1669,7 +1712,7 @@ Constructor of [`InputBotInlineMessage`](../base/root-i.md#inputbotinlinemessage
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FE8B792B`
 
 ### Parameters
@@ -1721,7 +1764,7 @@ Constructor of [`InputBotInlineResult`](../base/root-i.md#inputbotinlineresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `88BF9319`
 
 ### Parameters
@@ -1777,7 +1820,7 @@ Constructor of [`InputBotInlineResult`](../base/root-i.md#inputbotinlineresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FFF8FDC4`
 
 ### Parameters
@@ -1824,7 +1867,7 @@ Constructor of [`InputBotInlineResult`](../base/root-i.md#inputbotinlineresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4FA417F2`
 
 ### Parameters
@@ -1863,7 +1906,7 @@ Constructor of [`InputBotInlineResult`](../base/root-i.md#inputbotinlineresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A8D864A7`
 
 ### Parameters
@@ -1905,7 +1948,7 @@ Constructor of [`InputBusinessAwayMessage`](../base/root-i.md#inputbusinessawaym
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `832175E0`
 
 ### Parameters
@@ -1950,7 +1993,7 @@ Constructor of [`InputBusinessBotRecipients`](../base/root-i.md#inputbusinessbot
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C4E5921E`
 
 ### Parameters
@@ -2000,7 +2043,7 @@ Constructor of [`InputBusinessChatLink`](../base/root-i.md#inputbusinesschatlink
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `11679FA7`
 
 ### Parameters
@@ -2038,7 +2081,7 @@ Constructor of [`InputBusinessGreetingMessage`](../base/root-i.md#inputbusinessg
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `194CB3B`
 
 ### Parameters
@@ -2076,7 +2119,7 @@ Constructor of [`InputBusinessIntro`](../base/root-i.md#inputbusinessintro).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9C469CD`
 
 ### Parameters
@@ -2117,7 +2160,7 @@ Constructor of [`InputBusinessRecipients`](../base/root-i.md#inputbusinessrecipi
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6F8B32AA`
 
 ### Parameters
@@ -2167,7 +2210,7 @@ Constructor of [`ButtonType`](../base/root-b.md#buttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3FE268FE`
 
 ### Parameters
@@ -2213,7 +2256,7 @@ Constructor of [`InputChannel`](../base/root-i.md#inputchannel).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F35AEC28`
 
 ### Parameters
@@ -2243,7 +2286,7 @@ Constructor of [`InputChannel`](../base/root-i.md#inputchannel).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EE8C1E86`
 
 ### Parameters
@@ -2274,7 +2317,7 @@ Constructor of [`InputChannel`](../base/root-i.md#inputchannel).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5B934F9D`
 
 ### Parameters
@@ -2307,7 +2350,7 @@ Constructor of [`InputChatlist`](../base/root-i.md#inputchatlist).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F3E0DA33`
 
 ### Parameters
@@ -2334,7 +2377,7 @@ Constructor of [`InputChatPhoto`](../base/root-i.md#inputchatphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8953AD37`
 
 ### Parameters
@@ -2361,7 +2404,7 @@ Constructor of [`InputChatPhoto`](../base/root-i.md#inputchatphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1CA48F57`
 
 ### Parameters
@@ -2387,7 +2430,7 @@ Constructor of [`InputChatTheme`](../base/root-i.md#inputchattheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C93DE95C`
 
 ### Parameters
@@ -2414,7 +2457,7 @@ Constructor of [`InputChatTheme`](../base/root-i.md#inputchattheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `83268483`
 
 ### Parameters
@@ -2440,7 +2483,7 @@ Constructor of [`InputChatTheme`](../base/root-i.md#inputchattheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `87E5DFE4`
 
 ### Parameters
@@ -2473,7 +2516,7 @@ Constructor of [`InputChatPhoto`](../base/root-i.md#inputchatphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDCDAEC0`
 
 ### Parameters
@@ -2509,7 +2552,7 @@ Constructor of [`InputCheckPasswordSRP`](../base/root-i.md#inputcheckpasswordsrp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9880F658`
 
 ### Parameters
@@ -2540,7 +2583,7 @@ Constructor of [`InputCheckPasswordSRP`](../base/root-i.md#inputcheckpasswordsrp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D27FF082`
 
 ### Parameters
@@ -2577,7 +2620,7 @@ Constructor of [`InputClientProxy`](../base/root-i.md#inputclientproxy).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `75588B3F`
 
 ### Parameters
@@ -2607,7 +2650,7 @@ Constructor of [`InputCollectible`](../base/root-i.md#inputcollectible).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A2E214A4`
 
 ### Parameters
@@ -2634,7 +2677,7 @@ Constructor of [`InputCollectible`](../base/root-i.md#inputcollectible).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E39460A9`
 
 ### Parameters
@@ -2661,7 +2704,7 @@ Constructor of [`InputDialogPeer`](../base/root-i.md#inputdialogpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FCAAFEB7`
 
 ### Parameters
@@ -2688,7 +2731,7 @@ Constructor of [`InputDialogPeer`](../base/root-i.md#inputdialogpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `69EF72C4`
 
 ### Parameters
@@ -2715,7 +2758,7 @@ Constructor of [`InputDialogPeer`](../base/root-i.md#inputdialogpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `64600527`
 
 ### Parameters
@@ -2747,7 +2790,7 @@ Constructor of [`InputDocument`](../base/root-i.md#inputdocument).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1ABFB575`
 
 ### Parameters
@@ -2780,7 +2823,7 @@ Constructor of [`InputDocument`](../base/root-i.md#inputdocument).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `72F0EAAE`
 
 ### Parameters
@@ -2812,7 +2855,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BAD07584`
 
 ### Parameters
@@ -2852,7 +2895,7 @@ Constructor of [`EmojiStatus`](../base/root-e.md#emojistatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7141DBF`
 
 ### Parameters
@@ -2886,7 +2929,7 @@ Constructor of [`InputEncryptedChat`](../base/root-i.md#inputencryptedchat).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F141B5E1`
 
 ### Parameters
@@ -2920,7 +2963,7 @@ Constructor of [`InputEncryptedFile`](../base/root-i.md#inputencryptedfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5A17B5E5`
 
 ### Parameters
@@ -2955,7 +2998,7 @@ Constructor of [`InputEncryptedFile`](../base/root-i.md#inputencryptedfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2DC173C8`
 
 ### Parameters
@@ -2988,7 +3031,7 @@ Constructor of [`InputEncryptedFile`](../base/root-i.md#inputencryptedfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1837C364`
 
 ### Parameters
@@ -3018,7 +3061,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F5235D55`
 
 ### Parameters
@@ -3054,7 +3097,7 @@ Constructor of [`InputEncryptedFile`](../base/root-i.md#inputencryptedfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `64BD0306`
 
 ### Parameters
@@ -3096,7 +3139,7 @@ Constructor of [`InputFile`](../base/root-i.md#inputfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F52FF27F`
 
 ### Parameters
@@ -3137,7 +3180,7 @@ Constructor of [`InputFile`](../base/root-i.md#inputfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FA4F0BB5`
 
 ### Parameters
@@ -3176,7 +3219,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DFDAABE1`
 
 ### Parameters
@@ -3212,7 +3255,7 @@ Constructor of [`InputFile`](../base/root-i.md#inputfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `62DC8B48`
 
 ### Parameters
@@ -3243,7 +3286,7 @@ Constructor of [`InputFolderPeer`](../base/root-i.md#inputfolderpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FBD2C296`
 
 ### Parameters
@@ -3277,7 +3320,7 @@ Constructor of [`InputGame`](../base/root-i.md#inputgame).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `32C3E77`
 
 ### Parameters
@@ -3311,7 +3354,7 @@ Constructor of [`InputGame`](../base/root-i.md#inputgame).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C331E80A`
 
 ### Parameters
@@ -3346,7 +3389,7 @@ Constructor of [`InputGeoPoint`](../base/root-i.md#inputgeopoint).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `48222FAF`
 
 ### Parameters
@@ -3379,7 +3422,7 @@ Constructor of [`InputGeoPoint`](../base/root-i.md#inputgeopoint).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E4C123D6`
 
 ### Parameters
@@ -3409,7 +3452,7 @@ Constructor of [`InputGroupCall`](../base/root-i.md#inputgroupcall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D8AA840F`
 
 ### Parameters
@@ -3439,7 +3482,7 @@ Constructor of [`InputGroupCall`](../base/root-i.md#inputgroupcall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8C10603F`
 
 ### Parameters
@@ -3466,7 +3509,7 @@ Constructor of [`InputGroupCall`](../base/root-i.md#inputgroupcall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FE06823F`
 
 ### Parameters
@@ -3500,7 +3543,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `598A92A`
 
 ### Parameters
@@ -3545,7 +3588,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9961BCB4`
 
 ### Parameters
@@ -3581,7 +3624,7 @@ Constructor of [`InlineButtonType`](../base/root-i.md#inlinebuttontype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `53F3CE5A`
 
 ### Parameters
@@ -3612,7 +3655,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F4997E42`
 
 ### Parameters
@@ -3642,7 +3685,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `34E793F1`
 
 ### Parameters
@@ -3673,7 +3716,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C5B56859`
 
 ### Parameters
@@ -3703,7 +3746,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E77F614`
 
 ### Parameters
@@ -3734,7 +3777,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `98986C0D`
 
 ### Parameters
@@ -3769,7 +3812,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DABAB2EF`
 
 ### Parameters
@@ -3802,7 +3845,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C326CAEF`
 
 ### Parameters
@@ -3836,7 +3879,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E8625E92`
 
 ### Parameters
@@ -3883,7 +3926,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1ECAFA10`
 
 ### Parameters
@@ -3925,7 +3968,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `923D8D1`
 
 ### Parameters
@@ -3956,7 +3999,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9A0B48B8`
 
 ### Parameters
@@ -3993,7 +4036,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E9B0C658`
 
 ### Parameters
@@ -4036,7 +4079,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4A5F5BD9`
 
 ### Parameters
@@ -4070,7 +4113,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4D818D5D`
 
 ### Parameters
@@ -4100,7 +4143,7 @@ Constructor of [`InputInvoice`](../base/root-i.md#inputinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `65F00CE3`
 
 ### Parameters
@@ -4132,7 +4175,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2271F2BF`
 
 ### Parameters
@@ -4170,7 +4213,7 @@ Constructor of [`MediaArea`](../base/root-m.md#mediaarea).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B282217F`
 
 ### Parameters
@@ -4209,7 +4252,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F8AB7DFB`
 
 ### Parameters
@@ -4245,7 +4288,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E66FBF7B`
 
 ### Parameters
@@ -4280,7 +4323,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A8763AB5`
 
 ### Parameters
@@ -4329,7 +4372,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `779600F9`
 
 ### Parameters
@@ -4368,7 +4411,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9664F57F`
 
 ### Parameters
@@ -4394,7 +4437,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D33F43F3`
 
 ### Parameters
@@ -4428,7 +4471,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `971FA843`
 
 ### Parameters
@@ -4467,7 +4510,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F9C44144`
 
 ### Parameters
@@ -4505,7 +4548,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `405FEF0D`
 
 ### Parameters
@@ -4561,7 +4604,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C4103386`
 
 ### Parameters
@@ -4601,7 +4644,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E3AF4434`
 
 ### Parameters
@@ -4645,7 +4688,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E5BBFE1A`
 
 ### Parameters
@@ -4686,7 +4729,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `883A4108`
 
 ### Parameters
@@ -4733,7 +4776,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F3A9244A`
 
 ### Parameters
@@ -4770,7 +4813,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `89FDD778`
 
 ### Parameters
@@ -4800,7 +4843,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9FC55FDE`
 
 ### Parameters
@@ -4840,7 +4883,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `37C9330`
 
 ### Parameters
@@ -4905,7 +4948,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7D8375DA`
 
 ### Parameters
@@ -4955,7 +4998,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C13D1C11`
 
 ### Parameters
@@ -5003,7 +5046,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C21B8849`
 
 ### Parameters
@@ -5048,7 +5091,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `44F6C04E`
 
 ### Parameters
@@ -5097,7 +5140,7 @@ Constructor of [`InputMedia`](../base/root-i.md#inputmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7C855CB5`
 
 ### Parameters
@@ -5131,7 +5174,7 @@ Constructor of [`InputMessage`](../base/root-i.md#inputmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ACFA1A7E`
 
 ### Parameters
@@ -5166,7 +5209,7 @@ Constructor of [`MessageEntity`](../base/root-m.md#messageentity).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `208E68C9`
 
 ### Parameters
@@ -5199,7 +5242,7 @@ Constructor of [`InputMessage`](../base/root-i.md#inputmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A676A322`
 
 ### Parameters
@@ -5226,7 +5269,7 @@ Constructor of [`InputMessage`](../base/root-i.md#inputmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `86872538`
 
 ### Parameters
@@ -5260,7 +5303,7 @@ Constructor of [`InputMessageReadMetric`](../base/root-i.md#inputmessagereadmetr
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `402B4495`
 
 ### Parameters
@@ -5302,7 +5345,7 @@ Constructor of [`InputMessage`](../base/root-i.md#inputmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BAD88395`
 
 ### Parameters
@@ -5329,7 +5372,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3A20ECB8`
 
 ### Parameters
@@ -5355,7 +5398,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E062DB83`
 
 ### Parameters
@@ -5381,7 +5424,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9EDDF188`
 
 ### Parameters
@@ -5407,7 +5450,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `57E2F66C`
 
 ### Parameters
@@ -5433,7 +5476,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E7026D0D`
 
 ### Parameters
@@ -5459,7 +5502,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FFC86587`
 
 ### Parameters
@@ -5485,7 +5528,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3751B49E`
 
 ### Parameters
@@ -5511,7 +5554,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C1F8E69A`
 
 ### Parameters
@@ -5537,7 +5580,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `80C99768`
 
 ### Parameters
@@ -5564,7 +5607,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9609A51C`
 
 ### Parameters
@@ -5590,7 +5633,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `56E9F0E4`
 
 ### Parameters
@@ -5616,7 +5659,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1BB00451`
 
 ### Parameters
@@ -5642,7 +5685,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FA2BC90A`
 
 ### Parameters
@@ -5668,7 +5711,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B549DA53`
 
 ### Parameters
@@ -5694,7 +5737,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7A7C17A4`
 
 ### Parameters
@@ -5720,7 +5763,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7EF0DD87`
 
 ### Parameters
@@ -5746,7 +5789,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9FC00E65`
 
 ### Parameters
@@ -5772,7 +5815,7 @@ Constructor of [`MessagesFilter`](../base/root-m.md#messagesfilter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `50F5C392`
 
 ### Parameters
@@ -5798,7 +5841,7 @@ Constructor of [`InputNotifyPeer`](../base/root-i.md#inputnotifypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B1DB7C7E`
 
 ### Parameters
@@ -5824,7 +5867,7 @@ Constructor of [`InputNotifyPeer`](../base/root-i.md#inputnotifypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4A95E84E`
 
 ### Parameters
@@ -5850,7 +5893,7 @@ Constructor of [`InputNotifyPeer`](../base/root-i.md#inputnotifypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `27BB1ADC`
 
 ### Parameters
@@ -5881,7 +5924,7 @@ Constructor of [`InputNotifyPeer`](../base/root-i.md#inputnotifypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5C467992`
 
 ### Parameters
@@ -5911,7 +5954,7 @@ Constructor of [`InputNotifyPeer`](../base/root-i.md#inputnotifypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B8BC5B0C`
 
 ### Parameters
@@ -5938,7 +5981,7 @@ Constructor of [`InputNotifyPeer`](../base/root-i.md#inputnotifypeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `193B4417`
 
 ### Parameters
@@ -5971,7 +6014,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `574B617F`
 
 ### Parameters
@@ -6015,7 +6058,7 @@ Constructor of [`InputPasskeyCredential`](../base/root-i.md#inputpasskeycredenti
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3C27B78F`
 
 ### Parameters
@@ -6054,7 +6097,7 @@ Constructor of [`InputPasskeyResponse`](../base/root-i.md#inputpasskeyresponse).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C31FC14A`
 
 ### Parameters
@@ -6094,7 +6137,7 @@ Constructor of [`InputPasskeyResponse`](../base/root-i.md#inputpasskeyresponse).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E63935C`
 
 ### Parameters
@@ -6128,7 +6171,7 @@ Constructor of [`InputPaymentCredentials`](../base/root-i.md#inputpaymentcredent
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3417D728`
 
 ### Parameters
@@ -6158,7 +6201,7 @@ Constructor of [`InputPaymentCredentials`](../base/root-i.md#inputpaymentcredent
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AA1C39F`
 
 ### Parameters
@@ -6185,7 +6228,7 @@ Constructor of [`InputPaymentCredentials`](../base/root-i.md#inputpaymentcredent
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8AC32801`
 
 ### Parameters
@@ -6216,7 +6259,7 @@ Constructor of [`InputPaymentCredentials`](../base/root-i.md#inputpaymentcredent
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C10EB2CF`
 
 ### Parameters
@@ -6250,7 +6293,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `27BCBBFC`
 
 ### Parameters
@@ -6285,7 +6328,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BD2A0840`
 
 ### Parameters
@@ -6318,7 +6361,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `35A95CB9`
 
 ### Parameters
@@ -6345,7 +6388,7 @@ Constructor of [`PeerColor`](../base/root-p.md#peercolor).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B8EA86A9`
 
 ### Parameters
@@ -6372,7 +6415,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7F3B18EA`
 
 ### Parameters
@@ -6407,7 +6450,7 @@ Constructor of [`InputPeerNotifySettings`](../base/root-i.md#inputpeernotifysett
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CACB6AE2`
 
 ### Parameters
@@ -6457,7 +6500,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `37257E99`
 
 ### Parameters
@@ -6490,7 +6533,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7DA07EC9`
 
 ### Parameters
@@ -6520,7 +6563,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DDE8A54C`
 
 ### Parameters
@@ -6555,7 +6598,7 @@ Constructor of [`InputPeer`](../base/root-i.md#inputpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A87B0A1C`
 
 ### Parameters
@@ -6592,7 +6635,7 @@ Constructor of [`InputPhoneCall`](../base/root-i.md#inputphonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1E36FDED`
 
 ### Parameters
@@ -6629,7 +6672,7 @@ Constructor of [`InputContact`](../base/root-i.md#inputcontact).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6A1DC4BE`
 
 ### Parameters
@@ -6673,7 +6716,7 @@ Constructor of [`InputPhoto`](../base/root-i.md#inputphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3BB3B94A`
 
 ### Parameters
@@ -6706,7 +6749,7 @@ Constructor of [`InputPhoto`](../base/root-i.md#inputphoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1CD7BF0D`
 
 ### Parameters
@@ -6738,7 +6781,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `40181FFE`
 
 ### Parameters
@@ -6782,7 +6825,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D83466F3`
 
 ### Parameters
@@ -6828,7 +6871,7 @@ Constructor of [`PollAnswer`](../base/root-p.md#pollanswer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `199FED96`
 
 ### Parameters
@@ -6858,7 +6901,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3823CC40`
 
 ### Parameters
@@ -6884,7 +6927,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D1219BDD`
 
 ### Parameters
@@ -6910,7 +6953,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D65A11CC`
 
 ### Parameters
@@ -6936,7 +6979,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDFB0426`
 
 ### Parameters
@@ -6962,7 +7005,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A4DD4C08`
 
 ### Parameters
@@ -6988,7 +7031,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDC597B4`
 
 ### Parameters
@@ -7014,7 +7057,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FABADC5F`
 
 ### Parameters
@@ -7040,7 +7083,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `352DAFA`
 
 ### Parameters
@@ -7066,7 +7109,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DB9E70D2`
 
 ### Parameters
@@ -7092,7 +7135,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5719BACC`
 
 ### Parameters
@@ -7118,7 +7161,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4DBE9226`
 
 ### Parameters
@@ -7144,7 +7187,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E1732341`
 
 ### Parameters
@@ -7170,7 +7213,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4F96CB18`
 
 ### Parameters
@@ -7196,7 +7239,7 @@ Constructor of [`InputPrivacyKey`](../base/root-i.md#inputprivacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AEE69D68`
 
 ### Parameters
@@ -7222,7 +7265,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `184B35CE`
 
 ### Parameters
@@ -7248,7 +7291,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5A4FCCE5`
 
 ### Parameters
@@ -7274,7 +7317,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `840649CF`
 
 ### Parameters
@@ -7301,7 +7344,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2F453E49`
 
 ### Parameters
@@ -7327,7 +7370,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D09E07B`
 
 ### Parameters
@@ -7353,7 +7396,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `77CDC9F1`
 
 ### Parameters
@@ -7379,7 +7422,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `131CC67F`
 
 ### Parameters
@@ -7406,7 +7449,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D66B66C9`
 
 ### Parameters
@@ -7432,7 +7475,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C4E57915`
 
 ### Parameters
@@ -7458,7 +7501,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E94F0F86`
 
 ### Parameters
@@ -7485,7 +7528,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BA52007`
 
 ### Parameters
@@ -7511,7 +7554,7 @@ Constructor of [`InputPrivacyRule`](../base/root-i.md#inputprivacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `90110467`
 
 ### Parameters
@@ -7538,7 +7581,7 @@ Constructor of [`InputQuickReplyShortcut`](../base/root-i.md#inputquickreplyshor
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `24596D41`
 
 ### Parameters
@@ -7565,7 +7608,7 @@ Constructor of [`InputQuickReplyShortcut`](../base/root-i.md#inputquickreplyshor
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1190CF1`
 
 ### Parameters
@@ -7592,7 +7635,7 @@ Constructor of [`InputReplyTo`](../base/root-i.md#inputreplyto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4119B95E`
 
 ### Parameters
@@ -7631,7 +7674,7 @@ Constructor of [`InputReplyTo`](../base/root-i.md#inputreplyto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `75C1AD70`
 
 ### Parameters
@@ -7685,7 +7728,7 @@ Constructor of [`InputReplyTo`](../base/root-i.md#inputreplyto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `69D66C45`
 
 ### Parameters
@@ -7716,7 +7759,7 @@ Constructor of [`InputReplyTo`](../base/root-i.md#inputreplyto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5881323A`
 
 ### Parameters
@@ -7746,7 +7789,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ADF44EE3`
 
 ### Parameters
@@ -7772,7 +7815,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9B89F93A`
 
 ### Parameters
@@ -7798,7 +7841,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F5DDD6E7`
 
 ### Parameters
@@ -7824,7 +7867,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DBD4FEED`
 
 ### Parameters
@@ -7850,7 +7893,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A8EB2BE`
 
 ### Parameters
@@ -7876,7 +7919,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C1E4A2B1`
 
 ### Parameters
@@ -7902,7 +7945,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9EC7863D`
 
 ### Parameters
@@ -7928,7 +7971,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2E59D922`
 
 ### Parameters
@@ -7954,7 +7997,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `58DBCAB8`
 
 ### Parameters
@@ -7980,7 +8023,7 @@ Constructor of [`ReportReason`](../base/root-r.md#reportreason).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1E22C78D`
 
 ### Parameters
@@ -8010,7 +8053,7 @@ Constructor of [`InputRichFile`](../base/root-i.md#inputrichfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `83281DBD`
 
 ### Parameters
@@ -8044,7 +8087,7 @@ Constructor of [`InputRichFile`](../base/root-i.md#inputrichfile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9B00622B`
 
 ### Parameters
@@ -8082,7 +8125,7 @@ Constructor of [`InputRichMessage`](../base/root-i.md#inputrichmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E4C449FC`
 
 ### Parameters
@@ -8130,7 +8173,7 @@ Constructor of [`InputRichMessage`](../base/root-i.md#inputrichmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DACB836A`
 
 ### Parameters
@@ -8172,7 +8215,7 @@ Constructor of [`InputRichMessage`](../base/root-i.md#inputrichmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4B572C`
 
 ### Parameters
@@ -8212,7 +8255,7 @@ Constructor of [`InputSavedStarGift`](../base/root-i.md#inputsavedstargift).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F101AA7F`
 
 ### Parameters
@@ -8242,7 +8285,7 @@ Constructor of [`InputSavedStarGift`](../base/root-i.md#inputsavedstargift).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2085C238`
 
 ### Parameters
@@ -8269,7 +8312,7 @@ Constructor of [`InputSavedStarGift`](../base/root-i.md#inputsavedstargift).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `69279795`
 
 ### Parameters
@@ -8300,7 +8343,7 @@ Constructor of [`InputSecureFile`](../base/root-i.md#inputsecurefile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5367E5BE`
 
 ### Parameters
@@ -8334,7 +8377,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CBC7EE28`
 
 ### Parameters
@@ -8371,7 +8414,7 @@ Constructor of [`InputSecureFile`](../base/root-i.md#inputsecurefile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3334B0F0`
 
 ### Parameters
@@ -8420,7 +8463,7 @@ Constructor of [`InputSecureValue`](../base/root-i.md#inputsecurevalue).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DB21D0A7`
 
 ### Parameters
@@ -8474,7 +8517,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A937C7BE`
 
 ### Parameters
@@ -8510,7 +8553,7 @@ Constructor of [`ShareTheme`](../base/root-s.md#sharetheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3FB92B5B`
 
 ### Parameters
@@ -8543,7 +8586,7 @@ Constructor of [`InputSingleMedia`](../base/root-i.md#inputsinglemedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1CC6E91F`
 
 ### Parameters
@@ -8579,7 +8622,7 @@ Constructor of [`InputStarGiftAuction`](../base/root-i.md#inputstargiftauction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2E16C98`
 
 ### Parameters
@@ -8606,7 +8649,7 @@ Constructor of [`InputStarGiftAuction`](../base/root-i.md#inputstargiftauction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7AB58308`
 
 ### Parameters
@@ -8637,7 +8680,7 @@ Constructor of [`InputStarsTransaction`](../base/root-i.md#inputstarstransaction
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `206AE6D1`
 
 ### Parameters
@@ -8667,7 +8710,7 @@ Constructor of [`InputStickeredMedia`](../base/root-i.md#inputstickeredmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `438865B`
 
 ### Parameters
@@ -8694,7 +8737,7 @@ Constructor of [`InputStickeredMedia`](../base/root-i.md#inputstickeredmedia).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4A992157`
 
 ### Parameters
@@ -8721,7 +8764,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `28703C8`
 
 ### Parameters
@@ -8747,7 +8790,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CDE3739`
 
 ### Parameters
@@ -8773,7 +8816,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E67F520E`
 
 ### Parameters
@@ -8800,7 +8843,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `49748553`
 
 ### Parameters
@@ -8826,7 +8869,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `29D0F5EE`
 
 ### Parameters
@@ -8852,7 +8895,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `44C1F8E9`
 
 ### Parameters
@@ -8878,7 +8921,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4C4D4CE`
 
 ### Parameters
@@ -8904,7 +8947,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FFB62B95`
 
 ### Parameters
@@ -8934,7 +8977,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9DE7A269`
 
 ### Parameters
@@ -8970,7 +9013,7 @@ Constructor of [`InputStickerSetItem`](../base/root-i.md#inputstickersetitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `32DA9E9C`
 
 ### Parameters
@@ -9006,7 +9049,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C88B3B02`
 
 ### Parameters
@@ -9032,7 +9075,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `861CC8A0`
 
 ### Parameters
@@ -9063,7 +9106,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D84F3DB`
 
 ### Parameters
@@ -9093,7 +9136,7 @@ Constructor of [`InputStickerSet`](../base/root-i.md#inputstickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1CF671A0`
 
 ### Parameters
@@ -9127,7 +9170,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3FC18057`
 
 ### Parameters
@@ -9174,7 +9217,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `616F7FE8`
 
 ### Parameters
@@ -9214,7 +9257,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FB790393`
 
 ### Parameters
@@ -9265,7 +9308,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `160544CA`
 
 ### Parameters
@@ -9323,7 +9366,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A6751E66`
 
 ### Parameters
@@ -9359,7 +9402,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1D741EF7`
 
 ### Parameters
@@ -9409,7 +9452,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `751F08FA`
 
 ### Parameters
@@ -9475,7 +9518,7 @@ Constructor of [`InputStorePaymentPurpose`](../base/root-i.md#inputstorepaymentp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F9A2A6CB`
 
 ### Parameters
@@ -9511,7 +9554,7 @@ Constructor of [`InputFileLocation`](../base/root-i.md#inputfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `29BE5899`
 
 ### Parameters
@@ -9541,7 +9584,7 @@ Constructor of [`InputTheme`](../base/root-i.md#inputtheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3C5693E9`
 
 ### Parameters
@@ -9580,7 +9623,7 @@ Constructor of [`InputThemeSettings`](../base/root-i.md#inputthemesettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8FDE504F`
 
 ### Parameters
@@ -9625,7 +9668,7 @@ Constructor of [`InputTheme`](../base/root-i.md#inputtheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F5890DF1`
 
 ### Parameters
@@ -9658,7 +9701,7 @@ Constructor of [`InputTonConnectOauthSession`](../base/root-i.md#inputtonconnect
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `629F66CE`
 
 ### Parameters
@@ -9698,7 +9741,7 @@ Constructor of [`InputUser`](../base/root-i.md#inputuser).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F21158C6`
 
 ### Parameters
@@ -9728,7 +9771,7 @@ Constructor of [`InputUser`](../base/root-i.md#inputuser).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B98886CF`
 
 ### Parameters
@@ -9759,7 +9802,7 @@ Constructor of [`InputUser`](../base/root-i.md#inputuser).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1DA448E2`
 
 ### Parameters
@@ -9792,7 +9835,7 @@ Constructor of [`InputUser`](../base/root-i.md#inputuser).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F7C1B13F`
 
 ### Parameters
@@ -9822,7 +9865,7 @@ Constructor of [`InputWalletCardSticker`](../base/root-i.md#inputwalletcardstick
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `57DF45A7`
 
 ### Parameters
@@ -9857,7 +9900,7 @@ Constructor of [`InputWalletReplacement`](../base/root-i.md#inputwalletreplaceme
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `66A66A3B`
 
 ### Parameters
@@ -9890,7 +9933,7 @@ Constructor of [`InputWalletReplacement`](../base/root-i.md#inputwalletreplaceme
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `63A440DC`
 
 ### Parameters
@@ -9920,7 +9963,7 @@ Constructor of [`InputWallPaper`](../base/root-i.md#inputwallpaper).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E630B979`
 
 ### Parameters
@@ -9950,7 +9993,7 @@ Constructor of [`InputWallPaper`](../base/root-i.md#inputwallpaper).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `967A462E`
 
 ### Parameters
@@ -9977,7 +10020,7 @@ Constructor of [`InputWallPaper`](../base/root-i.md#inputwallpaper).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `72091C80`
 
 ### Parameters
@@ -10010,7 +10053,7 @@ Constructor of [`InputWebDocument`](../base/root-i.md#inputwebdocument).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9BED434D`
 
 ### Parameters
@@ -10052,7 +10095,7 @@ Constructor of [`InputWebFileLocation`](../base/root-i.md#inputwebfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F46FE924`
 
 ### Parameters
@@ -10096,7 +10139,7 @@ Constructor of [`InputWebFileLocation`](../base/root-i.md#inputwebfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9F2221C9`
 
 ### Parameters
@@ -10142,7 +10185,7 @@ Constructor of [`InputWebFileLocation`](../base/root-i.md#inputwebfilelocation).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C239D686`
 
 ### Parameters
@@ -10189,7 +10232,7 @@ Constructor of [`Invoice`](../base/root-i.md#invoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `49EE584`
 
 ### Parameters
@@ -10262,7 +10305,7 @@ Constructor of [`IpPort`](../base/root-i.md#ipport).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D433AD73`
 
 ### Parameters
@@ -10297,7 +10340,7 @@ Constructor of [`IpPort`](../base/root-i.md#ipport).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `37982646`
 
 ### Parameters

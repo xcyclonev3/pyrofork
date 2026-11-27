@@ -4,6 +4,8 @@
 
 ## Contents
 
+- [`CancelStarGiftOnchainOffer`](#cancelstargiftonchainoffer)
+- [`CancelStarGiftOnchainSale`](#cancelstargiftonchainsale)
 - [`CanPurchaseStore`](#canpurchasestore)
 - [`ChangeStarsSubscription`](#changestarssubscription)
 - [`CheckCanSendGift`](#checkcansendgift)
@@ -14,6 +16,64 @@
 - [`CraftStarGift`](#craftstargift)
 - [`CreateOnrampSession`](#createonrampsession)
 - [`CreateStarGiftCollection`](#createstargiftcollection)
+
+## CancelStarGiftOnchainOffer
+
+**Qualified name:** `pyrogram.raw.functions.payments.CancelStarGiftOnchainOffer`  
+**Constructor ID:** `0x1c12babc`
+
+### Constructor
+
+```python
+def __init__(*, offer_msg_id: int) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `1C12BABC`
+
+### Parameters
+
+- **`offer_msg_id`** (`int` `32-bit`)
+  N/A
+
+### Returns
+
+[`payments.StarGiftOnchainOfferTx`](../base/payments-s.md#stargiftonchainoffertx)
+
+---
+
+## CancelStarGiftOnchainSale
+
+**Qualified name:** `pyrogram.raw.functions.payments.CancelStarGiftOnchainSale`  
+**Constructor ID:** `0xa24f493a`
+
+### Constructor
+
+```python
+def __init__(*, slug: str) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `A24F493A`
+
+### Parameters
+
+- **`slug`** (`str`)
+  N/A
+
+### Returns
+
+[`payments.StarGiftOnchainSalePayload`](../base/payments-s.md#stargiftonchainsalepayload)
+
+---
 
 ## CanPurchaseStore
 
@@ -30,7 +90,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4FDC5EA7`
 
 ### Parameters
@@ -64,7 +124,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C7770878`
 
 ### Parameters
@@ -99,7 +159,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C0C4EDC9`
 
 ### Parameters
@@ -128,7 +188,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8E51B4C1`
 
 ### Parameters
@@ -161,7 +221,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D83D70C1`
 
 ### Parameters
@@ -197,7 +257,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7ED5348A`
 
 ### Parameters
@@ -229,7 +289,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `74BF076B`
 
 ### Parameters
@@ -258,7 +318,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B0F9684F`
 
 ### Parameters
@@ -300,7 +360,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A2197CF6`
 
 ### Parameters
@@ -364,7 +424,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1F4A0E87`
 
 ### Parameters

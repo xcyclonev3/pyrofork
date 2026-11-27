@@ -19,6 +19,11 @@
   - [Details](#details-2)
   - [Parameters](#parameters-2)
   - [Returns](#returns-2)
+- [InviteUsersToBot](#inviteuserstobot)
+  - [Constructor](#constructor-3)
+  - [Details](#details-3)
+  - [Parameters](#parameters-3)
+  - [Returns](#returns-3)
 
 ## ImportChatInvite
 
@@ -35,7 +40,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DE91436E`
 
 ### Parameters
@@ -69,7 +74,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `34090C3B`
 
 ### Parameters
@@ -108,7 +113,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C78FE460`
 
 ### Parameters
@@ -122,3 +127,39 @@ Telegram API function.
 ### Returns
 
 [`messages.StickerSetInstallResult`](../base/messages-s.md#stickersetinstallresult)
+
+---
+
+## InviteUsersToBot
+
+**Qualified name:** `pyrogram.raw.functions.messages.InviteUsersToBot`  
+**Constructor ID:** `0x1db7effb`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    bot: 'raw.base.InputUser',
+    users: List['raw.base.InputUser']
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `1DB7EFFB`
+
+### Parameters
+
+- **`bot`** ([`InputUser`](../base/root-i.md#inputuser))
+  N/A
+
+- **`users`** (List of [`InputUser`](../base/root-i.md#inputuser))
+  N/A
+
+### Returns
+
+`bool`

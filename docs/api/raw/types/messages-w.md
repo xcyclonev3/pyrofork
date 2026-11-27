@@ -43,7 +43,7 @@ Constructor of [`WebPage`](../base/messages-w.md#webpage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FD5E12BD`
 
 ### Parameters
@@ -84,7 +84,7 @@ Constructor of [`WebPagePreview`](../base/messages-w.md#webpagepreview).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8C9A88AC`
 
 ### Parameters
@@ -125,7 +125,7 @@ Constructor of [`WidgetPublicData`](../base/messages-w.md#widgetpublicdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4493BFF`
 
 ### Parameters
@@ -161,7 +161,7 @@ Constructor of [`WidgetPublicData`](../base/messages-w.md#widgetpublicdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B9196E57`
 
 ### Parameters

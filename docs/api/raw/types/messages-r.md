@@ -42,7 +42,7 @@ Constructor of [`Reactions`](../base/messages-r.md#reactions).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EAFDF716`
 
 ### Parameters
@@ -75,7 +75,7 @@ Constructor of [`Reactions`](../base/messages-r.md#reactions).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B06FDBDF`
 
 ### Parameters
@@ -110,7 +110,7 @@ Constructor of [`RecentStickers`](../base/messages-r.md#recentstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `88D37C56`
 
 ### Parameters
@@ -149,7 +149,7 @@ Constructor of [`RecentStickers`](../base/messages-r.md#recentstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B17F890`
 
 ### Parameters

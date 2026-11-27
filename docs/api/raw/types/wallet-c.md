@@ -25,7 +25,7 @@ Constructor of [`Card`](../base/wallet-c.md#card).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8ED043B1`
 
 ### Parameters
@@ -68,7 +68,7 @@ Constructor of [`CardSticker`](../base/wallet-c.md#cardsticker).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F3010CBA`
 
 ### Parameters

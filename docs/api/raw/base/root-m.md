@@ -113,7 +113,7 @@ def __init__(): ...
 Telegram API base type.
 
 Constructors:
-    This base type has 72 constructors available.
+    This base type has 74 constructors available.
 
 ---
 

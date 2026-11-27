@@ -183,7 +183,7 @@ Constructor of [`SavedDialog`](../base/root-s.md#saveddialog).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BD87CB6C`
 
 ### Parameters
@@ -222,7 +222,7 @@ Constructor of [`SavedContact`](../base/root-s.md#savedcontact).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1142BD56`
 
 ### Parameters
@@ -266,7 +266,7 @@ Constructor of [`SavedReactionTag`](../base/root-s.md#savedreactiontag).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CB6FF828`
 
 ### Parameters
@@ -324,7 +324,7 @@ Constructor of [`SavedStarGift`](../base/root-s.md#savedstargift).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `41DF43FC`
 
 ### Parameters
@@ -424,7 +424,7 @@ Constructor of [`SearchPostsFlood`](../base/root-s.md#searchpostsflood).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E0B5B6A`
 
 ### Parameters
@@ -471,7 +471,7 @@ Constructor of [`SearchResultsPosition`](../base/root-s.md#searchresultsposition
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7F648B67`
 
 ### Parameters
@@ -510,7 +510,7 @@ Constructor of [`SearchResultsCalendarPeriod`](../base/root-s.md#searchresultsca
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C9B0539F`
 
 ### Parameters
@@ -551,7 +551,7 @@ Constructor of [`SecureCredentialsEncrypted`](../base/root-s.md#securecredential
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `33F0EA47`
 
 ### Parameters
@@ -589,7 +589,7 @@ Constructor of [`SecureData`](../base/root-s.md#securedata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8AEABEC3`
 
 ### Parameters
@@ -631,7 +631,7 @@ Constructor of [`SecureFile`](../base/root-s.md#securefile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7D09C27E`
 
 ### Parameters
@@ -676,7 +676,7 @@ Constructor of [`SecureFile`](../base/root-s.md#securefile).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `64199744`
 
 ### Parameters
@@ -702,7 +702,7 @@ Constructor of [`SecurePasswordKdfAlgo`](../base/root-s.md#securepasswordkdfalgo
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BBF2DDA0`
 
 ### Parameters
@@ -729,7 +729,7 @@ Constructor of [`SecurePasswordKdfAlgo`](../base/root-s.md#securepasswordkdfalgo
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `86471D92`
 
 ### Parameters
@@ -756,7 +756,7 @@ Constructor of [`SecurePasswordKdfAlgo`](../base/root-s.md#securepasswordkdfalgo
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4A8537`
 
 ### Parameters
@@ -782,7 +782,7 @@ Constructor of [`SecurePlainData`](../base/root-s.md#secureplaindata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `21EC5A5F`
 
 ### Parameters
@@ -809,7 +809,7 @@ Constructor of [`SecurePlainData`](../base/root-s.md#secureplaindata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7D6099DD`
 
 ### Parameters
@@ -842,7 +842,7 @@ Constructor of [`SecureRequiredType`](../base/root-s.md#securerequiredtype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `829D99DA`
 
 ### Parameters
@@ -878,7 +878,7 @@ Constructor of [`SecureRequiredType`](../base/root-s.md#securerequiredtype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `27477B4`
 
 ### Parameters
@@ -910,7 +910,7 @@ Constructor of [`SecureSecretSettings`](../base/root-s.md#securesecretsettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1527BCAC`
 
 ### Parameters
@@ -954,7 +954,7 @@ Constructor of [`SecureValue`](../base/root-s.md#securevalue).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `187FA0CA`
 
 ### Parameters
@@ -1013,7 +1013,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `869D758F`
 
 ### Parameters
@@ -1052,7 +1052,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E8A40BD9`
 
 ### Parameters
@@ -1093,7 +1093,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7A700873`
 
 ### Parameters
@@ -1131,7 +1131,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `666220E9`
 
 ### Parameters
@@ -1169,7 +1169,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BE3DFA`
 
 ### Parameters
@@ -1207,7 +1207,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `868A2AA5`
 
 ### Parameters
@@ -1245,7 +1245,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E537CED6`
 
 ### Parameters
@@ -1283,7 +1283,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A1144770`
 
 ### Parameters
@@ -1321,7 +1321,7 @@ Constructor of [`SecureValueError`](../base/root-s.md#securevalueerror).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `34636DD8`
 
 ### Parameters
@@ -1358,7 +1358,7 @@ Constructor of [`SecureValueHash`](../base/root-s.md#securevaluehash).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ED1ECDB0`
 
 ### Parameters
@@ -1388,7 +1388,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CBE31E26`
 
 ### Parameters
@@ -1414,7 +1414,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `89137C0D`
 
 ### Parameters
@@ -1440,7 +1440,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6E425C4`
 
 ### Parameters
@@ -1466,7 +1466,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8E3CA7EE`
 
 ### Parameters
@@ -1492,7 +1492,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A0D0744B`
 
 ### Parameters
@@ -1518,7 +1518,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `99A48F23`
 
 ### Parameters
@@ -1544,7 +1544,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3DAC6A00`
 
 ### Parameters
@@ -1570,7 +1570,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `99E3806A`
 
 ### Parameters
@@ -1596,7 +1596,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D2A81E3`
 
 ### Parameters
@@ -1622,7 +1622,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B320AADB`
 
 ### Parameters
@@ -1648,7 +1648,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8B883488`
 
 ### Parameters
@@ -1674,7 +1674,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EA02EC33`
 
 ### Parameters
@@ -1700,7 +1700,7 @@ Constructor of [`SecureValueType`](../base/root-s.md#securevaluetype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FC36954E`
 
 ### Parameters
@@ -1730,7 +1730,7 @@ Constructor of [`SendAsPeer`](../base/root-s.md#sendaspeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B81C7034`
 
 ### Parameters
@@ -1760,7 +1760,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FD5EC8F5`
 
 ### Parameters
@@ -1786,7 +1786,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `628CBC6F`
 
 ### Parameters
@@ -1812,7 +1812,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B05AC6B1`
 
 ### Parameters
@@ -1843,7 +1843,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `25972BCB`
 
 ### Parameters
@@ -1876,7 +1876,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B665902E`
 
 ### Parameters
@@ -1903,7 +1903,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DD6A8F48`
 
 ### Parameters
@@ -1929,7 +1929,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `176F8BA1`
 
 ### Parameters
@@ -1955,7 +1955,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DBDA9246`
 
 ### Parameters
@@ -1982,7 +1982,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D52F73F7`
 
 ### Parameters
@@ -2008,7 +2008,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `88F27FBC`
 
 ### Parameters
@@ -2034,7 +2034,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A187D66F`
 
 ### Parameters
@@ -2066,7 +2066,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `52564893`
 
 ### Parameters
@@ -2102,7 +2102,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FBF902B0`
 
 ### Parameters
@@ -2135,7 +2135,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3630B85A`
 
 ### Parameters
@@ -2171,7 +2171,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `16BF744E`
 
 ### Parameters
@@ -2197,7 +2197,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F351D7AB`
 
 ### Parameters
@@ -2224,7 +2224,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AA0CD9E4`
 
 ### Parameters
@@ -2251,7 +2251,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D1D34A26`
 
 ### Parameters
@@ -2278,7 +2278,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `243E1C66`
 
 ### Parameters
@@ -2305,7 +2305,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E9763AEC`
 
 ### Parameters
@@ -2340,7 +2340,7 @@ Constructor of [`ServerDHInnerData`](../base/root-s.md#serverdhinnerdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B5890DBA`
 
 ### Parameters
@@ -2387,7 +2387,7 @@ Constructor of [`ServerDHParams`](../base/root-s.md#serverdhparams).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `79CB045D`
 
 ### Parameters
@@ -2428,7 +2428,7 @@ Constructor of [`ServerDHParams`](../base/root-s.md#serverdhparams).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D0E8075C`
 
 ### Parameters
@@ -2472,7 +2472,7 @@ Constructor of [`ShareThemeBackdropOption`](../base/root-s.md#sharethemebackdrop
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `45C1D652`
 
 ### Parameters
@@ -2518,7 +2518,7 @@ Constructor of [`ShareThemeBackdrops`](../base/root-s.md#sharethemebackdrops).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AAEADCE0`
 
 ### Parameters
@@ -2551,7 +2551,7 @@ Constructor of [`ShareThemeBackdrops`](../base/root-s.md#sharethemebackdrops).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7A3F6DFF`
 
 ### Parameters
@@ -2580,7 +2580,7 @@ Constructor of [`ShareTheme`](../base/root-s.md#sharetheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `95ACE84F`
 
 ### Parameters
@@ -2610,7 +2610,7 @@ Constructor of [`ShareTheme`](../base/root-s.md#sharetheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `64B334E1`
 
 ### Parameters
@@ -2640,7 +2640,7 @@ Constructor of [`ShareTheme`](../base/root-s.md#sharetheme).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EBECE66D`
 
 ### Parameters
@@ -2672,7 +2672,7 @@ Constructor of [`ShippingOption`](../base/root-s.md#shippingoption).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B6213CDF`
 
 ### Parameters
@@ -2710,7 +2710,7 @@ Constructor of [`SmsJob`](../base/root-s.md#smsjob).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E6A1EEB8`
 
 ### Parameters
@@ -2746,7 +2746,7 @@ Constructor of [`SendMessageAction`](../base/root-s.md#sendmessageaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D92C2285`
 
 ### Parameters
@@ -2789,7 +2789,7 @@ Constructor of [`SponsoredMessage`](../base/root-s.md#sponsoredmessage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7DBF8673`
 
 ### Parameters
@@ -2862,7 +2862,7 @@ Constructor of [`SponsoredMessageReportOption`](../base/root-s.md#sponsoredmessa
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `430D3150`
 
 ### Parameters
@@ -2898,7 +2898,7 @@ Constructor of [`SponsoredPeer`](../base/root-s.md#sponsoredpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C69708D3`
 
 ### Parameters
@@ -2964,7 +2964,7 @@ Constructor of [`StarGift`](../base/root-s.md#stargift).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `313A9547`
 
 ### Parameters
@@ -3077,7 +3077,7 @@ Constructor of [`StarGiftActiveAuctionState`](../base/root-s.md#stargiftactiveau
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D31BC45D`
 
 ### Parameters
@@ -3119,7 +3119,7 @@ Constructor of [`StarGiftAttribute`](../base/root-s.md#stargiftattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9F2504E4`
 
 ### Parameters
@@ -3168,7 +3168,7 @@ Constructor of [`StarGiftAttributeCounter`](../base/root-s.md#stargiftattributec
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2EB1B658`
 
 ### Parameters
@@ -3198,7 +3198,7 @@ Constructor of [`StarGiftAttributeId`](../base/root-s.md#stargiftattributeid).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1F01C757`
 
 ### Parameters
@@ -3225,7 +3225,7 @@ Constructor of [`StarGiftAttributeId`](../base/root-s.md#stargiftattributeid).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `48AAAE3C`
 
 ### Parameters
@@ -3252,7 +3252,7 @@ Constructor of [`StarGiftAttributeId`](../base/root-s.md#stargiftattributeid).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4A162433`
 
 ### Parameters
@@ -3285,7 +3285,7 @@ Constructor of [`StarGiftAttribute`](../base/root-s.md#stargiftattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `565251E2`
 
 ### Parameters
@@ -3327,7 +3327,7 @@ Constructor of [`StarGiftAttribute`](../base/root-s.md#stargiftattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E0BFF26C`
 
 ### Parameters
@@ -3368,7 +3368,7 @@ Constructor of [`StarGiftAttribute`](../base/root-s.md#stargiftattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4E7085EA`
 
 ### Parameters
@@ -3401,7 +3401,7 @@ Constructor of [`StarGiftAttributeRarity`](../base/root-s.md#stargiftattributera
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `36437737`
 
 ### Parameters
@@ -3428,7 +3428,7 @@ Constructor of [`StarGiftAttributeRarity`](../base/root-s.md#stargiftattributera
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `78FBF3A8`
 
 ### Parameters
@@ -3454,7 +3454,7 @@ Constructor of [`StarGiftAttributeRarity`](../base/root-s.md#stargiftattributera
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CEF7E7A8`
 
 ### Parameters
@@ -3480,7 +3480,7 @@ Constructor of [`StarGiftAttributeRarity`](../base/root-s.md#stargiftattributera
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F08D516B`
 
 ### Parameters
@@ -3506,7 +3506,7 @@ Constructor of [`StarGiftAttributeRarity`](../base/root-s.md#stargiftattributera
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DBCE6389`
 
 ### Parameters
@@ -3542,7 +3542,7 @@ Constructor of [`StarGiftAuctionAcquiredGift`](../base/root-s.md#stargiftauction
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `42B00348`
 
 ### Parameters
@@ -3594,7 +3594,7 @@ Constructor of [`StarGiftAuctionRound`](../base/root-s.md#stargiftauctionround).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3AAE0528`
 
 ### Parameters
@@ -3630,7 +3630,7 @@ Constructor of [`StarGiftAuctionRound`](../base/root-s.md#stargiftauctionround).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AA021E5`
 
 ### Parameters
@@ -3680,7 +3680,7 @@ Constructor of [`StarGiftAuctionState`](../base/root-s.md#stargiftauctionstate).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `771A4E66`
 
 ### Parameters
@@ -3748,7 +3748,7 @@ Constructor of [`StarGiftAuctionState`](../base/root-s.md#stargiftauctionstate).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `972DABBF`
 
 ### Parameters
@@ -3790,7 +3790,7 @@ Constructor of [`StarGiftAuctionState`](../base/root-s.md#stargiftauctionstate).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FE333952`
 
 ### Parameters
@@ -3824,7 +3824,7 @@ Constructor of [`StarGiftAuctionUserState`](../base/root-s.md#stargiftauctionuse
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2EEED1C4`
 
 ### Parameters
@@ -3871,7 +3871,7 @@ Constructor of [`StarGiftBackground`](../base/root-s.md#stargiftbackground).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AFF56398`
 
 ### Parameters
@@ -3911,7 +3911,7 @@ Constructor of [`StarGiftCollection`](../base/root-s.md#stargiftcollection).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D6B13B0`
 
 ### Parameters
@@ -3939,7 +3939,7 @@ Functions:
 ## StarGiftUnique
 
 **Qualified name:** `pyrogram.raw.types.StarGiftUnique`  
-**Constructor ID:** `0x85f0a9cd`
+**Constructor ID:** `0x87214192`
 
 ### Constructor
 
@@ -3959,6 +3959,11 @@ def __init__(
     theme_available: Optional[bool] = None,
     burned: Optional[bool] = None,
     crafted: Optional[bool] = None,
+    onchain_sale: Optional[bool] = None,
+    fixed_sale: Optional[bool] = None,
+    my_sale: Optional[bool] = None,
+    offer_min_amount: Optional[int] = None,
+    fee_bps: Optional[int] = None,
     owner_id: 'raw.base.Peer' = None,
     owner_name: Optional[str] = None,
     owner_address: Optional[str] = None,
@@ -3982,8 +3987,8 @@ Constructor of [`StarGift`](../base/root-s.md#stargift).
 
 ### Details
 
-- Layer: `233`
-- ID: `85F0A9CD`
+- Layer: `234`
+- ID: `87214192`
 
 ### Parameters
 
@@ -4024,6 +4029,21 @@ Constructor of [`StarGift`](../base/root-s.md#stargift).
   N/A
 
 - **`crafted`** (`bool`, *optional*)
+  N/A
+
+- **`onchain_sale`** (`bool`, *optional*)
+  N/A
+
+- **`fixed_sale`** (`bool`, *optional*)
+  N/A
+
+- **`my_sale`** (`bool`, *optional*)
+  N/A
+
+- **`offer_min_amount`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`fee_bps`** (`int` `32-bit`, *optional*)
   N/A
 
 - **`owner_id`** ([`Peer`](../base/root-p.md#peer), *optional*)
@@ -4091,7 +4111,7 @@ Constructor of [`StarGiftUpgradePrice`](../base/root-s.md#stargiftupgradeprice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `99EA331D`
 
 ### Parameters
@@ -4128,7 +4148,7 @@ Constructor of [`StarRefProgram`](../base/root-s.md#starrefprogram).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DD0C66F2`
 
 ### Parameters
@@ -4174,7 +4194,7 @@ Constructor of [`StarsAmount`](../base/root-s.md#starsamount).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BBB6B4A3`
 
 ### Parameters
@@ -4211,7 +4231,7 @@ Constructor of [`StarsGiftOption`](../base/root-s.md#starsgiftoption).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5E0589F1`
 
 ### Parameters
@@ -4263,7 +4283,7 @@ Constructor of [`StarsGiveawayOption`](../base/root-s.md#starsgiveawayoption).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `94CE852A`
 
 ### Parameters
@@ -4319,7 +4339,7 @@ Constructor of [`StarsGiveawayWinnersOption`](../base/root-s.md#starsgiveawaywin
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `54236209`
 
 ### Parameters
@@ -4358,7 +4378,7 @@ Constructor of [`StarsRating`](../base/root-s.md#starsrating).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1B0E4F07`
 
 ### Parameters
@@ -4401,7 +4421,7 @@ Constructor of [`StarsRevenueStatus`](../base/root-s.md#starsrevenuestatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FEBE5491`
 
 ### Parameters
@@ -4454,7 +4474,7 @@ Constructor of [`StarsSubscription`](../base/root-s.md#starssubscription).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2E6EAB1A`
 
 ### Parameters
@@ -4518,7 +4538,7 @@ Constructor of [`StarsSubscriptionPricing`](../base/root-s.md#starssubscriptionp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5416D58`
 
 ### Parameters
@@ -4548,7 +4568,7 @@ Constructor of [`StarsAmount`](../base/root-s.md#starsamount).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `74AEE3E0`
 
 ### Parameters
@@ -4582,7 +4602,7 @@ Constructor of [`StarsTopupOption`](../base/root-s.md#starstopupoption).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BD915C0`
 
 ### Parameters
@@ -4663,7 +4683,7 @@ Constructor of [`StarsTransaction`](../base/root-s.md#starstransaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `13659EB0`
 
 ### Parameters
@@ -4798,7 +4818,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D80DA15D`
 
 ### Parameters
@@ -4825,7 +4845,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `60682812`
 
 ### Parameters
@@ -4851,7 +4871,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F9677AAD`
 
 ### Parameters
@@ -4877,7 +4897,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B457B375`
 
 ### Parameters
@@ -4903,7 +4923,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E92FD902`
 
 ### Parameters
@@ -4929,7 +4949,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7B560A0B`
 
 ### Parameters
@@ -4955,7 +4975,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `250DBAF8`
 
 ### Parameters
@@ -4981,7 +5001,7 @@ Constructor of [`StarsTransactionPeer`](../base/root-s.md#starstransactionpeer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `95F2BFE4`
 
 ### Parameters
@@ -5011,7 +5031,7 @@ Constructor of [`StatsAbsValueAndPrev`](../base/root-s.md#statsabsvalueandprev).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CB43ACDE`
 
 ### Parameters
@@ -5045,7 +5065,7 @@ Constructor of [`StatsDateRangeDays`](../base/root-s.md#statsdaterangedays).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B637EDAF`
 
 ### Parameters
@@ -5079,7 +5099,7 @@ Constructor of [`StatsGraph`](../base/root-s.md#statsgraph).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8EA464B6`
 
 ### Parameters
@@ -5112,7 +5132,7 @@ Constructor of [`StatsGraph`](../base/root-s.md#statsgraph).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4A27EB2D`
 
 ### Parameters
@@ -5142,7 +5162,7 @@ Constructor of [`StatsGraph`](../base/root-s.md#statsgraph).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BEDC9822`
 
 ### Parameters
@@ -5178,7 +5198,7 @@ Constructor of [`StatsGroupTopAdmin`](../base/root-s.md#statsgrouptopadmin).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D7584C87`
 
 ### Parameters
@@ -5218,7 +5238,7 @@ Constructor of [`StatsGroupTopInviter`](../base/root-s.md#statsgrouptopinviter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `535F779D`
 
 ### Parameters
@@ -5253,7 +5273,7 @@ Constructor of [`StatsGroupTopPoster`](../base/root-s.md#statsgrouptopposter).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D04AF9B`
 
 ### Parameters
@@ -5290,7 +5310,7 @@ Constructor of [`StatsPercentValue`](../base/root-s.md#statspercentvalue).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CBCE2FE0`
 
 ### Parameters
@@ -5320,7 +5340,7 @@ Constructor of [`StatsURL`](../base/root-s.md#statsurl).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `47A971E0`
 
 ### Parameters
@@ -5351,7 +5371,7 @@ Constructor of [`StickerKeyword`](../base/root-s.md#stickerkeyword).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FCFEB29C`
 
 ### Parameters
@@ -5385,7 +5405,7 @@ Constructor of [`StickerPack`](../base/root-s.md#stickerpack).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `12B299D4`
 
 ### Parameters
@@ -5435,7 +5455,7 @@ Constructor of [`StickerSet`](../base/root-s.md#stickerset).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2DD14EDC`
 
 ### Parameters
@@ -5517,7 +5537,7 @@ Constructor of [`StickerSetCovered`](../base/root-s.md#stickersetcovered).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6410A5D2`
 
 ### Parameters
@@ -5556,7 +5576,7 @@ Constructor of [`StickerSetCovered`](../base/root-s.md#stickersetcovered).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `40D13C0E`
 
 ### Parameters
@@ -5599,7 +5619,7 @@ Constructor of [`StickerSetCovered`](../base/root-s.md#stickersetcovered).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3407E51B`
 
 ### Parameters
@@ -5632,7 +5652,7 @@ Constructor of [`StickerSetCovered`](../base/root-s.md#stickersetcovered).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `77B15D1C`
 
 ### Parameters
@@ -5666,7 +5686,7 @@ Constructor of [`StoriesStealthMode`](../base/root-s.md#storiesstealthmode).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `712E27FD`
 
 ### Parameters
@@ -5702,7 +5722,7 @@ Constructor of [`StoryAlbum`](../base/root-s.md#storyalbum).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9325705A`
 
 ### Parameters
@@ -5747,7 +5767,7 @@ Constructor of [`StoryFwdHeader`](../base/root-s.md#storyfwdheader).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B826E150`
 
 ### Parameters
@@ -5808,7 +5828,7 @@ Constructor of [`StoryItem`](../base/root-s.md#storyitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `16A4B93C`
 
 ### Parameters
@@ -5901,7 +5921,7 @@ Constructor of [`StoryItem`](../base/root-s.md#storyitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `51E6EE4F`
 
 ### Parameters
@@ -5935,7 +5955,7 @@ Constructor of [`StoryItem`](../base/root-s.md#storyitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FFADC913`
 
 ### Parameters
@@ -5979,7 +5999,7 @@ Constructor of [`StoryReaction`](../base/root-s.md#storyreaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6090D6D5`
 
 ### Parameters
@@ -6012,7 +6032,7 @@ Constructor of [`StoryReaction`](../base/root-s.md#storyreaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BBAB2643`
 
 ### Parameters
@@ -6043,7 +6063,7 @@ Constructor of [`StoryReaction`](../base/root-s.md#storyreaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CFCD0F13`
 
 ### Parameters
@@ -6080,7 +6100,7 @@ Constructor of [`StoryView`](../base/root-s.md#storyview).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B0BDEAC5`
 
 ### Parameters
@@ -6124,7 +6144,7 @@ Constructor of [`StoryView`](../base/root-s.md#storyview).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9083670B`
 
 ### Parameters
@@ -6163,7 +6183,7 @@ Constructor of [`StoryView`](../base/root-s.md#storyview).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BD74CF49`
 
 ### Parameters
@@ -6207,7 +6227,7 @@ Constructor of [`StoryViews`](../base/stories-s.md#storyviews).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8D595CD6`
 
 ### Parameters
@@ -6255,7 +6275,7 @@ Constructor of [`SuggestedPost`](../base/root-s.md#suggestedpost).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E8E37E5`
 
 ### Parameters

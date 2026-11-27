@@ -221,7 +221,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8C0F91FB`
 
 ### Parameters
@@ -247,7 +247,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `17B7A20B`
 
 ### Parameters
@@ -273,7 +273,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EC05B097`
 
 ### Parameters
@@ -303,7 +303,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8AE5C97A`
 
 ### Parameters
@@ -342,7 +342,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B9CFC48D`
 
 ### Parameters
@@ -392,7 +392,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `904DD49C`
 
 ### Parameters
@@ -434,7 +434,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7CB34D79`
 
 ### Parameters
@@ -484,7 +484,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4D712F2E`
 
 ### Parameters
@@ -523,7 +523,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A02A982E`
 
 ### Parameters
@@ -565,7 +565,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7DF587C`
 
 ### Parameters
@@ -607,7 +607,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CDD4093D`
 
 ### Parameters
@@ -651,7 +651,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `496F379C`
 
 ### Parameters
@@ -700,7 +700,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `12F12A07`
 
 ### Parameters
@@ -743,7 +743,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `14B85813`
 
 ### Parameters
@@ -782,7 +782,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AC21D3CE`
 
 ### Parameters
@@ -834,7 +834,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9CB7759`
 
 ### Parameters
@@ -879,7 +879,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9DDB347C`
 
 ### Parameters
@@ -924,7 +924,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8CAA9A96`
 
 ### Parameters
@@ -974,7 +974,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `283BD312`
 
 ### Parameters
@@ -1013,7 +1013,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B5AEFD7D`
 
 ### Parameters
@@ -1057,7 +1057,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C0D8E23`
 
 ### Parameters
@@ -1105,7 +1105,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C4870A49`
 
 ### Parameters
@@ -1141,7 +1141,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8317C0C3`
 
 ### Parameters
@@ -1173,7 +1173,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9B9240A6`
 
 ### Parameters
@@ -1214,7 +1214,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FA89BEF7`
 
 ### Parameters
@@ -1268,7 +1268,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B373FE68`
 
 ### Parameters
@@ -1331,7 +1331,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1EA2FDA7`
 
 ### Parameters
@@ -1376,7 +1376,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `635B4C09`
 
 ### Parameters
@@ -1407,7 +1407,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B23FC698`
 
 ### Parameters
@@ -1442,7 +1442,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D29A27F4`
 
 ### Parameters
@@ -1480,7 +1480,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F226AC08`
 
 ### Parameters
@@ -1524,7 +1524,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `985D3ABB`
 
 ### Parameters
@@ -1581,7 +1581,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `25F324F7`
 
 ### Parameters
@@ -1603,7 +1603,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 ## UpdateChannelTooLong
 
 **Qualified name:** `pyrogram.raw.types.UpdateChannelTooLong`  
-**Constructor ID:** `0x108d941f`
+**Constructor ID:** `0x0f4e4e5a`
 
 ### Constructor
 
@@ -1611,7 +1611,9 @@ Constructor of [`Update`](../base/root-u.md#update).
 def __init__(
     *,
     channel_id: int,
-    pts: Optional[int] = None
+    pts: Optional[int] = None,
+    last_msg_id: Optional[int] = None,
+    last_msg_date: Optional[int] = None
 ) -> None: ...
 ```
 
@@ -1621,8 +1623,8 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
-- ID: `108D941F`
+- Layer: `234`
+- ID: `F4E4E5A`
 
 ### Parameters
 
@@ -1630,6 +1632,12 @@ Constructor of [`Update`](../base/root-u.md#update).
   N/A
 
 - **`pts`** (`int` `32-bit`, *optional*)
+  N/A
+
+- **`last_msg_id`** (`int` `32-bit`, *optional*)
+  N/A
+
+- **`last_msg_date`** (`int` `32-bit`, *optional*)
   N/A
 
 ---
@@ -1657,7 +1665,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8C88C923`
 
 ### Parameters
@@ -1697,7 +1705,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7B68920`
 
 ### Parameters
@@ -1733,7 +1741,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2F2BA99F`
 
 ### Parameters
@@ -1769,7 +1777,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F89A6A4E`
 
 ### Parameters
@@ -1801,7 +1809,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `54C01850`
 
 ### Parameters
@@ -1844,7 +1852,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D087663A`
 
 ### Parameters
@@ -1899,7 +1907,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3DDA5451`
 
 ### Parameters
@@ -1944,7 +1952,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D7CA61A2`
 
 ### Parameters
@@ -1985,7 +1993,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E32F3D77`
 
 ### Parameters
@@ -2024,7 +2032,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BD8367B9`
 
 ### Parameters
@@ -2060,7 +2068,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7761198`
 
 ### Parameters
@@ -2092,7 +2100,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `83487AF0`
 
 ### Parameters
@@ -2125,7 +2133,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A229DD06`
 
 ### Parameters
@@ -2151,7 +2159,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7084A7BE`
 
 ### Parameters
@@ -2177,7 +2185,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8E5E9873`
 
 ### Parameters
@@ -2210,7 +2218,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C32D5B12`
 
 ### Parameters
@@ -2250,7 +2258,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `56DBFCF8`
 
 ### Parameters
@@ -2284,7 +2292,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E85E92C`
 
 ### Parameters
@@ -2319,7 +2327,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A20DB0E5`
 
 ### Parameters
@@ -2352,7 +2360,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `53E6F1EC`
 
 ### Parameters
@@ -2383,7 +2391,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `566FE7CD`
 
 ### Parameters
@@ -2418,7 +2426,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F2A71983`
 
 ### Parameters
@@ -2455,7 +2463,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `26FFDE7D`
 
 ### Parameters
@@ -2485,7 +2493,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A5D72105`
 
 ### Parameters
@@ -2512,7 +2520,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3504914F`
 
 ### Parameters
@@ -2543,7 +2551,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6E6FE51C`
 
 ### Parameters
@@ -2581,7 +2589,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B658F23E`
 
 ### Parameters
@@ -2620,7 +2628,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EDFC111E`
 
 ### Parameters
@@ -2661,7 +2669,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1B3F4DF7`
 
 ### Parameters
@@ -2694,7 +2702,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4BBB8F01`
 
 ### Parameters
@@ -2729,7 +2737,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2366665C`
 
 ### Parameters
@@ -2776,7 +2784,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E40370A3`
 
 ### Parameters
@@ -2809,7 +2817,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FB9C547A`
 
 ### Parameters
@@ -2836,7 +2844,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1710F156`
 
 ### Parameters
@@ -2868,7 +2876,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `38FE25B7`
 
 ### Parameters
@@ -2905,7 +2913,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B4A2E88D`
 
 ### Parameters
@@ -2944,7 +2952,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7C1079D6`
 
 ### Parameters
@@ -2989,7 +2997,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E511996D`
 
 ### Parameters
@@ -3020,7 +3028,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `19360DC0`
 
 ### Parameters
@@ -3057,7 +3065,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `871FB939`
 
 ### Parameters
@@ -3092,7 +3100,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D2216E0`
 
 ### Parameters
@@ -3131,7 +3139,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A477288F`
 
 ### Parameters
@@ -3171,7 +3179,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B783982`
 
 ### Parameters
@@ -3206,7 +3214,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C957A766`
 
 ### Parameters
@@ -3243,7 +3251,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D8326F0D`
 
 ### Parameters
@@ -3278,7 +3286,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F2EBDB4E`
 
 ### Parameters
@@ -3319,7 +3327,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `691E9052`
 
 ### Parameters
@@ -3372,7 +3380,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A5F07E08`
 
 ### Parameters
@@ -3428,7 +3436,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDAC7E70`
 
 ### Parameters
@@ -3461,7 +3469,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `56022F4D`
 
 ### Parameters
@@ -3488,7 +3496,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `46560264`
 
 ### Parameters
@@ -3515,7 +3523,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `564FE691`
 
 ### Parameters
@@ -3546,7 +3554,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4880ED9A`
 
 ### Parameters
@@ -3584,7 +3592,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D5A41724`
 
 ### Parameters
@@ -3621,7 +3629,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4E90BFD6`
 
 ### Parameters
@@ -3659,7 +3667,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D64C522B`
 
 ### Parameters
@@ -3708,7 +3716,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7699F014`
 
 ### Parameters
@@ -3754,7 +3762,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1E297BFA`
 
 ### Parameters
@@ -3802,7 +3810,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BBB078DD`
 
 ### Parameters
@@ -3852,7 +3860,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9F812B08`
 
 ### Parameters
@@ -3890,7 +3898,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `86FCCF85`
 
 ### Parameters
@@ -3930,7 +3938,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8951ABEF`
 
 ### Parameters
@@ -3976,7 +3984,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B22083A6`
 
 ### Parameters
@@ -4020,7 +4028,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `62BA04D9`
 
 ### Parameters
@@ -4057,7 +4065,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `12BCBD9A`
 
 ### Parameters
@@ -4087,7 +4095,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `20BCBBA1`
 
 ### Parameters
@@ -4119,7 +4127,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1F2B0AFD`
 
 ### Parameters
@@ -4152,7 +4160,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F53DA717`
 
 ### Parameters
@@ -4179,7 +4187,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `39A51DFB`
 
 ### Parameters
@@ -4206,7 +4214,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `688A30AA`
 
 ### Parameters
@@ -4238,7 +4246,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1824E40B`
 
 ### Parameters
@@ -4275,7 +4283,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BEC268EF`
 
 ### Parameters
@@ -4305,7 +4313,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8B725FCE`
 
 ### Parameters
@@ -4337,7 +4345,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EBE07752`
 
 ### Parameters
@@ -4374,7 +4382,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BB9BB9A5`
 
 ### Parameters
@@ -4404,7 +4412,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B4AFCFB0`
 
 ### Parameters
@@ -4435,7 +4443,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6A7E7366`
 
 ### Parameters
@@ -4470,7 +4478,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AE3F101D`
 
 ### Parameters
@@ -4508,7 +4516,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7063C3DB`
 
 ### Parameters
@@ -4541,7 +4549,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AB0F6B1E`
 
 ### Parameters
@@ -4572,7 +4580,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2661BF09`
 
 ### Parameters
@@ -4609,7 +4617,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5BB98608`
 
 ### Parameters
@@ -4652,7 +4660,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FA0F3CA2`
 
 ### Parameters
@@ -4687,7 +4695,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `683B2C52`
 
 ### Parameters
@@ -4724,7 +4732,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DEF143D0`
 
 ### Parameters
@@ -4761,7 +4769,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ED85EAB5`
 
 ### Parameters
@@ -4800,7 +4808,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `686C85A6`
 
 ### Parameters
@@ -4831,7 +4839,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EE3B272A`
 
 ### Parameters
@@ -4861,7 +4869,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3354678F`
 
 ### Parameters
@@ -4887,7 +4895,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F9470AB2`
 
 ### Parameters
@@ -4914,7 +4922,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E050D0F`
 
 ### Parameters
@@ -4948,7 +4956,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D6B19546`
 
 ### Parameters
@@ -4992,7 +5000,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `695C9E7C`
 
 ### Parameters
@@ -5032,7 +5040,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `922E6E10`
 
 ### Parameters
@@ -5075,7 +5083,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B75F99A9`
 
 ### Parameters
@@ -5105,7 +5113,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FB4C496C`
 
 ### Parameters
@@ -5131,7 +5139,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `571D2742`
 
 ### Parameters
@@ -5166,7 +5174,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9E84BC99`
 
 ### Parameters
@@ -5217,7 +5225,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2F2F21BF`
 
 ### Parameters
@@ -5259,7 +5267,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F8227181`
 
 ### Parameters
@@ -5300,7 +5308,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `77B0E372`
 
 ### Parameters
@@ -5338,7 +5346,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A4A79376`
 
 ### Parameters
@@ -5375,7 +5383,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F74E932B`
 
 ### Parameters
@@ -5405,7 +5413,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `30F443DB`
 
 ### Parameters
@@ -5431,7 +5439,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6F7863F4`
 
 ### Parameters
@@ -5457,7 +5465,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9A422C20`
 
 ### Parameters
@@ -5490,7 +5498,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `74AE4240`
 
 ### Parameters
@@ -5511,7 +5519,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -5536,7 +5544,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AEAF9E74`
 
 ### Parameters
@@ -5566,7 +5574,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9375341E`
 
 ### Parameters
@@ -5592,7 +5600,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `39C67432`
 
 ### Parameters
@@ -5618,7 +5626,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `74D8BE99`
 
 ### Parameters
@@ -5652,7 +5660,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `725B04C3`
 
 ### Parameters
@@ -5676,7 +5684,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -5697,7 +5705,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `504AA18F`
 
 ### Parameters
@@ -5729,7 +5737,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7D627683`
 
 ### Parameters
@@ -5767,7 +5775,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B1434D4A`
 
 ### Parameters
@@ -5809,7 +5817,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EBE46819`
 
 ### Parameters
@@ -5858,7 +5866,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `78D4DEC1`
 
 ### Parameters
@@ -5870,7 +5878,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -5909,7 +5917,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4D6DEEA5`
 
 ### Parameters
@@ -5963,7 +5971,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -6001,7 +6009,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `313BC7F8`
 
 ### Parameters
@@ -6052,7 +6060,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -6083,7 +6091,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9015E101`
 
 ### Parameters
@@ -6113,7 +6121,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
   N/A
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -6134,7 +6142,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F16269D4`
 
 ### Parameters
@@ -6165,7 +6173,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `48E246C2`
 
 ### Parameters
@@ -6199,7 +6207,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DC58F31E`
 
 ### Parameters
@@ -6229,7 +6237,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AC072444`
 
 ### Parameters
@@ -6255,7 +6263,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4E80A379`
 
 ### Parameters
@@ -6286,7 +6294,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A584B019`
 
 ### Parameters
@@ -6320,7 +6328,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `31C24808`
 
 ### Parameters
@@ -6355,7 +6363,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BB2D201`
 
 ### Parameters
@@ -6388,7 +6396,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E317AF7E`
 
 ### Parameters
@@ -6396,7 +6404,7 @@ Constructor of [`Updates`](../base/root-u.md#updates).
 No parameters required.
 
 Functions:
-    This object can be returned by 137 functions.
+    This object can be returned by 138 functions.
 
 ---
 
@@ -6417,7 +6425,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2C084DC1`
 
 ### Parameters
@@ -6448,7 +6456,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `75B3B798`
 
 ### Parameters
@@ -6482,7 +6490,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1BF335B9`
 
 ### Parameters
@@ -6512,7 +6520,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8216FBA3`
 
 ### Parameters
@@ -6546,7 +6554,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `84CD5A`
 
 ### Parameters
@@ -6590,7 +6598,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `734C2E7B`
 
 ### Parameters
@@ -6623,7 +6631,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `20529438`
 
 ### Parameters
@@ -6654,7 +6662,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `28373599`
 
 ### Parameters
@@ -6690,7 +6698,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A7848924`
 
 ### Parameters
@@ -6730,7 +6738,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5492A13`
 
 ### Parameters
@@ -6764,7 +6772,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E5BDF8DE`
 
 ### Parameters
@@ -6799,7 +6807,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2A17BF5C`
 
 ### Parameters
@@ -6839,7 +6847,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A8AE1CAC`
 
 ### Parameters
@@ -6878,7 +6886,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6AC3F2AA`
 
 ### Parameters
@@ -6905,7 +6913,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D1EE8199`
 
 ### Parameters
@@ -6932,7 +6940,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `50A38E0E`
 
 ### Parameters
@@ -6964,7 +6972,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `140502D1`
 
 ### Parameters
@@ -7001,7 +7009,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C39A2ADE`
 
 ### Parameters
@@ -7036,7 +7044,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7F891213`
 
 ### Parameters
@@ -7069,7 +7077,7 @@ Constructor of [`Update`](../base/root-u.md#update).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1592B79D`
 
 ### Parameters
@@ -7096,7 +7104,7 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `623A8FA0`
 
 ### Parameters
@@ -7126,7 +7134,7 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A9D6DB1F`
 
 ### Parameters
@@ -7173,7 +7181,7 @@ Constructor of [`UrlAuthResult`](../base/root-u.md#urlauthresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDCA6167`
 
 ### Parameters
@@ -7302,7 +7310,7 @@ Constructor of [`User`](../base/root-u.md#user).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B1B8CC83`
 
 ### Parameters
@@ -7464,7 +7472,7 @@ Constructor of [`User`](../base/root-u.md#user).
   N/A
 
 Functions:
-    This object can be returned by 10 functions.
+    This object can be returned by 11 functions.
 
 ---
 
@@ -7485,7 +7493,7 @@ Constructor of [`User`](../base/root-u.md#user).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D3BC4B7A`
 
 ### Parameters
@@ -7494,7 +7502,7 @@ Constructor of [`User`](../base/root-u.md#user).
   N/A
 
 Functions:
-    This object can be returned by 10 functions.
+    This object can be returned by 11 functions.
 
 ---
 
@@ -7577,7 +7585,7 @@ Constructor of [`UserFull`](../base/users-u.md#userfull).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B90C2AFD`
 
 ### Parameters
@@ -7788,7 +7796,7 @@ Constructor of [`Username`](../base/root-u.md#username).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B4073647`
 
 ### Parameters
@@ -7834,7 +7842,7 @@ Constructor of [`UserProfilePhoto`](../base/root-u.md#userprofilephoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `82D1F706`
 
 ### Parameters
@@ -7873,7 +7881,7 @@ Constructor of [`UserProfilePhoto`](../base/root-u.md#userprofilephoto).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4F11BAE1`
 
 ### Parameters
@@ -7899,7 +7907,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9D05049`
 
 ### Parameters
@@ -7925,7 +7933,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `65899777`
 
 ### Parameters
@@ -7952,7 +7960,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `541A1D1A`
 
 ### Parameters
@@ -7979,7 +7987,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8C703F`
 
 ### Parameters
@@ -8006,7 +8014,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EDB93949`
 
 ### Parameters
@@ -8033,7 +8041,7 @@ Constructor of [`UserStatus`](../base/root-u.md#userstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7B197DC8`
 
 ### Parameters
@@ -8066,7 +8074,7 @@ Constructor of [`UserWallet`](../base/root-u.md#userwallet).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `454D2737`
 
 ### Parameters

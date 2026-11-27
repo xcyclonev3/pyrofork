@@ -7,19 +7,26 @@
 ## Constructor
 
 ```python
-def __init__(text: Union['RichText', str], credit: Union['RichText', str] = None): ...
+def __init__(
+    text: Union['RichText', str] = None,
+    credit: Union['RichText', str] = None,
+    blocks: List['InputPageBlock'] = None
+): ...
 ```
 
 ## Documentation
 
-An expandable block quote.
+An expandable block quote: of a text, or, since Bot API 10.5, of any blocks.
 
 ### Parameters
 
-- **`text`** ([`RichText`](RichText.md) | `str`)
-  Quote text.
+- **`text`** ([`RichText`](RichText.md) | `str`, *optional*)
+  Quote text. Pass either *text* or *blocks*.
 
 - **`credit`** ([`RichText`](RichText.md) | `str`, *optional*)
   Quote credit.
+
+- **`blocks`** (List of [`InputPageBlock`](InputPageBlock.md), *optional*)
+  Quote blocks, instead of *text*.
 
 _Source: `pyrogram/types/rich_messages/input_page_block.py`._

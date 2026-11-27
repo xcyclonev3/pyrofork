@@ -22,7 +22,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EC2030AE`
 
 ### Parameters
@@ -34,6 +34,50 @@ Telegram API function.
   N/A
 
 - **`keep_on_profile`** (`bool`, *optional*)
+  N/A
+
+### Returns
+
+`bool`
+
+---
+
+## WithdrawStarsRevenueToWallet
+
+**Qualified name:** `pyrogram.raw.functions.payments.WithdrawStarsRevenueToWallet`  
+**Constructor ID:** `0x5717e709`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    peer: 'raw.base.InputPeer',
+    tmp_password: bytes,
+    ton: Optional[bool] = None,
+    amount: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `5717E709`
+
+### Parameters
+
+- **`peer`** ([`InputPeer`](../base/root-i.md#inputpeer))
+  N/A
+
+- **`tmp_password`** (`bytes`)
+  N/A
+
+- **`ton`** (`bool`, *optional*)
+  N/A
+
+- **`amount`** (`int` `64-bit`, *optional*)
   N/A
 
 ### Returns

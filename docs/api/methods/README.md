@@ -4,7 +4,7 @@
 
 - [Advanced](advanced/README.md) (3)
 - [Auth](auth/README.md) (25)
-- [Bots](bots/README.md) (43)
+- [Bots](bots/README.md) (45)
 - [Business](business/README.md) (16)
 - [Chats](chats/README.md) (55)
 - [Communities](communities/README.md) (13)

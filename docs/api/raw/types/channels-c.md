@@ -39,7 +39,7 @@ Constructor of [`ChannelParticipant`](../base/channels-c.md#channelparticipant).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DFB80317`
 
 ### Parameters
@@ -81,7 +81,7 @@ Constructor of [`ChannelParticipants`](../base/channels-c.md#channelparticipants
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9AB0FEAF`
 
 ### Parameters
@@ -120,7 +120,7 @@ Constructor of [`ChannelParticipants`](../base/channels-c.md#channelparticipants
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F0173FE9`
 
 ### Parameters

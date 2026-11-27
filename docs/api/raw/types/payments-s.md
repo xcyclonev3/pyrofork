@@ -13,6 +13,11 @@
 - [`StarGiftCollections`](#stargiftcollections)
 - [`StarGiftCollectionsNotModified`](#stargiftcollectionsnotmodified)
 - [`StarGiftDepositPayload`](#stargiftdepositpayload)
+- [`StarGiftOnchainFixedSalePayload`](#stargiftonchainfixedsalepayload)
+- [`StarGiftOnchainOfferTx`](#stargiftonchainoffertx)
+- [`StarGiftOnchainOfferTxInitState`](#stargiftonchainoffertxinitstate)
+- [`StarGiftOnchainOfferTxMessage`](#stargiftonchainoffertxmessage)
+- [`StarGiftOnchainSalePayload`](#stargiftonchainsalepayload)
 - [`StarGifts`](#stargifts)
 - [`StarGiftsNotModified`](#stargiftsnotmodified)
 - [`StarGiftUpgradeAttributes`](#stargiftupgradeattributes)
@@ -45,7 +50,7 @@ Constructor of [`SavedInfo`](../base/payments-s.md#savedinfo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FB8FE43C`
 
 ### Parameters
@@ -86,7 +91,7 @@ Constructor of [`SavedStarGifts`](../base/payments-s.md#savedstargifts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `95F389B1`
 
 ### Parameters
@@ -136,7 +141,7 @@ Constructor of [`StarGiftActiveAuctions`](../base/payments-s.md#stargiftactiveau
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AEF6ABBC`
 
 ### Parameters
@@ -172,7 +177,7 @@ Constructor of [`StarGiftActiveAuctions`](../base/payments-s.md#stargiftactiveau
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DB33DAD0`
 
 ### Parameters
@@ -206,7 +211,7 @@ Constructor of [`StarGiftAuctionAcquiredGifts`](../base/payments-s.md#stargiftau
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7D5BD1F0`
 
 ### Parameters
@@ -250,7 +255,7 @@ Constructor of [`StarGiftAuctionState`](../base/payments-s.md#stargiftauctionsta
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6B39F4EC`
 
 ### Parameters
@@ -295,7 +300,7 @@ Constructor of [`StarGiftCollections`](../base/payments-s.md#stargiftcollections
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8A2932F3`
 
 ### Parameters
@@ -325,7 +330,7 @@ Constructor of [`StarGiftCollections`](../base/payments-s.md#stargiftcollections
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A0BA4F17`
 
 ### Parameters
@@ -359,7 +364,7 @@ Constructor of [`StarGiftDepositPayload`](../base/payments-s.md#stargiftdepositp
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `725BB4EB`
 
 ### Parameters
@@ -375,6 +380,237 @@ Constructor of [`StarGiftDepositPayload`](../base/payments-s.md#stargiftdepositp
 
 Functions:
     This object can be returned by 1 function.
+
+---
+
+## StarGiftOnchainFixedSalePayload
+
+**Qualified name:** `pyrogram.raw.types.payments.StarGiftOnchainFixedSalePayload`  
+**Constructor ID:** `0x82f9c2b7`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    sale_address: str,
+    messages: List['raw.base.payments.StarGiftOnchainOfferTxMessage'],
+    gasless_messages: Optional[List['raw.base.payments.StarGiftOnchainOfferTxMessage']] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`StarGiftOnchainSalePayload`](../base/payments-s.md#stargiftonchainsalepayload).
+
+### Details
+
+- Layer: `234`
+- ID: `82F9C2B7`
+
+### Parameters
+
+- **`sale_address`** (`str`)
+  N/A
+
+- **`messages`** (List of [`payments.StarGiftOnchainOfferTxMessage`](../base/payments-s.md#stargiftonchainoffertxmessage))
+  N/A
+
+- **`gasless_messages`** (List of [`payments.StarGiftOnchainOfferTxMessage`](../base/payments-s.md#stargiftonchainoffertxmessage), *optional*)
+  N/A
+
+Functions:
+    This object can be returned by 3 functions.
+
+---
+
+## StarGiftOnchainOfferTx
+
+**Qualified name:** `pyrogram.raw.types.payments.StarGiftOnchainOfferTx`  
+**Constructor ID:** `0xfe5681cf`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    offer_id: int,
+    offer_address: str,
+    expires_at: int,
+    message: 'raw.base.payments.StarGiftOnchainOfferTxMessage',
+    gasless_message: 'raw.base.payments.StarGiftOnchainOfferTxMessage' = None,
+    rent_budget: Optional[int] = None,
+    execution_allowance: Optional[int] = None,
+    forward_amount: Optional[int] = None,
+    fine: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`StarGiftOnchainOfferTx`](../base/payments-s.md#stargiftonchainoffertx).
+
+### Details
+
+- Layer: `234`
+- ID: `FE5681CF`
+
+### Parameters
+
+- **`offer_id`** (`int` `64-bit`)
+  N/A
+
+- **`offer_address`** (`str`)
+  N/A
+
+- **`expires_at`** (`int` `32-bit`)
+  N/A
+
+- **`message`** ([`payments.StarGiftOnchainOfferTxMessage`](../base/payments-s.md#stargiftonchainoffertxmessage))
+  N/A
+
+- **`gasless_message`** ([`payments.StarGiftOnchainOfferTxMessage`](../base/payments-s.md#stargiftonchainoffertxmessage), *optional*)
+  N/A
+
+- **`rent_budget`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`execution_allowance`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`forward_amount`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`fine`** (`int` `64-bit`, *optional*)
+  N/A
+
+Functions:
+    This object can be returned by 3 functions.
+
+---
+
+## StarGiftOnchainOfferTxInitState
+
+**Qualified name:** `pyrogram.raw.types.payments.StarGiftOnchainOfferTxInitState`  
+**Constructor ID:** `0x08d6e475`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    code: bytes,
+    data: bytes
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`StarGiftOnchainOfferTxInitState`](../base/payments-s.md#stargiftonchainoffertxinitstate).
+
+### Details
+
+- Layer: `234`
+- ID: `8D6E475`
+
+### Parameters
+
+- **`code`** (`bytes`)
+  N/A
+
+- **`data`** (`bytes`)
+  N/A
+
+---
+
+## StarGiftOnchainOfferTxMessage
+
+**Qualified name:** `pyrogram.raw.types.payments.StarGiftOnchainOfferTxMessage`  
+**Constructor ID:** `0x889c8615`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    destination: str,
+    value: int,
+    mode: int,
+    body: bytes,
+    init_state: 'raw.base.payments.StarGiftOnchainOfferTxInitState' = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`StarGiftOnchainOfferTxMessage`](../base/payments-s.md#stargiftonchainoffertxmessage).
+
+### Details
+
+- Layer: `234`
+- ID: `889C8615`
+
+### Parameters
+
+- **`destination`** (`str`)
+  N/A
+
+- **`value`** (`int` `64-bit`)
+  N/A
+
+- **`mode`** (`int` `32-bit`)
+  N/A
+
+- **`body`** (`bytes`)
+  N/A
+
+- **`init_state`** ([`payments.StarGiftOnchainOfferTxInitState`](../base/payments-s.md#stargiftonchainoffertxinitstate), *optional*)
+  N/A
+
+---
+
+## StarGiftOnchainSalePayload
+
+**Qualified name:** `pyrogram.raw.types.payments.StarGiftOnchainSalePayload`  
+**Constructor ID:** `0x3d1356f0`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    nft_address: str,
+    amount: int,
+    payload: bytes,
+    gasless_available: Optional[bool] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`StarGiftOnchainSalePayload`](../base/payments-s.md#stargiftonchainsalepayload).
+
+### Details
+
+- Layer: `234`
+- ID: `3D1356F0`
+
+### Parameters
+
+- **`nft_address`** (`str`)
+  N/A
+
+- **`amount`** (`int` `64-bit`)
+  N/A
+
+- **`payload`** (`bytes`)
+  N/A
+
+- **`gasless_available`** (`bool`, *optional*)
+  N/A
+
+Functions:
+    This object can be returned by 3 functions.
 
 ---
 
@@ -401,7 +637,7 @@ Constructor of [`StarGifts`](../base/payments-s.md#stargifts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2ED82995`
 
 ### Parameters
@@ -440,7 +676,7 @@ Constructor of [`StarGifts`](../base/payments-s.md#stargifts).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A388A368`
 
 ### Parameters
@@ -469,7 +705,7 @@ Constructor of [`StarGiftUpgradeAttributes`](../base/payments-s.md#stargiftupgra
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `46C6E36F`
 
 ### Parameters
@@ -504,7 +740,7 @@ Constructor of [`StarGiftUpgradePreview`](../base/payments-s.md#stargiftupgradep
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3DE1DFED`
 
 ### Parameters
@@ -540,7 +776,7 @@ Constructor of [`StarGiftWithdrawalUrl`](../base/payments-s.md#stargiftwithdrawa
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `84AA3A9C`
 
 ### Parameters
@@ -570,7 +806,7 @@ Constructor of [`StarsRevenueAdsAccountUrl`](../base/payments-s.md#starsrevenuea
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `394E7F21`
 
 ### Parameters
@@ -606,7 +842,7 @@ Constructor of [`StarsRevenueStats`](../base/payments-s.md#starsrevenuestats).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C207376`
 
 ### Parameters
@@ -645,7 +881,7 @@ Constructor of [`StarsRevenueWithdrawalUrl`](../base/payments-s.md#starsrevenuew
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1DAB80B7`
 
 ### Parameters
@@ -685,7 +921,7 @@ Constructor of [`StarsStatus`](../base/payments-s.md#starsstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6C9CE8ED`
 
 ### Parameters
@@ -742,7 +978,7 @@ Constructor of [`SuggestedStarRefBots`](../base/payments-s.md#suggestedstarrefbo
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B4D5D859`
 
 ### Parameters

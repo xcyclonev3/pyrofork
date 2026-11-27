@@ -41,7 +41,7 @@ Constructor of [`TranscribedAudio`](../base/messages-t.md#transcribedaudio).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CFB9D957`
 
 ### Parameters
@@ -83,7 +83,7 @@ Constructor of [`TranslatedRichMessage`](../base/messages-t.md#translatedrichmes
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4203998F`
 
 ### Parameters
@@ -113,7 +113,7 @@ Constructor of [`TranslatedText`](../base/messages-t.md#translatedtext).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `33DB32F8`
 
 ### Parameters

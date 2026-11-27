@@ -19,7 +19,7 @@ Constructor of [`ExportedInvoice`](../base/payments-e.md#exportedinvoice).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AED0CBD9`
 
 ### Parameters

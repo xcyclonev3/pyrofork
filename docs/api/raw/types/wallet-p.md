@@ -24,7 +24,7 @@ Constructor of [`ProofChallenge`](../base/wallet-p.md#proofchallenge).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `99E41707`
 
 ### Parameters

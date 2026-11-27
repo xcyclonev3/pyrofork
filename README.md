@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-    <img alt="Telegram API Layer 233" src="https://img.shields.io/badge/Telegram%20API-Layer%20233-26A5E4?logo=telegram&logoColor=white">
+    <img alt="Telegram API Layer 234" src="https://img.shields.io/badge/Telegram%20API-Layer%20234-26A5E4?logo=telegram&logoColor=white">
     <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
     <a href="COPYING.lesser"><img alt="License: LGPL-3.0-or-later" src="https://img.shields.io/badge/License-LGPL--3.0--or--later-blue"></a>
 </p>
@@ -39,7 +39,7 @@ app.run()
 **Pyrogram** lets you use the whole Telegram API from Python, either through a user account (a custom client) or as a
 bot (an alternative to the Bot API).
 
-This repository keeps Pyrogram up to date with **Telegram API Layer 233**: its schema is identical to the one of the
+This repository keeps Pyrogram up to date with **Telegram API Layer 234**: its schema is identical to the one of the
 official apps, and every function the new layers added is available as a high-level method.
 
 ## Features
@@ -50,7 +50,21 @@ official apps, and every function the new layers added is available as a high-le
 - **Fast**: boosted by [TgCrypto](https://github.com/pyrogram/tgcrypto), an optional cryptography library written in C.
 - **Type-hinted**: methods and types are all type-hinted, enabling excellent editor support.
 - **Async**: fully asynchronous, and also usable synchronously if you prefer.
-- **Powerful**: full access to the Telegram API, down to every raw function of Layer 233.
+- **Powerful**: full access to the Telegram API, down to every raw function of Layer 234.
+
+## What's new in Layer 234
+
+Compared to release 2.3.71 (Layer 233), this version covers Bot API 10.5:
+
+| Area | Highlights |
+|---|---|
+| Bot settings | `set_my_settings`: inline mode and its placeholder, privacy mode, groups, business, topics and their sidebar, guest and join request queries, bot-to-bot messages, callback query mode; a user account can change the settings of its bots |
+| Bot fields | `User.can_join_groups`, `can_read_all_group_messages`, `supports_inline_queries`, `inline_query_placeholder`, `needs_inline_query_location`, `has_main_web_app`, `has_topic_sidebar` |
+| Invitations | `invite_users_to_bot` (the owner invites users to the chat with the bot, as t.me/botinvite); `BotAllowed.inviter` |
+| Rich messages | expandable quotes hold any blocks: `InputPageBlockExpandableBlockQuote(blocks=...)`, `PageBlockExpandableBlockQuote.blocks` |
+
+No public method, parameter, attribute or enum was removed or renamed: `InputPageBlockExpandableBlockQuote(text)`
+still sends a quote of a text, and `PageBlockExpandableBlockQuote.text` is still set for those.
 
 ## What's new in Layer 233
 
@@ -174,7 +188,7 @@ async def showcase(chat_id):
 
     # A rich message built from HTML
     await app.send_rich_message(
-        chat_id, types.InputRichMessage(types.RichMessageSourceHtml("<h1>Pyrogram</h1><p>Now on Layer 233.</p>"))
+        chat_id, types.InputRichMessage(types.RichMessageSourceHtml("<h1>Pyrogram</h1><p>Now on Layer 234.</p>"))
     )
 ```
 

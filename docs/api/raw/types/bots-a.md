@@ -23,7 +23,7 @@ Constructor of [`AccessSettings`](../base/bots-a.md#accesssettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DD1FBF93`
 
 ### Parameters

@@ -21,7 +21,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1782CBB1`
 
 ### Parameters
@@ -30,6 +30,42 @@ Telegram API function.
   N/A
 
 - **`unsave`** (`bool`)
+  N/A
+
+### Returns
+
+`bool`
+
+---
+
+## SetChatStyle
+
+**Qualified name:** `pyrogram.raw.functions.aicompose.SetChatStyle`  
+**Constructor ID:** `0x5d9939c0`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    peer: 'raw.base.InputPeer',
+    style: 'raw.base.InputAiComposeStyle' = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `5D9939C0`
+
+### Parameters
+
+- **`peer`** ([`InputPeer`](../base/root-i.md#inputpeer))
+  N/A
+
+- **`style`** ([`InputAiComposeStyle`](../base/root-i.md#inputaicomposestyle), *optional*)
   N/A
 
 ### Returns

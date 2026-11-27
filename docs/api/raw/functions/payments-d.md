@@ -4,26 +4,60 @@
 
 ## Contents
 
-- [DeleteStarGift](#deletestargift)
+- [DeclineStarGiftOnchainOffer](#declinestargiftonchainoffer)
   - [Constructor](#constructor)
   - [Details](#details)
   - [Parameters](#parameters)
   - [Returns](#returns)
-- [DeleteStarGiftCollection](#deletestargiftcollection)
+- [DeleteStarGift](#deletestargift)
   - [Constructor](#constructor-1)
   - [Details](#details-1)
   - [Parameters](#parameters-1)
   - [Returns](#returns-1)
-- [DepositStarGift](#depositstargift)
+- [DeleteStarGiftCollection](#deletestargiftcollection)
   - [Constructor](#constructor-2)
   - [Details](#details-2)
   - [Parameters](#parameters-2)
   - [Returns](#returns-2)
-- [DisplayStarGift](#displaystargift)
+- [DepositStarGift](#depositstargift)
   - [Constructor](#constructor-3)
   - [Details](#details-3)
   - [Parameters](#parameters-3)
   - [Returns](#returns-3)
+- [DisplayStarGift](#displaystargift)
+  - [Constructor](#constructor-4)
+  - [Details](#details-4)
+  - [Parameters](#parameters-4)
+  - [Returns](#returns-4)
+
+## DeclineStarGiftOnchainOffer
+
+**Qualified name:** `pyrogram.raw.functions.payments.DeclineStarGiftOnchainOffer`  
+**Constructor ID:** `0x5a1186a6`
+
+### Constructor
+
+```python
+def __init__(*, offer_msg_id: int) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `5A1186A6`
+
+### Parameters
+
+- **`offer_msg_id`** (`int` `32-bit`)
+  N/A
+
+### Returns
+
+[`Updates`](../base/root-u.md#updates)
+
+---
 
 ## DeleteStarGift
 
@@ -40,7 +74,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3CDAF8AA`
 
 ### Parameters
@@ -73,7 +107,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AD5648E8`
 
 ### Parameters
@@ -110,7 +144,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C0A2EA9F`
 
 ### Parameters
@@ -149,7 +183,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4AA5F0FE`
 
 ### Parameters

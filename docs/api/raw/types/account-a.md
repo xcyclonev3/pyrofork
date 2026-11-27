@@ -45,7 +45,7 @@ Constructor of [`AuthorizationForm`](../base/account-a.md#authorizationform).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AD2E1CD8`
 
 ### Parameters
@@ -91,7 +91,7 @@ Constructor of [`Authorizations`](../base/account-a.md#authorizations).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4BFF8EA0`
 
 ### Parameters
@@ -129,7 +129,7 @@ Constructor of [`AutoDownloadSettings`](../base/account-a.md#autodownloadsetting
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `63CACF26`
 
 ### Parameters
@@ -173,7 +173,7 @@ Constructor of [`AutoSaveSettings`](../base/account-a.md#autosavesettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4C3E069D`
 
 ### Parameters

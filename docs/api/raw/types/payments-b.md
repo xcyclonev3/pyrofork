@@ -23,7 +23,7 @@ Constructor of [`BankCardData`](../base/payments-b.md#bankcarddata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3E24E573`
 
 ### Parameters

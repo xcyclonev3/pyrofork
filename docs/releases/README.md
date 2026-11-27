@@ -1,5 +1,29 @@
 # Release Notes
 
+## Pyrofork 2.3.72+layer234
+
+This release updates Pyrogram to Telegram API Layer 234 and covers Bot API 10.5. Compared with 2.3.71 (Layer 233), it
+adds 2 methods.
+
+### Highlights
+
+- `set_my_settings` changes the settings of a bot: inline mode, its placeholder and location requests, the share of
+  chosen inline results, privacy mode, groups, business connections, managed bots, guest and join request queries,
+  topics and their sidebar, communication with other bots, and the mode of callback queries. User accounts change the
+  settings of their bots with `bot_id`.
+- Users that are bots have the new fields `can_join_groups`, `can_read_all_group_messages`,
+  `supports_inline_queries`, `inline_query_placeholder`, `needs_inline_query_location`, `has_main_web_app`, and
+  `has_topic_sidebar`.
+- `invite_users_to_bot` invites users to the private chat with a bot owned by the account; the bot receives a
+  `BotAllowed` service message with the new field `inviter`.
+- Expandable quotes of rich messages can hold any blocks (`InputPageBlockExpandableBlockQuote(blocks=...)`,
+  `PageBlockExpandableBlockQuote.blocks`), and copies keep them collapsed.
+
+### Upgrade notes
+
+No public method, parameter, attribute, or enum was removed or renamed. `InputPageBlockExpandableBlockQuote(text)`
+still sends a quote of a text, and received quotes of a text have both `text` and `blocks`.
+
 ## Pyrofork 2.3.71+layer233
 
 This release updates Pyrogram to Telegram API Layer 233 and covers the methods of Bot API 10.4. Compared with 2.3.70

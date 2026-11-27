@@ -49,7 +49,7 @@ Constructor of [`MegagroupStats`](../base/stats-m.md#megagroupstats).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EF7FF916`
 
 ### Parameters
@@ -131,7 +131,7 @@ Constructor of [`MessageStats`](../base/stats-m.md#messagestats).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7FE91C14`
 
 ### Parameters

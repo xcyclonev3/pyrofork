@@ -48,7 +48,7 @@ Constructor of [`BotApp`](../base/messages-b.md#botapp).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EB50ADF5`
 
 ### Parameters
@@ -95,7 +95,7 @@ Constructor of [`BotCallbackAnswer`](../base/messages-b.md#botcallbackanswer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `36585EA4`
 
 ### Parameters
@@ -144,7 +144,7 @@ Constructor of [`BotPreparedInlineMessage`](../base/messages-b.md#botpreparedinl
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8ECF0511`
 
 ### Parameters
@@ -187,7 +187,7 @@ Constructor of [`BotResults`](../base/messages-b.md#botresults).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E021F2F6`
 
 ### Parameters
@@ -238,7 +238,7 @@ Constructor of [`BotWidgetQueryAnswer`](../base/messages-b.md#botwidgetqueryansw
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `95B73023`
 
 ### Parameters

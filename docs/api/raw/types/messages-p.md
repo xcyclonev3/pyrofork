@@ -20,7 +20,7 @@
 ## PeerDialogs
 
 **Qualified name:** `pyrogram.raw.types.messages.PeerDialogs`  
-**Constructor ID:** `0x3371c354`
+**Constructor ID:** `0xa749f3e5`
 
 ### Constructor
 
@@ -31,7 +31,8 @@ def __init__(
     messages: List['raw.base.Message'],
     chats: List['raw.base.Chat'],
     users: List['raw.base.User'],
-    state: 'raw.base.updates.State'
+    state: 'raw.base.updates.State',
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -41,8 +42,8 @@ Constructor of [`PeerDialogs`](../base/messages-p.md#peerdialogs).
 
 ### Details
 
-- Layer: `233`
-- ID: `3371C354`
+- Layer: `234`
+- ID: `A749F3E5`
 
 ### Parameters
 
@@ -59,6 +60,9 @@ Constructor of [`PeerDialogs`](../base/messages-p.md#peerdialogs).
   N/A
 
 - **`state`** ([`updates.State`](../base/updates-s.md#state))
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:
@@ -88,7 +92,7 @@ Constructor of [`PeerSettings`](../base/messages-p.md#peersettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6880B94D`
 
 ### Parameters
@@ -131,7 +135,7 @@ Constructor of [`PreparedInlineMessage`](../base/messages-p.md#preparedinlinemes
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FF57708D`
 
 ### Parameters

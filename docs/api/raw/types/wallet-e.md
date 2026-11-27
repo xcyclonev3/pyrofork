@@ -19,7 +19,7 @@ Constructor of [`EncryptedSecretPhrasePart`](../base/wallet-e.md#encryptedsecret
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `18E82537`
 
 ### Parameters
@@ -53,7 +53,7 @@ Constructor of [`ExistingBalance`](../base/wallet-e.md#existingbalance).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDE90A8D`
 
 ### Parameters

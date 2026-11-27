@@ -19,7 +19,7 @@ Constructor of [`PollStats`](../base/stats-p.md#pollstats).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2999BEED`
 
 ### Parameters
@@ -56,7 +56,7 @@ Constructor of [`PublicForwards`](../base/stats-p.md#publicforwards).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `93037E20`
 
 ### Parameters

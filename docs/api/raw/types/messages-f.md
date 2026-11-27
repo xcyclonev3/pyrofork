@@ -63,7 +63,7 @@ Constructor of [`FavedStickers`](../base/messages-f.md#favedstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2CB51097`
 
 ### Parameters
@@ -99,7 +99,7 @@ Constructor of [`FavedStickers`](../base/messages-f.md#favedstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9E8FA6D3`
 
 ### Parameters
@@ -135,7 +135,7 @@ Constructor of [`FeaturedStickers`](../base/messages-f.md#featuredstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BE382906`
 
 ### Parameters
@@ -177,7 +177,7 @@ Constructor of [`FeaturedStickers`](../base/messages-f.md#featuredstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C6DC0C66`
 
 ### Parameters
@@ -193,7 +193,7 @@ Functions:
 ## ForumTopics
 
 **Qualified name:** `pyrogram.raw.types.messages.ForumTopics`  
-**Constructor ID:** `0x367617d3`
+**Constructor ID:** `0xa9ce6e95`
 
 ### Constructor
 
@@ -206,7 +206,8 @@ def __init__(
     chats: List['raw.base.Chat'],
     users: List['raw.base.User'],
     pts: int,
-    order_by_create_date: Optional[bool] = None
+    order_by_create_date: Optional[bool] = None,
+    top_icons: Optional[List[int]] = None
 ) -> None: ...
 ```
 
@@ -216,8 +217,8 @@ Constructor of [`ForumTopics`](../base/messages-f.md#forumtopics).
 
 ### Details
 
-- Layer: `233`
-- ID: `367617D3`
+- Layer: `234`
+- ID: `A9CE6E95`
 
 ### Parameters
 
@@ -240,6 +241,9 @@ Constructor of [`ForumTopics`](../base/messages-f.md#forumtopics).
   N/A
 
 - **`order_by_create_date`** (`bool`, *optional*)
+  N/A
+
+- **`top_icons`** (List of `int` `64-bit`, *optional*)
   N/A
 
 Functions:
@@ -269,7 +273,7 @@ Constructor of [`FoundStickers`](../base/messages-f.md#foundstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `82C9E290`
 
 ### Parameters
@@ -309,7 +313,7 @@ Constructor of [`FoundStickerSets`](../base/messages-f.md#foundstickersets).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8AF09DD2`
 
 ### Parameters
@@ -342,7 +346,7 @@ Constructor of [`FoundStickerSets`](../base/messages-f.md#foundstickersets).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D54B65D`
 
 ### Parameters
@@ -371,7 +375,7 @@ Constructor of [`FoundStickers`](../base/messages-f.md#foundstickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6010C534`
 
 ### Parameters

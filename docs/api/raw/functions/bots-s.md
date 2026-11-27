@@ -34,16 +34,21 @@
   - [Details](#details-5)
   - [Parameters](#parameters-5)
   - [Returns](#returns-5)
-- [SetCustomVerification](#setcustomverification)
+- [SetBotSettings](#setbotsettings)
   - [Constructor](#constructor-6)
   - [Details](#details-6)
   - [Parameters](#parameters-6)
   - [Returns](#returns-6)
-- [SetJoinChatResults](#setjoinchatresults)
+- [SetCustomVerification](#setcustomverification)
   - [Constructor](#constructor-7)
   - [Details](#details-7)
   - [Parameters](#parameters-7)
   - [Returns](#returns-7)
+- [SetJoinChatResults](#setjoinchatresults)
+  - [Constructor](#constructor-8)
+  - [Details](#details-8)
+  - [Parameters](#parameters-8)
+  - [Returns](#returns-8)
 
 ## SendCustomRequest
 
@@ -64,7 +69,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AA2769ED`
 
 ### Parameters
@@ -96,7 +101,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `788464E1`
 
 ### Parameters
@@ -130,7 +135,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `517165A`
 
 ### Parameters
@@ -165,7 +170,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `925EC9EA`
 
 ### Parameters
@@ -201,7 +206,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `10CF3123`
 
 ### Parameters
@@ -246,7 +251,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4504D54F`
 
 ### Parameters
@@ -260,6 +265,98 @@ Telegram API function.
 ### Returns
 
 `bool`
+
+---
+
+## SetBotSettings
+
+**Qualified name:** `pyrogram.raw.functions.bots.SetBotSettings`  
+**Constructor ID:** `0x7cc0c0ca`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    bot: 'raw.base.InputUser' = None,
+    inline_mode: Optional[bool] = None,
+    inline_placeholder: Optional[str] = None,
+    inline_geo: Optional[bool] = None,
+    inline_feedback: Optional[int] = None,
+    nochats: Optional[bool] = None,
+    chat_history: Optional[bool] = None,
+    business: Optional[bool] = None,
+    can_manage_bots: Optional[bool] = None,
+    guestchat: Optional[bool] = None,
+    guard: Optional[bool] = None,
+    forum_view: Optional[bool] = None,
+    forum_can_manage_topics: Optional[bool] = None,
+    forum_sidebar: Optional[bool] = None,
+    bot_to_bot_communication_mode: Optional[bool] = None,
+    callback_mode: Optional[str] = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `7CC0C0CA`
+
+### Parameters
+
+- **`bot`** ([`InputUser`](../base/root-i.md#inputuser), *optional*)
+  N/A
+
+- **`inline_mode`** (`bool`, *optional*)
+  N/A
+
+- **`inline_placeholder`** (`str`, *optional*)
+  N/A
+
+- **`inline_geo`** (`bool`, *optional*)
+  N/A
+
+- **`inline_feedback`** (`int` `32-bit`, *optional*)
+  N/A
+
+- **`nochats`** (`bool`, *optional*)
+  N/A
+
+- **`chat_history`** (`bool`, *optional*)
+  N/A
+
+- **`business`** (`bool`, *optional*)
+  N/A
+
+- **`can_manage_bots`** (`bool`, *optional*)
+  N/A
+
+- **`guestchat`** (`bool`, *optional*)
+  N/A
+
+- **`guard`** (`bool`, *optional*)
+  N/A
+
+- **`forum_view`** (`bool`, *optional*)
+  N/A
+
+- **`forum_can_manage_topics`** (`bool`, *optional*)
+  N/A
+
+- **`forum_sidebar`** (`bool`, *optional*)
+  N/A
+
+- **`bot_to_bot_communication_mode`** (`bool`, *optional*)
+  N/A
+
+- **`callback_mode`** (`str`, *optional*)
+  N/A
+
+### Returns
+
+[`User`](../base/root-u.md#user)
 
 ---
 
@@ -284,7 +381,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F4946757`
 
 ### Parameters
@@ -326,7 +423,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E71A4810`
 
 ### Parameters

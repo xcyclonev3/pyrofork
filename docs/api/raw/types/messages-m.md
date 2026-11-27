@@ -50,7 +50,7 @@ Constructor of [`MessageEditData`](../base/messages-m.md#messageeditdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `26B5DDE6`
 
 ### Parameters
@@ -87,7 +87,7 @@ Constructor of [`MessageReactionsList`](../base/messages-m.md#messagereactionsli
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `31BD492D`
 
 ### Parameters
@@ -135,7 +135,7 @@ Constructor of [`Messages`](../base/messages-m.md#messages).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1D73E7EA`
 
 ### Parameters
@@ -174,7 +174,7 @@ Constructor of [`Messages`](../base/messages-m.md#messages).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `74535F21`
 
 ### Parameters
@@ -215,7 +215,7 @@ Constructor of [`Messages`](../base/messages-m.md#messages).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5F206716`
 
 ### Parameters
@@ -274,7 +274,7 @@ Constructor of [`MessageViews`](../base/messages-m.md#messageviews).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B6C4F543`
 
 ### Parameters
@@ -314,7 +314,7 @@ Constructor of [`MyStickers`](../base/messages-m.md#mystickers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FAFF629D`
 
 ### Parameters

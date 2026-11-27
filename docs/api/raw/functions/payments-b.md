@@ -22,7 +22,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6DFA0622`
 
 ### Parameters
@@ -39,3 +39,51 @@ Telegram API function.
 ### Returns
 
 `bool`
+
+---
+
+## BuyStarGiftOnchain
+
+**Qualified name:** `pyrogram.raw.functions.payments.BuyStarGiftOnchain`  
+**Constructor ID:** `0x5c76a369`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    slug: str,
+    expected_amount: int,
+    show_name: Optional[bool] = None,
+    peer: 'raw.base.InputPeer' = None,
+    message: 'raw.base.TextWithEntities' = None
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `5C76A369`
+
+### Parameters
+
+- **`slug`** (`str`)
+  N/A
+
+- **`expected_amount`** (`int` `64-bit`)
+  N/A
+
+- **`show_name`** (`bool`, *optional*)
+  N/A
+
+- **`peer`** ([`InputPeer`](../base/root-i.md#inputpeer), *optional*)
+  N/A
+
+- **`message`** ([`TextWithEntities`](../base/root-t.md#textwithentities), *optional*)
+  N/A
+
+### Returns
+
+[`payments.StarGiftOnchainSalePayload`](../base/payments-s.md#stargiftonchainsalepayload)

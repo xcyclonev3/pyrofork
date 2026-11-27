@@ -47,7 +47,7 @@ Constructor of [`KeyboardButton`](../base/root-k.md#keyboardbutton).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2F67A72F`
 
 ### Parameters
@@ -83,7 +83,7 @@ Constructor of [`KeyboardButtonRow`](../base/root-k.md#keyboardbuttonrow).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `77608B83`
 
 ### Parameters
@@ -116,7 +116,7 @@ Constructor of [`KeyboardButtonStyle`](../base/root-k.md#keyboardbuttonstyle).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4FDD3430`
 
 ### Parameters
@@ -157,7 +157,7 @@ Constructor of [`KeyboardInlineButton`](../base/root-k.md#keyboardinlinebutton).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `11C1A322`
 
 ### Parameters
@@ -190,7 +190,7 @@ Constructor of [`KeyboardInlineButtonRow`](../base/root-k.md#keyboardinlinebutto
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `19420AF6`
 
 ### Parameters

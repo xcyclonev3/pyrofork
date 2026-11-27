@@ -47,7 +47,14 @@ def __init__(
     allows_users_to_create_topics: bool = None,
     can_manage_bots: bool = None,
     supports_guest_queries: bool = None,
-    is_guard_bot: bool = None
+    is_guard_bot: bool = None,
+    can_join_groups: bool = None,
+    can_read_all_group_messages: bool = None,
+    supports_inline_queries: bool = None,
+    inline_query_placeholder: str = None,
+    needs_inline_query_location: bool = None,
+    has_main_web_app: bool = None,
+    has_topic_sidebar: bool = None
 ): ...
 ```
 
@@ -191,6 +198,34 @@ profile_color ([`ChatColor`](ChatColor.md), *optional*)
 
 - **`is_guard_bot`** (`bool`, *optional*)
   True, if the bot can be the guard bot of chats, approving the join requests of new members.
+  For bots only.
+
+- **`can_join_groups`** (`bool`, *optional*)
+  True, if the bot can be added to groups.
+  For bots only.
+
+- **`can_read_all_group_messages`** (`bool`, *optional*)
+  True, if privacy mode is disabled for the bot.
+  For bots only.
+
+- **`supports_inline_queries`** (`bool`, *optional*)
+  True, if the bot supports inline queries.
+  For bots only.
+
+- **`inline_query_placeholder`** (`str`, *optional*)
+  Placeholder for inline queries, shown in the input field after the bot's username.
+  For bots that support inline queries only.
+
+- **`needs_inline_query_location`** (`bool`, *optional*)
+  True, if the bot requests the location of the user with every inline query.
+  For bots only.
+
+- **`has_main_web_app`** (`bool`, *optional*)
+  True, if the bot has a main Web App.
+  For bots only.
+
+- **`has_topic_sidebar`** (`bool`, *optional*)
+  True, if the topics of the private chat with the bot are shown in a sidebar.
   For bots only.
 
 _Source: `pyrogram/types/user_and_chats/user.py`._

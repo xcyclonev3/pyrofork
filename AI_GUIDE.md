@@ -1,6 +1,6 @@
 # Pyrogram guide for AI agents: usage and internal flows
 
-This file explains how to use Pyrogram and how its main flows work inside, with the file and function behind every step, so that an AI (or a human) can trace a behaviour, review code that uses the library, or debug a log without reading the whole code base. It was written against Pyrogram `2.3.71+layer233` (MTProto layer 233). When this guide and the code disagree, the code is right: every section names the files to check.
+This file explains how to use Pyrogram and how its main flows work inside, with the file and function behind every step, so that an AI (or a human) can trace a behaviour, review code that uses the library, or debug a log without reading the whole code base. It was written against Pyrogram `2.3.72+layer234` (MTProto layer 234). When this guide and the code disagree, the code is right: every section names the files to check.
 
 ## Contents
 
@@ -52,7 +52,7 @@ This file explains how to use Pyrogram and how its main flows work inside, with 
 |---|---|
 | Import name | `pyrogram` |
 | Install | from GitHub: `pip install -U "git+https://github.com/xcyclonev3/pyrofork.git"` (not from PyPI) |
-| Version, layer | `2.3.71+layer233`, `pyrogram.raw.all.layer == 233` |
+| Version, layer | `2.3.72+layer234`, `pyrogram.raw.all.layer == 234` |
 | Python | `>=3.10` (`requires-python = "~=3.10"`) |
 | Dependencies | `pyaes`, `pysocks`, `pymediainfo-pyrofork` |
 | Optional extras | `speedup` = `tgcrypto-pyrofork` + `uvloop`; `pymongo` for `MongoStorage`; `qrcode` for QR login |
@@ -579,7 +579,7 @@ Behaviours checked in the code of this version that surprise users. Treat them a
 
 Generated from `pyrogram/methods/` (signature: required parameters, then optional ones; "users"/"bots" = who may call it, from the docstring). All are coroutines: `await app.<method>(...)`.
 
-Total public Client methods: 449.
+Total public Client methods: 451.
 
 ### advanced (3)
 
@@ -615,7 +615,7 @@ Total public Client methods: 449.
 - `sign_in_qrcode()` — Authorize a user in Telegram with a QR code. *(users)*
 - `terminate()` — Terminate the client by shutting down workers.
 
-### bots (43)
+### bots (45)
 
 - `add_bot_secondary_username(bot_id, username)` — Add a secondary username to a bot owned by the current user. *(users)*
 - `answer_callback_query(callback_query_id; optional: text, show_alert, url, cache_time)` — Send answers to callback queries sent from inline keyboards. *(bots)*
@@ -641,6 +641,7 @@ Total public Client methods: 449.
 - `get_owned_bots()` — Returns the list of bots owned by the current user. *(users)*
 - `get_prepared_keyboard_button(bot_id, prepared_button_id)` — Get a keyboard button prepared by a bot for the current user in a Mini App. *(users)*
 - `get_similar_bots(bot)` — Get a list of bots similar to the target bot. *(users)*
+- `invite_users_to_bot(bot_id, user_ids)` — Invite users to the private chat with a bot owned by the account, as the link t.me/botinvite/<username> does. *(users)*
 - `remove_chat_verification(chat_id)` — Remove the verification from a chat that is currently verified on behalf of the organization represented by the bot. *(bots)*
 - `remove_user_verification(user_id)` — Remove the verification from a user who is currently verified on behalf of the organization represented by the bot. *(bots)*
 - `request_callback_answer(chat_id, message_id, callback_data; optional: password, timeout)` — Request a callback answer from bots. *(users)*
@@ -653,6 +654,7 @@ Total public Client methods: 449.
 - `set_bot_info(lang_code; optional: bot, name, about, description)` — Get the bot info in given language. *(users, bots)*
 - `set_chat_menu_button(optional: chat_id, menu_button)` — Change the bot's menu button in a private chat, or the default menu button. *(bots)*
 - `set_game_score(user_id, score; optional: force, disable_edit_message, chat_id, message_id)` — Set the score of the specified user in a game. *(bots)*
+- `set_my_settings(optional: supports_inline_queries, inline_query_placeholder, needs_inline_query_location, inline_feedback_share_denominator, can_join_groups, can_read_all_group_messages, can_connect_to_business, can_manage_bots, supports_guest_queries, supports_join_request_queries, has_topics_enabled, allows_users_to_create_topics, has_topic_sidebar, can_communicate_with_bots, callback_query_mode, bot_id)` — Change the settings of a bot. *(users, bots)*
 - `set_managed_bot_access_settings(bot_id, is_restricted; optional: added_user_ids)` — Change the access settings of a bot managed by the current bot. *(bots)*
 - `set_user_emoji_status(user_id; optional: emoji_status_custom_emoji_id, emoji_status_expiration_date)` — Change the emoji status of a user who previously allowed the bot to manage their emoji status, with the method *requestEmojiStatusAccess* of a Mini App. *(bots)*
 - `share_chat_with_bot(chat_id, button_id, shared_chat_id; optional: message_id, prepared_button_id)` — Share a chat with a bot after pressing a button that requests a chat. *(users)*

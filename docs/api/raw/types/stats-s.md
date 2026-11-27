@@ -23,7 +23,7 @@ Constructor of [`StoryStats`](../base/stats-s.md#storystats).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `50CD067C`
 
 ### Parameters

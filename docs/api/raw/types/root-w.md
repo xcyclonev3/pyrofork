@@ -4,12 +4,21 @@
 
 ## Contents
 
+- [`WalletOnchainGiftActionBuy`](#walletonchaingiftactionbuy)
+- [`WalletOnchainGiftActionChangePrice`](#walletonchaingiftactionchangeprice)
+- [`WalletOnchainGiftActionDelist`](#walletonchaingiftactiondelist)
+- [`WalletOnchainGiftActionOfferAccept`](#walletonchaingiftactionofferaccept)
+- [`WalletOnchainGiftActionOfferCancel`](#walletonchaingiftactionoffercancel)
+- [`WalletOnchainGiftActionOfferCreate`](#walletonchaingiftactionoffercreate)
+- [`WalletOnchainGiftActionOfferDecline`](#walletonchaingiftactionofferdecline)
+- [`WalletOnchainGiftActionOfferExpire`](#walletonchaingiftactionofferexpire)
 - [`WalletOwnershipProof`](#walletownershipproof)
 - [`WalletState`](#walletstate)
 - [`WalletStateEmpty`](#walletstateempty)
 - [`WalletTransaction`](#wallettransaction)
 - [`WalletTransactionPeerAddress`](#wallettransactionpeeraddress)
 - [`WalletTransactionPeerChannel`](#wallettransactionpeerchannel)
+- [`WalletTransactionPeerOnchainGift`](#wallettransactionpeeronchaingift)
 - [`WalletTransactionPeerOnramp`](#wallettransactionpeeronramp)
 - [`WalletTransactionPeerTelegramGift`](#wallettransactionpeertelegramgift)
 - [`WalletTransactionPeerUnsupported`](#wallettransactionpeerunsupported)
@@ -39,6 +48,318 @@
 - [`WidgetQueryTypeSentTransaction`](#widgetquerytypesenttransaction)
 - [`WidgetQueryTypeSignData`](#widgetquerytypesigndata)
 
+## WalletOnchainGiftActionBuy
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionBuy`  
+**Constructor ID:** `0xf932b52d`
+
+### Constructor
+
+```python
+def __init__() -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `F932B52D`
+
+### Parameters
+
+No parameters required.
+
+---
+
+## WalletOnchainGiftActionChangePrice
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionChangePrice`  
+**Constructor ID:** `0x480a59bd`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    new_price: int,
+    old_price: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `480A59BD`
+
+### Parameters
+
+- **`new_price`** (`int` `64-bit`)
+  N/A
+
+- **`old_price`** (`int` `64-bit`, *optional*)
+  N/A
+
+---
+
+## WalletOnchainGiftActionDelist
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionDelist`  
+**Constructor ID:** `0x9a082f8e`
+
+### Constructor
+
+```python
+def __init__() -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `9A082F8E`
+
+### Parameters
+
+No parameters required.
+
+---
+
+## WalletOnchainGiftActionOfferAccept
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionOfferAccept`  
+**Constructor ID:** `0xf4d60e48`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    offer_address: str,
+    counterparty_address: str,
+    price: int,
+    service_fee: int,
+    buyer: Optional[bool] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `F4D60E48`
+
+### Parameters
+
+- **`offer_address`** (`str`)
+  N/A
+
+- **`counterparty_address`** (`str`)
+  N/A
+
+- **`price`** (`int` `64-bit`)
+  N/A
+
+- **`service_fee`** (`int` `64-bit`)
+  N/A
+
+- **`buyer`** (`bool`, *optional*)
+  N/A
+
+---
+
+## WalletOnchainGiftActionOfferCancel
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionOfferCancel`  
+**Constructor ID:** `0x65c8b78d`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    offer_address: str,
+    refund_amount: int,
+    counterparty_address: Optional[str] = None,
+    price: Optional[int] = None,
+    fine: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `65C8B78D`
+
+### Parameters
+
+- **`offer_address`** (`str`)
+  N/A
+
+- **`refund_amount`** (`int` `64-bit`)
+  N/A
+
+- **`counterparty_address`** (`str`, *optional*)
+  N/A
+
+- **`price`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`fine`** (`int` `64-bit`, *optional*)
+  N/A
+
+---
+
+## WalletOnchainGiftActionOfferCreate
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionOfferCreate`  
+**Constructor ID:** `0xe50fd20e`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    offer_address: str,
+    price: int,
+    amount: int,
+    service_fee: int,
+    counterparty_address: Optional[str] = None,
+    expires_at: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `E50FD20E`
+
+### Parameters
+
+- **`offer_address`** (`str`)
+  N/A
+
+- **`price`** (`int` `64-bit`)
+  N/A
+
+- **`amount`** (`int` `64-bit`)
+  N/A
+
+- **`service_fee`** (`int` `64-bit`)
+  N/A
+
+- **`counterparty_address`** (`str`, *optional*)
+  N/A
+
+- **`expires_at`** (`int` `32-bit`, *optional*)
+  N/A
+
+---
+
+## WalletOnchainGiftActionOfferDecline
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionOfferDecline`  
+**Constructor ID:** `0xc5a854ec`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    offer_address: str,
+    refund_amount: int,
+    counterparty_address: Optional[str] = None,
+    price: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `C5A854EC`
+
+### Parameters
+
+- **`offer_address`** (`str`)
+  N/A
+
+- **`refund_amount`** (`int` `64-bit`)
+  N/A
+
+- **`counterparty_address`** (`str`, *optional*)
+  N/A
+
+- **`price`** (`int` `64-bit`, *optional*)
+  N/A
+
+---
+
+## WalletOnchainGiftActionOfferExpire
+
+**Qualified name:** `pyrogram.raw.types.WalletOnchainGiftActionOfferExpire`  
+**Constructor ID:** `0xda858ed0`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    offer_address: str,
+    refund_amount: int,
+    counterparty_address: Optional[str] = None,
+    price: Optional[int] = None
+) -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction).
+
+### Details
+
+- Layer: `234`
+- ID: `DA858ED0`
+
+### Parameters
+
+- **`offer_address`** (`str`)
+  N/A
+
+- **`refund_amount`** (`int` `64-bit`)
+  N/A
+
+- **`counterparty_address`** (`str`, *optional*)
+  N/A
+
+- **`price`** (`int` `64-bit`, *optional*)
+  N/A
+
+---
+
 ## WalletOwnershipProof
 
 **Qualified name:** `pyrogram.raw.types.WalletOwnershipProof`  
@@ -60,7 +381,7 @@ Constructor of [`WalletOwnershipProof`](../base/root-w.md#walletownershipproof).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `60BCCB0D`
 
 ### Parameters
@@ -98,7 +419,7 @@ Constructor of [`WalletState`](../base/root-w.md#walletstate).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `95C5346B`
 
 ### Parameters
@@ -143,7 +464,7 @@ Constructor of [`WalletState`](../base/root-w.md#walletstate).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9CB9B2EC`
 
 ### Parameters
@@ -176,6 +497,7 @@ def __init__(
     failed: Optional[bool] = None,
     key_change: Optional[bool] = None,
     comment_encrypted: Optional[bool] = None,
+    suspected_spam: Optional[bool] = None,
     comment: Optional[str] = None,
     tx_hash: Optional[str] = None,
     nft: 'raw.base.wallet.NftItem' = None
@@ -188,7 +510,7 @@ Constructor of [`WalletTransaction`](../base/root-w.md#wallettransaction).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `952DC143`
 
 ### Parameters
@@ -223,6 +545,9 @@ Constructor of [`WalletTransaction`](../base/root-w.md#wallettransaction).
 - **`comment_encrypted`** (`bool`, *optional*)
   N/A
 
+- **`suspected_spam`** (`bool`, *optional*)
+  N/A
+
 - **`comment`** (`str`, *optional*)
   N/A
 
@@ -255,7 +580,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `62CC1BC`
 
 ### Parameters
@@ -290,7 +615,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `54E70C31`
 
 ### Parameters
@@ -302,6 +627,33 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
   N/A
 
 - **`domain`** (`str`, *optional*)
+  N/A
+
+---
+
+## WalletTransactionPeerOnchainGift
+
+**Qualified name:** `pyrogram.raw.types.WalletTransactionPeerOnchainGift`  
+**Constructor ID:** `0x4af4aff8`
+
+### Constructor
+
+```python
+def __init__(*, action: 'raw.base.WalletOnchainGiftAction') -> None: ...
+```
+
+Telegram API type.
+
+Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer).
+
+### Details
+
+- Layer: `234`
+- ID: `4AF4AFF8`
+
+### Parameters
+
+- **`action`** ([`WalletOnchainGiftAction`](../base/root-w.md#walletonchaingiftaction))
   N/A
 
 ---
@@ -328,7 +680,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E595186E`
 
 ### Parameters
@@ -361,7 +713,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F4729499`
 
 ### Parameters
@@ -388,7 +740,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `728BED5A`
 
 ### Parameters
@@ -419,7 +771,7 @@ Constructor of [`WalletTransactionPeer`](../base/root-w.md#wallettransactionpeer
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D4EA706D`
 
 ### Parameters
@@ -457,7 +809,7 @@ Constructor of [`WalletUserAddress`](../base/root-w.md#walletuseraddress).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FE78EECC`
 
 ### Parameters
@@ -501,7 +853,7 @@ Constructor of [`WallPaper`](../base/root-w.md#wallpaper).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A437C3ED`
 
 ### Parameters
@@ -561,7 +913,7 @@ Constructor of [`WallPaper`](../base/root-w.md#wallpaper).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E0804116`
 
 ### Parameters
@@ -611,7 +963,7 @@ Constructor of [`WallPaperSettings`](../base/root-w.md#wallpapersettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `372EFCD0`
 
 ### Parameters
@@ -673,7 +1025,7 @@ Constructor of [`WebAuthorization`](../base/root-w.md#webauthorization).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A6F8F452`
 
 ### Parameters
@@ -731,7 +1083,7 @@ Constructor of [`WebDocument`](../base/root-w.md#webdocument).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1C570ED1`
 
 ### Parameters
@@ -776,7 +1128,7 @@ Constructor of [`WebDocument`](../base/root-w.md#webdocument).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F9C8BCC6`
 
 ### Parameters
@@ -818,7 +1170,7 @@ Constructor of [`WebDomainException`](../base/root-w.md#webdomainexception).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `933CA597`
 
 ### Parameters
@@ -876,7 +1228,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E89C45B2`
 
 ### Parameters
@@ -960,7 +1312,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7781FE18`
 
 ### Parameters
@@ -991,7 +1343,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1C641C2`
 
 ### Parameters
@@ -1021,7 +1373,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `31CAD303`
 
 ### Parameters
@@ -1053,7 +1405,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `50CC03D3`
 
 ### Parameters
@@ -1091,7 +1443,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2E94C3E7`
 
 ### Parameters
@@ -1128,7 +1480,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `54B56617`
 
 ### Parameters
@@ -1158,7 +1510,7 @@ Constructor of [`WebPageAttribute`](../base/root-w.md#webpageattribute).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CF6F6DB8`
 
 ### Parameters
@@ -1189,7 +1541,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `211A1788`
 
 ### Parameters
@@ -1219,7 +1571,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7311CA11`
 
 ### Parameters
@@ -1251,7 +1603,7 @@ Constructor of [`WebPage`](../base/root-w.md#webpage).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B0D13E47`
 
 ### Parameters
@@ -1284,7 +1636,7 @@ Constructor of [`WebViewMessageSent`](../base/root-w.md#webviewmessagesent).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C94511C`
 
 ### Parameters
@@ -1321,7 +1673,7 @@ Constructor of [`WebViewResult`](../base/root-w.md#webviewresult).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4D22FF98`
 
 ### Parameters
@@ -1363,7 +1715,7 @@ Constructor of [`WidgetQueryType`](../base/root-w.md#widgetquerytype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `16D8CF0B`
 
 ### Parameters
@@ -1394,7 +1746,7 @@ Constructor of [`WidgetQueryType`](../base/root-w.md#widgetquerytype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FF3B33B4`
 
 ### Parameters
@@ -1428,7 +1780,7 @@ Constructor of [`WidgetQueryType`](../base/root-w.md#widgetquerytype).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `192047DC`
 
 ### Parameters

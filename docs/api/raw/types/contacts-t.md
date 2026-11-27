@@ -24,7 +24,7 @@ Constructor of [`TopPeers`](../base/contacts-t.md#toppeers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `70B772A8`
 
 ### Parameters
@@ -60,7 +60,7 @@ Constructor of [`TopPeers`](../base/contacts-t.md#toppeers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B52C939D`
 
 ### Parameters
@@ -89,7 +89,7 @@ Constructor of [`TopPeers`](../base/contacts-t.md#toppeers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DE266EF5`
 
 ### Parameters

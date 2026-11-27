@@ -179,7 +179,7 @@ Constructor of [`Page`](../base/root-p.md#page).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `98657F0D`
 
 ### Parameters
@@ -227,7 +227,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CE0D37B0`
 
 ### Parameters
@@ -258,7 +258,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `804361EA`
 
 ### Parameters
@@ -292,7 +292,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BAAFE5E0`
 
 ### Parameters
@@ -327,7 +327,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `66D1670B`
 
 ### Parameters
@@ -346,7 +346,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 ## PageBlockBlockquoteBlocks
 
 **Qualified name:** `pyrogram.raw.types.PageBlockBlockquoteBlocks`  
-**Constructor ID:** `0x0e6e47c4`
+**Constructor ID:** `0x2613f896`
 
 ### Constructor
 
@@ -354,7 +354,8 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 def __init__(
     *,
     blocks: List['raw.base.PageBlock'],
-    caption: 'raw.base.RichText'
+    caption: 'raw.base.RichText',
+    collapsed: Optional[bool] = None
 ) -> None: ...
 ```
 
@@ -364,8 +365,8 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
-- ID: `E6E47C4`
+- Layer: `234`
+- ID: `2613F896`
 
 ### Parameters
 
@@ -373,6 +374,9 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
   N/A
 
 - **`caption`** ([`RichText`](../base/root-r.md#richtext))
+  N/A
+
+- **`collapsed`** (`bool`, *optional*)
   N/A
 
 ---
@@ -400,7 +404,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6D640318`
 
 ### Parameters
@@ -436,7 +440,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EF1751B5`
 
 ### Parameters
@@ -467,7 +471,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `65A0FA4D`
 
 ### Parameters
@@ -497,7 +501,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `39F23300`
 
 ### Parameters
@@ -529,7 +533,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `76768BED`
 
 ### Parameters
@@ -562,7 +566,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DB20B188`
 
 ### Parameters
@@ -592,7 +596,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `38FA3BA3`
 
 ### Parameters
@@ -632,7 +636,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A8718DC5`
 
 ### Parameters
@@ -689,7 +693,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F259A80B`
 
 ### Parameters
@@ -734,7 +738,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `48870999`
 
 ### Parameters
@@ -761,7 +765,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BFD064EC`
 
 ### Parameters
@@ -788,7 +792,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BAFF072F`
 
 ### Parameters
@@ -815,7 +819,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `96B2AEC`
 
 ### Parameters
@@ -842,7 +846,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `67E731AD`
 
 ### Parameters
@@ -869,7 +873,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B532772B`
 
 ### Parameters
@@ -896,7 +900,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DBBE6C6A`
 
 ### Parameters
@@ -923,7 +927,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `682A41A9`
 
 ### Parameters
@@ -950,7 +954,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1E148390`
 
 ### Parameters
@@ -977,7 +981,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E4E88011`
 
 ### Parameters
@@ -1011,7 +1015,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A44F3EF6`
 
 ### Parameters
@@ -1050,7 +1054,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `59080C20`
 
 ### Parameters
@@ -1083,7 +1087,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1FD6F6C1`
 
 ### Parameters
@@ -1119,7 +1123,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `467A0766`
 
 ### Parameters
@@ -1153,7 +1157,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1759C560`
 
 ### Parameters
@@ -1196,7 +1200,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C070D93E`
 
 ### Parameters
@@ -1230,7 +1234,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4F4456D3`
 
 ### Parameters
@@ -1264,7 +1268,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `16115A96`
 
 ### Parameters
@@ -1298,7 +1302,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `31F9590`
 
 ### Parameters
@@ -1328,7 +1332,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F12BB6E1`
 
 ### Parameters
@@ -1355,7 +1359,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8FFA9A1F`
 
 ### Parameters
@@ -1389,7 +1393,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BF4DEA82`
 
 ### Parameters
@@ -1428,7 +1432,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3C29A3E2`
 
 ### Parameters
@@ -1455,7 +1459,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `70ABC3FD`
 
 ### Parameters
@@ -1482,7 +1486,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `13567E8A`
 
 ### Parameters
@@ -1515,7 +1519,7 @@ Constructor of [`PageBlock`](../base/root-p.md#pageblock).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7C8FE7B6`
 
 ### Parameters
@@ -1559,7 +1563,7 @@ Constructor of [`PageButton`](../base/root-p.md#pagebutton).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `692A5488`
 
 ### Parameters
@@ -1596,7 +1600,7 @@ Constructor of [`PageCaption`](../base/root-p.md#pagecaption).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6F747657`
 
 ### Parameters
@@ -1631,7 +1635,7 @@ Constructor of [`PageListItem`](../base/root-p.md#pagelistitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `63CA67AA`
 
 ### Parameters
@@ -1669,7 +1673,7 @@ Constructor of [`PageListItem`](../base/root-p.md#pagelistitem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2F58683C`
 
 ### Parameters
@@ -1710,7 +1714,7 @@ Constructor of [`PageListOrderedItem`](../base/root-p.md#pagelistordereditem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8FF2D5F0`
 
 ### Parameters
@@ -1760,7 +1764,7 @@ Constructor of [`PageListOrderedItem`](../base/root-p.md#pagelistordereditem).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `15031189`
 
 ### Parameters
@@ -1811,7 +1815,7 @@ Constructor of [`PageRelatedArticle`](../base/root-p.md#pagerelatedarticle).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B390DC08`
 
 ### Parameters
@@ -1866,7 +1870,7 @@ Constructor of [`PageTableCell`](../base/root-p.md#pagetablecell).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `34566B6A`
 
 ### Parameters
@@ -1914,7 +1918,7 @@ Constructor of [`PageTableRow`](../base/root-p.md#pagetablerow).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E0C0C5E5`
 
 ### Parameters
@@ -1941,7 +1945,7 @@ Constructor of [`PaidReactionPrivacy`](../base/root-p.md#paidreactionprivacy).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1F0C1AD9`
 
 ### Parameters
@@ -1967,7 +1971,7 @@ Constructor of [`PaidReactionPrivacy`](../base/root-p.md#paidreactionprivacy).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `206AD49E`
 
 ### Parameters
@@ -1993,7 +1997,7 @@ Constructor of [`PaidReactionPrivacy`](../base/root-p.md#paidreactionprivacy).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DC6CFCF0`
 
 ### Parameters
@@ -2027,7 +2031,7 @@ Constructor of [`Passkey`](../base/root-p.md#passkey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `98613EBF`
 
 ### Parameters
@@ -2075,7 +2079,7 @@ Constructor of [`PasswordKdfAlgo`](../base/root-p.md#passwordkdfalgo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3A912D4A`
 
 ### Parameters
@@ -2111,7 +2115,7 @@ Constructor of [`PasswordKdfAlgo`](../base/root-p.md#passwordkdfalgo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D45AB096`
 
 ### Parameters
@@ -2141,7 +2145,7 @@ Constructor of [`PaymentCharge`](../base/root-p.md#paymentcharge).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EA02C27E`
 
 ### Parameters
@@ -2175,7 +2179,7 @@ Constructor of [`PaymentFormMethod`](../base/root-p.md#paymentformmethod).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `88F8F21B`
 
 ### Parameters
@@ -2211,7 +2215,7 @@ Constructor of [`PaymentRequestedInfo`](../base/root-p.md#paymentrequestedinfo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `909C3F94`
 
 ### Parameters
@@ -2251,7 +2255,7 @@ Constructor of [`PaymentSavedCredentials`](../base/root-p.md#paymentsavedcredent
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CDC27A1F`
 
 ### Parameters
@@ -2285,7 +2289,7 @@ Constructor of [`PeerBlocked`](../base/root-p.md#peerblocked).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E8FD8014`
 
 ### Parameters
@@ -2315,7 +2319,7 @@ Constructor of [`Peer`](../base/root-p.md#peer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A2A5371E`
 
 ### Parameters
@@ -2345,7 +2349,7 @@ Constructor of [`Peer`](../base/root-p.md#peer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `36C6019A`
 
 ### Parameters
@@ -2379,7 +2383,7 @@ Constructor of [`PeerColor`](../base/root-p.md#peercolor).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B54B5ACF`
 
 ### Parameters
@@ -2418,7 +2422,7 @@ Constructor of [`PeerColor`](../base/root-p.md#peercolor).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B9C0639A`
 
 ### Parameters
@@ -2468,7 +2472,7 @@ Constructor of [`PeerLocated`](../base/root-p.md#peerlocated).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `CA461B5D`
 
 ### Parameters
@@ -2514,7 +2518,7 @@ Constructor of [`PeerNotifySettings`](../base/root-p.md#peernotifysettings).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `99622C0C`
 
 ### Parameters
@@ -2574,7 +2578,7 @@ Constructor of [`PeerLocated`](../base/root-p.md#peerlocated).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F8EC284B`
 
 ### Parameters
@@ -2587,7 +2591,7 @@ Constructor of [`PeerLocated`](../base/root-p.md#peerlocated).
 ## PeerSettings
 
 **Qualified name:** `pyrogram.raw.types.PeerSettings`  
-**Constructor ID:** `0xf47741f7`
+**Constructor ID:** `0x2441c84b`
 
 ### Constructor
 
@@ -2614,7 +2618,9 @@ def __init__(
     registration_month: Optional[str] = None,
     phone_country: Optional[str] = None,
     name_change_date: Optional[int] = None,
-    photo_change_date: Optional[int] = None
+    photo_change_date: Optional[int] = None,
+    bot_inviter_id: Optional[int] = None,
+    bot_owner_id: Optional[int] = None
 ) -> None: ...
 ```
 
@@ -2624,8 +2630,8 @@ Constructor of [`PeerSettings`](../base/root-p.md#peersettings).
 
 ### Details
 
-- Layer: `233`
-- ID: `F47741F7`
+- Layer: `234`
+- ID: `2441C84B`
 
 ### Parameters
 
@@ -2692,6 +2698,12 @@ Constructor of [`PeerSettings`](../base/root-p.md#peersettings).
 - **`photo_change_date`** (`int` `32-bit`, *optional*)
   N/A
 
+- **`bot_inviter_id`** (`int` `64-bit`, *optional*)
+  N/A
+
+- **`bot_owner_id`** (`int` `64-bit`, *optional*)
+  N/A
+
 ---
 
 ## PeerStories
@@ -2716,7 +2728,7 @@ Constructor of [`PeerStories`](../base/stories-p.md#peerstories).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9A35E999`
 
 ### Parameters
@@ -2749,7 +2761,7 @@ Constructor of [`Peer`](../base/root-p.md#peer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `59511722`
 
 ### Parameters
@@ -2785,7 +2797,7 @@ Constructor of [`PendingSuggestion`](../base/root-p.md#pendingsuggestion).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E7E82E12`
 
 ### Parameters
@@ -2837,7 +2849,7 @@ Constructor of [`PhoneCall`](../base/phone-p.md#phonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `30535AF5`
 
 ### Parameters
@@ -2913,7 +2925,7 @@ Constructor of [`PhoneCall`](../base/phone-p.md#phonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3660C311`
 
 ### Parameters
@@ -2969,7 +2981,7 @@ Constructor of [`PhoneCall`](../base/phone-p.md#phonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `50CA4DE1`
 
 ### Parameters
@@ -3011,7 +3023,7 @@ Constructor of [`PhoneCallDiscardReason`](../base/root-p.md#phonecalldiscardreas
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FAF7E8C9`
 
 ### Parameters
@@ -3037,7 +3049,7 @@ Constructor of [`PhoneCallDiscardReason`](../base/root-p.md#phonecalldiscardreas
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E095C1A0`
 
 ### Parameters
@@ -3063,7 +3075,7 @@ Constructor of [`PhoneCallDiscardReason`](../base/root-p.md#phonecalldiscardreas
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `57ADC690`
 
 ### Parameters
@@ -3089,7 +3101,7 @@ Constructor of [`PhoneCallDiscardReason`](../base/root-p.md#phonecalldiscardreas
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9FBBF1F7`
 
 ### Parameters
@@ -3116,7 +3128,7 @@ Constructor of [`PhoneCallDiscardReason`](../base/root-p.md#phonecalldiscardreas
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `85E42301`
 
 ### Parameters
@@ -3142,7 +3154,7 @@ Constructor of [`PhoneCall`](../base/phone-p.md#phonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5366C915`
 
 ### Parameters
@@ -3176,7 +3188,7 @@ Constructor of [`PhoneCallProtocol`](../base/root-p.md#phonecallprotocol).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FC878FC8`
 
 ### Parameters
@@ -3225,7 +3237,7 @@ Constructor of [`PhoneCall`](../base/phone-p.md#phonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `14B0ED0C`
 
 ### Parameters
@@ -3283,7 +3295,7 @@ Constructor of [`PhoneCall`](../base/phone-p.md#phonecall).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `C5226F17`
 
 ### Parameters
@@ -3339,7 +3351,7 @@ Constructor of [`PhoneConnection`](../base/root-p.md#phoneconnection).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9CC123C7`
 
 ### Parameters
@@ -3391,7 +3403,7 @@ Constructor of [`PhoneConnection`](../base/root-p.md#phoneconnection).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `635FE375`
 
 ### Parameters
@@ -3449,7 +3461,7 @@ Constructor of [`Photo`](../base/photos-p.md#photo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FB197A65`
 
 ### Parameters
@@ -3503,7 +3515,7 @@ Constructor of [`PhotoSize`](../base/root-p.md#photosize).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `21E1AD6`
 
 ### Parameters
@@ -3539,7 +3551,7 @@ Constructor of [`Photo`](../base/photos-p.md#photo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2331B22D`
 
 ### Parameters
@@ -3570,7 +3582,7 @@ Constructor of [`PhotoSize`](../base/root-p.md#photosize).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D8214D41`
 
 ### Parameters
@@ -3606,7 +3618,7 @@ Constructor of [`PhotoSize`](../base/root-p.md#photosize).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `75C78E60`
 
 ### Parameters
@@ -3642,7 +3654,7 @@ Constructor of [`PhotoSize`](../base/root-p.md#photosize).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E17E23C`
 
 ### Parameters
@@ -3675,7 +3687,7 @@ Constructor of [`PhotoSize`](../base/root-p.md#photosize).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FA3EFB95`
 
 ### Parameters
@@ -3715,7 +3727,7 @@ Constructor of [`PhotoSize`](../base/root-p.md#photosize).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E0B0BC2E`
 
 ### Parameters
@@ -3764,7 +3776,7 @@ Constructor of [`Poll`](../base/root-p.md#poll).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `966E2DBF`
 
 ### Parameters
@@ -3846,7 +3858,7 @@ Constructor of [`PollAnswer`](../base/root-p.md#pollanswer).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4B7D786A`
 
 ### Parameters
@@ -3892,7 +3904,7 @@ Constructor of [`PollAnswerVoters`](../base/root-p.md#pollanswervoters).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3645230A`
 
 ### Parameters
@@ -3942,7 +3954,7 @@ Constructor of [`PollResults`](../base/root-p.md#pollresults).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BA7BB15E`
 
 ### Parameters
@@ -3997,7 +4009,7 @@ Constructor of [`Pong`](../base/root-p.md#pong).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `347773C5`
 
 ### Parameters
@@ -4034,7 +4046,7 @@ Constructor of [`PopularContact`](../base/root-p.md#popularcontact).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5CE14175`
 
 ### Parameters
@@ -4072,7 +4084,7 @@ Constructor of [`PostAddress`](../base/root-p.md#postaddress).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1E8CAAEB`
 
 ### Parameters
@@ -4120,7 +4132,7 @@ Constructor of [`PostInteractionCounters`](../base/root-p.md#postinteractioncoun
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E7058E7F`
 
 ### Parameters
@@ -4162,7 +4174,7 @@ Constructor of [`PostInteractionCounters`](../base/root-p.md#postinteractioncoun
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8A480E27`
 
 ### Parameters
@@ -4206,7 +4218,7 @@ Constructor of [`PQInnerData`](../base/root-p.md#pqinnerdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `83C95AEC`
 
 ### Parameters
@@ -4257,7 +4269,7 @@ Constructor of [`PQInnerData`](../base/root-p.md#pqinnerdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A9F55F95`
 
 ### Parameters
@@ -4311,7 +4323,7 @@ Constructor of [`PQInnerData`](../base/root-p.md#pqinnerdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3C6A84D4`
 
 ### Parameters
@@ -4366,7 +4378,7 @@ Constructor of [`PQInnerData`](../base/root-p.md#pqinnerdata).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `56FDDF88`
 
 ### Parameters
@@ -4422,7 +4434,7 @@ Constructor of [`PremiumGiftCodeOption`](../base/root-p.md#premiumgiftcodeoption
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `257E962B`
 
 ### Parameters
@@ -4477,7 +4489,7 @@ Constructor of [`PremiumSubscriptionOption`](../base/root-p.md#premiumsubscripti
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5F2D1DF2`
 
 ### Parameters
@@ -4531,7 +4543,7 @@ Constructor of [`PrepaidGiveaway`](../base/root-p.md#prepaidgiveaway).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B2539D54`
 
 ### Parameters
@@ -4574,7 +4586,7 @@ Constructor of [`PrepaidGiveaway`](../base/root-p.md#prepaidgiveaway).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9A9D77E0`
 
 ### Parameters
@@ -4613,7 +4625,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A486B761`
 
 ### Parameters
@@ -4639,7 +4651,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `42FFD42B`
 
 ### Parameters
@@ -4665,7 +4677,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2000A518`
 
 ### Parameters
@@ -4691,7 +4703,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `500E6DFA`
 
 ### Parameters
@@ -4717,7 +4729,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `69EC56A3`
 
 ### Parameters
@@ -4743,7 +4755,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `17D348D2`
 
 ### Parameters
@@ -4769,7 +4781,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `3D662B7B`
 
 ### Parameters
@@ -4795,7 +4807,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D19AE46D`
 
 ### Parameters
@@ -4821,7 +4833,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `39491CC8`
 
 ### Parameters
@@ -4847,7 +4859,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `96151FED`
 
 ### Parameters
@@ -4873,7 +4885,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FF7A571B`
 
 ### Parameters
@@ -4899,7 +4911,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2CA4FDF8`
 
 ### Parameters
@@ -4925,7 +4937,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BC2EAB30`
 
 ### Parameters
@@ -4951,7 +4963,7 @@ Constructor of [`PrivacyKey`](../base/root-p.md#privacykey).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `697F414`
 
 ### Parameters
@@ -4977,7 +4989,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `65427B82`
 
 ### Parameters
@@ -5003,7 +5015,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `21461B5D`
 
 ### Parameters
@@ -5029,7 +5041,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6B134E8E`
 
 ### Parameters
@@ -5056,7 +5068,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F7E8D89B`
 
 ### Parameters
@@ -5082,7 +5094,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `FFFE1BAC`
 
 ### Parameters
@@ -5108,7 +5120,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `ECE9814B`
 
 ### Parameters
@@ -5134,7 +5146,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B8905FB2`
 
 ### Parameters
@@ -5161,7 +5173,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8B73E763`
 
 ### Parameters
@@ -5187,7 +5199,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F6A5F82F`
 
 ### Parameters
@@ -5213,7 +5225,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `41C87565`
 
 ### Parameters
@@ -5240,7 +5252,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F888FA1A`
 
 ### Parameters
@@ -5266,7 +5278,7 @@ Constructor of [`PrivacyRule`](../base/root-p.md#privacyrule).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E4621141`
 
 ### Parameters
@@ -5293,7 +5305,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AB339C00`
 
 ### Parameters
@@ -5319,7 +5331,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `A2C0F695`
 
 ### Parameters
@@ -5345,7 +5357,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4D4BD46A`
 
 ### Parameters
@@ -5371,7 +5383,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `D3656499`
 
 ### Parameters
@@ -5397,7 +5409,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `72C64955`
 
 ### Parameters
@@ -5423,7 +5435,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `9F27D26E`
 
 ### Parameters
@@ -5449,7 +5461,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `B98CD696`
 
 ### Parameters
@@ -5475,7 +5487,7 @@ Constructor of [`ProfileTab`](../base/root-p.md#profiletab).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `E477092E`
 
 ### Parameters
@@ -5501,7 +5513,7 @@ Constructor of [`PublicForward`](../base/root-p.md#publicforward).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1F2BF4A`
 
 ### Parameters
@@ -5532,7 +5544,7 @@ Constructor of [`PublicForward`](../base/root-p.md#publicforward).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EDF3ADD0`
 
 ### Parameters

@@ -19,11 +19,16 @@
   - [Details](#details-2)
   - [Parameters](#parameters-2)
   - [Returns](#returns-2)
-- [SendStarsForm](#sendstarsform)
+- [SendStarGiftOnchainOffer](#sendstargiftonchainoffer)
   - [Constructor](#constructor-3)
   - [Details](#details-3)
   - [Parameters](#parameters-3)
   - [Returns](#returns-3)
+- [SendStarsForm](#sendstarsform)
+  - [Constructor](#constructor-4)
+  - [Details](#details-4)
+  - [Parameters](#parameters-4)
+  - [Returns](#returns-4)
 
 ## SaveStarGift
 
@@ -44,7 +49,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2A2A697C`
 
 ### Parameters
@@ -84,7 +89,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `2D03522F`
 
 ### Parameters
@@ -136,7 +141,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `8FB86B41`
 
 ### Parameters
@@ -165,6 +170,50 @@ Telegram API function.
 
 ---
 
+## SendStarGiftOnchainOffer
+
+**Qualified name:** `pyrogram.raw.functions.payments.SendStarGiftOnchainOffer`  
+**Constructor ID:** `0xb57d903e`
+
+### Constructor
+
+```python
+def __init__(
+    *,
+    slug: str,
+    amount: int,
+    duration: int,
+    random_id: int
+) -> None: ...
+```
+
+Telegram API function.
+
+### Details
+
+- Layer: `234`
+- ID: `B57D903E`
+
+### Parameters
+
+- **`slug`** (`str`)
+  N/A
+
+- **`amount`** (`int` `64-bit`)
+  N/A
+
+- **`duration`** (`int` `32-bit`)
+  N/A
+
+- **`random_id`** (`int` `64-bit`)
+  N/A
+
+### Returns
+
+[`payments.StarGiftOnchainOfferTx`](../base/payments-s.md#stargiftonchainoffertx)
+
+---
+
 ## SendStarsForm
 
 **Qualified name:** `pyrogram.raw.functions.payments.SendStarsForm`  
@@ -184,7 +233,7 @@ Telegram API function.
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `7998C914`
 
 ### Parameters

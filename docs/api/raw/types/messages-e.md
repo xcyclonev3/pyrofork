@@ -61,7 +61,7 @@ Constructor of [`EmojiGameInfo`](../base/messages-e.md#emojigameinfo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `44E56023`
 
 ### Parameters
@@ -108,7 +108,7 @@ Constructor of [`EmojiGameOutcome`](../base/messages-e.md#emojigameoutcome).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DA2AD647`
 
 ### Parameters
@@ -141,7 +141,7 @@ Constructor of [`EmojiGameInfo`](../base/messages-e.md#emojigameinfo).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `59E65335`
 
 ### Parameters
@@ -174,7 +174,7 @@ Constructor of [`EmojiGroups`](../base/messages-e.md#emojigroups).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `881FB94B`
 
 ### Parameters
@@ -207,7 +207,7 @@ Constructor of [`EmojiGroups`](../base/messages-e.md#emojigroups).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `6FB4AD87`
 
 ### Parameters
@@ -240,7 +240,7 @@ Constructor of [`ExportedChatInvite`](../base/messages-e.md#exportedchatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `1871BE50`
 
 ### Parameters
@@ -278,7 +278,7 @@ Constructor of [`ExportedChatInvite`](../base/messages-e.md#exportedchatinvite).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `222600EF`
 
 ### Parameters
@@ -319,7 +319,7 @@ Constructor of [`ExportedChatInvites`](../base/messages-e.md#exportedchatinvites
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `BDC62DCC`
 
 ### Parameters

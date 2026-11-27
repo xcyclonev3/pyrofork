@@ -45,7 +45,7 @@ Constructor of [`Stories`](../base/stories-s.md#stories).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `63C3DD0A`
 
 ### Parameters
@@ -94,7 +94,7 @@ Constructor of [`StoryReactionsList`](../base/stories-s.md#storyreactionslist).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `AA5F789C`
 
 ### Parameters
@@ -140,7 +140,7 @@ Constructor of [`StoryViews`](../base/stories-s.md#storyviews).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `DE9EED1D`
 
 ### Parameters
@@ -183,7 +183,7 @@ Constructor of [`StoryViewsList`](../base/stories-s.md#storyviewslist).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `59D78FC5`
 
 ### Parameters

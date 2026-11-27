@@ -24,7 +24,7 @@
 ## Difference
 
 **Qualified name:** `pyrogram.raw.types.updates.Difference`  
-**Constructor ID:** `0x00f49ca0`
+**Constructor ID:** `0xb78fca40`
 
 ### Constructor
 
@@ -36,7 +36,8 @@ def __init__(
     other_updates: List['raw.base.Update'],
     chats: List['raw.base.Chat'],
     users: List['raw.base.User'],
-    state: 'raw.base.updates.State'
+    state: 'raw.base.updates.State',
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -46,8 +47,8 @@ Constructor of [`Difference`](../base/updates-d.md#difference).
 
 ### Details
 
-- Layer: `233`
-- ID: `F49CA0`
+- Layer: `234`
+- ID: `B78FCA40`
 
 ### Parameters
 
@@ -67,6 +68,9 @@ Constructor of [`Difference`](../base/updates-d.md#difference).
   N/A
 
 - **`state`** ([`updates.State`](../base/updates-s.md#state))
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:
@@ -95,7 +99,7 @@ Constructor of [`Difference`](../base/updates-d.md#difference).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `5D75A138`
 
 ### Parameters
@@ -114,7 +118,7 @@ Functions:
 ## DifferenceSlice
 
 **Qualified name:** `pyrogram.raw.types.updates.DifferenceSlice`  
-**Constructor ID:** `0xa8fb1981`
+**Constructor ID:** `0x07c52f53`
 
 ### Constructor
 
@@ -126,7 +130,8 @@ def __init__(
     other_updates: List['raw.base.Update'],
     chats: List['raw.base.Chat'],
     users: List['raw.base.User'],
-    intermediate_state: 'raw.base.updates.State'
+    intermediate_state: 'raw.base.updates.State',
+    topics: Optional[List['raw.base.ForumTopic']] = None
 ) -> None: ...
 ```
 
@@ -136,8 +141,8 @@ Constructor of [`Difference`](../base/updates-d.md#difference).
 
 ### Details
 
-- Layer: `233`
-- ID: `A8FB1981`
+- Layer: `234`
+- ID: `7C52F53`
 
 ### Parameters
 
@@ -157,6 +162,9 @@ Constructor of [`Difference`](../base/updates-d.md#difference).
   N/A
 
 - **`intermediate_state`** ([`updates.State`](../base/updates-s.md#state))
+  N/A
+
+- **`topics`** (List of [`ForumTopic`](../base/root-f.md#forumtopic), *optional*)
   N/A
 
 Functions:
@@ -181,7 +189,7 @@ Constructor of [`Difference`](../base/updates-d.md#difference).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4AFE8F6D`
 
 ### Parameters

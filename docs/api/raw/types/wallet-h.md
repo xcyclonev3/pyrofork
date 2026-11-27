@@ -23,7 +23,7 @@ Constructor of [`HolderDc`](../base/wallet-h.md#holderdc).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `F9D612EF`
 
 ### Parameters

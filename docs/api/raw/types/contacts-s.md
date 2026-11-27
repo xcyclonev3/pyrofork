@@ -24,7 +24,7 @@ Constructor of [`SponsoredPeers`](../base/contacts-s.md#sponsoredpeers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EB032884`
 
 ### Parameters
@@ -60,7 +60,7 @@ Constructor of [`SponsoredPeers`](../base/contacts-s.md#sponsoredpeers).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `EA32B4B1`
 
 ### Parameters

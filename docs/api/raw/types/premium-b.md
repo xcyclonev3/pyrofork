@@ -36,7 +36,7 @@ Constructor of [`BoostsList`](../base/premium-b.md#boostslist).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `86F8613C`
 
 ### Parameters
@@ -87,7 +87,7 @@ Constructor of [`BoostsStatus`](../base/premium-b.md#boostsstatus).
 
 ### Details
 
-- Layer: `233`
+- Layer: `234`
 - ID: `4959427A`
 
 ### Parameters
