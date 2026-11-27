@@ -1,6 +1,6 @@
 # Code map and generated code
 
-Part of the [AI guide](../../AI_GUIDE.md): where each part of the library lives; the raw API and the compilers. When this page and the code disagree, the code is right: every step names its file.
+Part of the [AI guide](https://github.com/xcyclonev3/pyrofork/blob/main/AI_GUIDE.md): where each part of the library lives; the raw API and the compilers. When this page and the code disagree, the code is right: every step names its file.
 
 ## 5. Code map
 

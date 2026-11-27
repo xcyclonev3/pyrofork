@@ -2,41 +2,199 @@
 
 # API Manifest: pyrogram.types
 
+## Contents
+
+- [A](#a)
+- [AcceptedGiftTypes](#acceptedgifttypes)
+- [B](#b)
+- [Birthday](#birthday)
+- [BotCommand](#botcommand)
+- [BotCommandScope](#botcommandscope)
+- [BotCommandScopeAllChatAdministrators](#botcommandscopeallchatadministrators)
+- [BotCommandScopeAllGroupChats](#botcommandscopeallgroupchats)
+- [BotCommandScopeAllPrivateChats](#botcommandscopeallprivatechats)
+- [BotCommandScopeChat](#botcommandscopechat)
+- [BotCommandScopeChatAdministrators](#botcommandscopechatadministrators)
+- [BotCommandScopeChatMember](#botcommandscopechatmember)
+- [BotCommandScopeDefault](#botcommandscopedefault)
+- [C](#c)
+- [CallbackQuery](#callbackquery)
+- [Chat](#chat)
+- [ChatEventFilter](#chateventfilter)
+- [ChatJoinRequest](#chatjoinrequest)
+- [D](#d)
+- [E](#e)
+- [EmojiStatus](#emojistatus)
+- [EphemeralMessage](#ephemeralmessage)
+- [F](#f)
+- [Folder](#folder)
+- [ForceReply](#forcereply)
+- [G](#g)
+- [Gift](#gift)
+- [GuestQuery](#guestquery)
+- [I](#i)
+- [Identifier](#identifier)
+- [InlineButton](#inlinebutton)
+- [InlineKeyboardButton](#inlinekeyboardbutton)
+- [InlineKeyboardButtonBuy](#inlinekeyboardbuttonbuy)
+- [InlineKeyboardMarkup](#inlinekeyboardmarkup)
+- [InlineQuery](#inlinequery)
+- [InlineQueryResult](#inlinequeryresult)
+- [InlineQueryResultAnimation](#inlinequeryresultanimation)
+- [InlineQueryResultArticle](#inlinequeryresultarticle)
+- [InlineQueryResultAudio](#inlinequeryresultaudio)
+- [InlineQueryResultCachedAnimation](#inlinequeryresultcachedanimation)
+- [InlineQueryResultCachedAudio](#inlinequeryresultcachedaudio)
+- [InlineQueryResultCachedDocument](#inlinequeryresultcacheddocument)
+- [InlineQueryResultCachedPhoto](#inlinequeryresultcachedphoto)
+- [InlineQueryResultCachedSticker](#inlinequeryresultcachedsticker)
+- [InlineQueryResultCachedVideo](#inlinequeryresultcachedvideo)
+- [InlineQueryResultCachedVoice](#inlinequeryresultcachedvoice)
+- [InlineQueryResultContact](#inlinequeryresultcontact)
+- [InlineQueryResultDocument](#inlinequeryresultdocument)
+- [InlineQueryResultLocation](#inlinequeryresultlocation)
+- [InlineQueryResultPhoto](#inlinequeryresultphoto)
+- [InlineQueryResultVenue](#inlinequeryresultvenue)
+- [InlineQueryResultVideo](#inlinequeryresultvideo)
+- [InlineQueryResultVoice](#inlinequeryresultvoice)
+- [InputContactMessageContent](#inputcontactmessagecontent)
+- [InputInvoiceMessageContent](#inputinvoicemessagecontent)
+- [InputLocationMessageContent](#inputlocationmessagecontent)
+- [InputMediaAreaChannelPost](#inputmediaareachannelpost)
+- [InputMessageContent](#inputmessagecontent)
+- [InputPageBlock](#inputpageblock)
+- [InputPageBlockAnchor](#inputpageblockanchor)
+- [InputPageBlockAnimation](#inputpageblockanimation)
+- [InputPageBlockAudio](#inputpageblockaudio)
+- [InputPageBlockBlockQuote](#inputpageblockblockquote)
+- [InputPageBlockButtonRow](#inputpageblockbuttonrow)
+- [InputPageBlockCollage](#inputpageblockcollage)
+- [InputPageBlockDetails](#inputpageblockdetails)
+- [InputPageBlockDivider](#inputpageblockdivider)
+- [InputPageBlockDocument](#inputpageblockdocument)
+- [InputPageBlockExpandableBlockQuote](#inputpageblockexpandableblockquote)
+- [InputPageBlockFooter](#inputpageblockfooter)
+- [InputPageBlockList](#inputpageblocklist)
+- [InputPageBlockListItem](#inputpageblocklistitem)
+- [InputPageBlockMap](#inputpageblockmap)
+- [InputPageBlockMathematicalExpression](#inputpageblockmathematicalexpression)
+- [InputPageBlockParagraph](#inputpageblockparagraph)
+- [InputPageBlockPhoto](#inputpageblockphoto)
+- [InputPageBlockPreformatted](#inputpageblockpreformatted)
+- [InputPageBlockPullQuote](#inputpageblockpullquote)
+- [InputPageBlockSectionHeading](#inputpageblocksectionheading)
+- [InputPageBlockSlideshow](#inputpageblockslideshow)
+- [InputPageBlockTable](#inputpageblocktable)
+- [InputPageBlockThinking](#inputpageblockthinking)
+- [InputPageBlockVideo](#inputpageblockvideo)
+- [InputPageBlockVoiceNote](#inputpageblockvoicenote)
+- [InputReplyToMessage](#inputreplytomessage)
+- [InputReplyToMonoforum](#inputreplytomonoforum)
+- [InputReplyToStory](#inputreplytostory)
+- [InputRichMessage](#inputrichmessage)
+- [InputRichMessageContent](#inputrichmessagecontent)
+- [InputRichMessageMedia](#inputrichmessagemedia)
+- [InputStarsTransaction](#inputstarstransaction)
+- [InputTextMessageContent](#inputtextmessagecontent)
+- [InputVenueMessageContent](#inputvenuemessagecontent)
+- [K](#k)
+- [KeyboardButton](#keyboardbutton)
+- [L](#l)
+- [LabeledPrice](#labeledprice)
+- [Link](#link)
+- [LoginUrl](#loginurl)
+- [M](#m)
+- [MaskPosition](#maskposition)
+- [MediaAreaCoordinates](#mediaareacoordinates)
+- [MenuButton](#menubutton)
+- [MenuButtonCommands](#menubuttoncommands)
+- [MenuButtonDefault](#menubuttondefault)
+- [MenuButtonWebApp](#menubuttonwebapp)
+- [Message](#message)
+- [MessageEntity](#messageentity)
+- [O](#o)
+- [Object](#object)
+- [P](#p)
+- [PageBlockTableCell](#pageblocktablecell)
+- [PollOption](#polloption)
+- [PreCheckoutQuery](#precheckoutquery)
+- [R](#r)
+- [ReplyKeyboardMarkup](#replykeyboardmarkup)
+- [ReplyKeyboardRemove](#replykeyboardremove)
+- [RequestedUser](#requesteduser)
+- [RichMessageCopy](#richmessagecopy)
+- [RichMessageCopyWriter](#richmessagecopywriter)
+- [RichMessageSource](#richmessagesource)
+- [RichMessageSourceBlocks](#richmessagesourceblocks)
+- [RichMessageSourceHtml](#richmessagesourcehtml)
+- [RichMessageSourceMarkdown](#richmessagesourcemarkdown)
+- [RichMessageWriter](#richmessagewriter)
+- [RichText](#richtext)
+- [RichTextAnchor](#richtextanchor)
+- [RichTextAnchorLink](#richtextanchorlink)
+- [RichTextButton](#richtextbutton)
+- [RichTextCustomEmoji](#richtextcustomemoji)
+- [RichTextDateTime](#richtextdatetime)
+- [RichTextDiff](#richtextdiff)
+- [RichTextEmailAddress](#richtextemailaddress)
+- [RichTextIcon](#richtexticon)
+- [RichTextMathematicalExpression](#richtextmathematicalexpression)
+- [RichTextMentionName](#richtextmentionname)
+- [RichTextPhoneNumber](#richtextphonenumber)
+- [RichTextPlain](#richtextplain)
+- [RichTextReference](#richtextreference)
+- [RichTextReferenceLink](#richtextreferencelink)
+- [RichTextUrl](#richtexturl)
+- [RichTexts](#richtexts)
+- [S](#s)
+- [SharedWidgetQuery](#sharedwidgetquery)
+- [ShippingOption](#shippingoption)
+- [ShippingQuery](#shippingquery)
+- [StoriesPrivacyRules](#storiesprivacyrules)
+- [Story](#story)
+- [Str](#str)
+- [T](#t)
+- [TextCompositionStyle](#textcompositionstyle)
+- [TonWalletOwnershipProof](#tonwalletownershipproof)
+- [U](#u)
+- [Update](#update)
+- [User](#user)
+- [V](#v)
+- [W](#w)
+- [WidgetQuery](#widgetquery)
+
 Symbols of `pyrogram.types`, without that prefix: 710.
 
+## A
+
 - [`AcceptedGiftTypes`](../types/business/AcceptedGiftTypes.md)
-- [`AcceptedGiftTypes.write`](../bound-methods/AcceptedGiftTypes/write.md)
 - [`ActiveSession`](../types/authorization/ActiveSession.md)
 - [`ActiveSessions`](../types/authorization/ActiveSessions.md)
 - [`AlternativeVideo`](../types/messages_and_media/AlternativeVideo.md)
 - [`Animation`](../types/messages_and_media/Animation.md)
 - [`Audio`](../types/messages_and_media/Audio.md)
 - [`AvailableEffect`](../types/messages_and_media/AvailableEffect.md)
+
+## AcceptedGiftTypes
+
+- [`AcceptedGiftTypes.write`](../bound-methods/AcceptedGiftTypes/write.md)
+
+## B
+
 - [`Birthday`](../types/user_and_chats/Birthday.md)
-- [`Birthday.write`](../bound-methods/Birthday/write.md)
 - [`BotAccessSettings`](../types/bots_and_keyboards/BotAccessSettings.md)
 - [`BotAllowed`](../types/bots_and_keyboards/BotAllowed.md)
 - [`BotApp`](../types/bots_and_keyboards/BotApp.md)
 - [`BotBusinessConnection`](../types/bots_and_keyboards/BotBusinessConnection.md)
 - [`BotCommand`](../types/bots_and_keyboards/BotCommand.md)
-- [`BotCommand.read`](../bound-methods/BotCommand/read.md)
-- [`BotCommand.write`](../bound-methods/BotCommand/write.md)
 - [`BotCommandScope`](../types/bots_and_keyboards/BotCommandScope.md)
-- [`BotCommandScope.write`](../bound-methods/BotCommandScope/write.md)
 - [`BotCommandScopeAllChatAdministrators`](../types/bots_and_keyboards/BotCommandScopeAllChatAdministrators.md)
-- [`BotCommandScopeAllChatAdministrators.write`](../bound-methods/BotCommandScopeAllChatAdministrators/write.md)
 - [`BotCommandScopeAllGroupChats`](../types/bots_and_keyboards/BotCommandScopeAllGroupChats.md)
-- [`BotCommandScopeAllGroupChats.write`](../bound-methods/BotCommandScopeAllGroupChats/write.md)
 - [`BotCommandScopeAllPrivateChats`](../types/bots_and_keyboards/BotCommandScopeAllPrivateChats.md)
-- [`BotCommandScopeAllPrivateChats.write`](../bound-methods/BotCommandScopeAllPrivateChats/write.md)
 - [`BotCommandScopeChat`](../types/bots_and_keyboards/BotCommandScopeChat.md)
-- [`BotCommandScopeChat.write`](../bound-methods/BotCommandScopeChat/write.md)
 - [`BotCommandScopeChatAdministrators`](../types/bots_and_keyboards/BotCommandScopeChatAdministrators.md)
-- [`BotCommandScopeChatAdministrators.write`](../bound-methods/BotCommandScopeChatAdministrators/write.md)
 - [`BotCommandScopeChatMember`](../types/bots_and_keyboards/BotCommandScopeChatMember.md)
-- [`BotCommandScopeChatMember.write`](../bound-methods/BotCommandScopeChatMember/write.md)
 - [`BotCommandScopeDefault`](../types/bots_and_keyboards/BotCommandScopeDefault.md)
-- [`BotCommandScopeDefault.write`](../bound-methods/BotCommandScopeDefault/write.md)
 - [`BotInfo`](../types/bots_and_keyboards/BotInfo.md)
 - [`BotVerification`](../types/user_and_chats/BotVerification.md)
 - [`BusinessBotRights`](../types/bots_and_keyboards/BusinessBotRights.md)
@@ -46,37 +204,53 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`BusinessRecipients`](../types/user_and_chats/BusinessRecipients.md)
 - [`BusinessWeeklyOpen`](../types/user_and_chats/BusinessWeeklyOpen.md)
 - [`BusinessWorkingHours`](../types/user_and_chats/BusinessWorkingHours.md)
+
+## Birthday
+
+- [`Birthday.write`](../bound-methods/Birthday/write.md)
+
+## BotCommand
+
+- [`BotCommand.read`](../bound-methods/BotCommand/read.md)
+- [`BotCommand.write`](../bound-methods/BotCommand/write.md)
+
+## BotCommandScope
+
+- [`BotCommandScope.write`](../bound-methods/BotCommandScope/write.md)
+
+## BotCommandScopeAllChatAdministrators
+
+- [`BotCommandScopeAllChatAdministrators.write`](../bound-methods/BotCommandScopeAllChatAdministrators/write.md)
+
+## BotCommandScopeAllGroupChats
+
+- [`BotCommandScopeAllGroupChats.write`](../bound-methods/BotCommandScopeAllGroupChats/write.md)
+
+## BotCommandScopeAllPrivateChats
+
+- [`BotCommandScopeAllPrivateChats.write`](../bound-methods/BotCommandScopeAllPrivateChats/write.md)
+
+## BotCommandScopeChat
+
+- [`BotCommandScopeChat.write`](../bound-methods/BotCommandScopeChat/write.md)
+
+## BotCommandScopeChatAdministrators
+
+- [`BotCommandScopeChatAdministrators.write`](../bound-methods/BotCommandScopeChatAdministrators/write.md)
+
+## BotCommandScopeChatMember
+
+- [`BotCommandScopeChatMember.write`](../bound-methods/BotCommandScopeChatMember/write.md)
+
+## BotCommandScopeDefault
+
+- [`BotCommandScopeDefault.write`](../bound-methods/BotCommandScopeDefault/write.md)
+
+## C
+
 - [`CallbackGame`](../types/bots_and_keyboards/CallbackGame.md)
 - [`CallbackQuery`](../types/bots_and_keyboards/CallbackQuery.md)
-- [`CallbackQuery.answer`](../bound-methods/CallbackQuery/answer.md)
-- [`CallbackQuery.edit_message_caption`](../bound-methods/CallbackQuery/edit_message_caption.md)
-- [`CallbackQuery.edit_message_media`](../bound-methods/CallbackQuery/edit_message_media.md)
-- [`CallbackQuery.edit_message_reply_markup`](../bound-methods/CallbackQuery/edit_message_reply_markup.md)
-- [`CallbackQuery.edit_message_text`](../bound-methods/CallbackQuery/edit_message_text.md)
-- [`CallbackQuery.reply_with_ephemeral_message`](../bound-methods/CallbackQuery/reply_with_ephemeral_message.md)
 - [`Chat`](../types/user_and_chats/Chat.md)
-- [`Chat.add_members`](../bound-methods/Chat/add_members.md)
-- [`Chat.archive`](../bound-methods/Chat/archive.md)
-- [`Chat.ask`](../bound-methods/Chat/ask.md)
-- [`Chat.ban_member`](../bound-methods/Chat/ban_member.md)
-- [`Chat.export_invite_link`](../bound-methods/Chat/export_invite_link.md)
-- [`Chat.full_name`](../bound-methods/Chat/full_name.md)
-- [`Chat.get_member`](../bound-methods/Chat/get_member.md)
-- [`Chat.get_members`](../bound-methods/Chat/get_members.md)
-- [`Chat.join`](../bound-methods/Chat/join.md)
-- [`Chat.leave`](../bound-methods/Chat/leave.md)
-- [`Chat.listen`](../bound-methods/Chat/listen.md)
-- [`Chat.mark_unread`](../bound-methods/Chat/mark_unread.md)
-- [`Chat.promote_member`](../bound-methods/Chat/promote_member.md)
-- [`Chat.restrict_member`](../bound-methods/Chat/restrict_member.md)
-- [`Chat.set_description`](../bound-methods/Chat/set_description.md)
-- [`Chat.set_photo`](../bound-methods/Chat/set_photo.md)
-- [`Chat.set_protected_content`](../bound-methods/Chat/set_protected_content.md)
-- [`Chat.set_title`](../bound-methods/Chat/set_title.md)
-- [`Chat.stop_listening`](../bound-methods/Chat/stop_listening.md)
-- [`Chat.unarchive`](../bound-methods/Chat/unarchive.md)
-- [`Chat.unban_member`](../bound-methods/Chat/unban_member.md)
-- [`Chat.unpin_all_messages`](../bound-methods/Chat/unpin_all_messages.md)
 - [`ChatAdminWithInviteLinks`](../types/user_and_chats/ChatAdminWithInviteLinks.md)
 - [`ChatBoost`](../types/user_and_chats/ChatBoost.md)
 - [`ChatBoostSource`](../types/user_and_chats/ChatBoostSource.md)
@@ -86,13 +260,10 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`ChatColor`](../types/user_and_chats/ChatColor.md)
 - [`ChatEvent`](../types/user_and_chats/ChatEvent.md)
 - [`ChatEventFilter`](../types/user_and_chats/ChatEventFilter.md)
-- [`ChatEventFilter.write`](../bound-methods/ChatEventFilter/write.md)
 - [`ChatHasProtectedContentDisableRequested`](../types/user_and_chats/ChatHasProtectedContentDisableRequested.md)
 - [`ChatHasProtectedContentToggled`](../types/user_and_chats/ChatHasProtectedContentToggled.md)
 - [`ChatInviteLink`](../types/user_and_chats/ChatInviteLink.md)
 - [`ChatJoinRequest`](../types/user_and_chats/ChatJoinRequest.md)
-- [`ChatJoinRequest.approve`](../bound-methods/ChatJoinRequest/approve.md)
-- [`ChatJoinRequest.decline`](../bound-methods/ChatJoinRequest/decline.md)
 - [`ChatJoinResult`](../types/user_and_chats/ChatJoinResult.md)
 - [`ChatJoinedByRequest`](../types/user_and_chats/ChatJoinedByRequest.md)
 - [`ChatJoiner`](../types/user_and_chats/ChatJoiner.md)
@@ -121,23 +292,92 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`ContactRegistered`](../types/messages_and_media/ContactRegistered.md)
 - [`CraftGiftResult`](../types/payments/CraftGiftResult.md)
 - [`CurrencyExchangeRate`](../types/payments/CurrencyExchangeRate.md)
+
+## CallbackQuery
+
+- [`CallbackQuery.answer`](../bound-methods/CallbackQuery/answer.md)
+- [`CallbackQuery.edit_message_caption`](../bound-methods/CallbackQuery/edit_message_caption.md)
+- [`CallbackQuery.edit_message_media`](../bound-methods/CallbackQuery/edit_message_media.md)
+- [`CallbackQuery.edit_message_reply_markup`](../bound-methods/CallbackQuery/edit_message_reply_markup.md)
+- [`CallbackQuery.edit_message_text`](../bound-methods/CallbackQuery/edit_message_text.md)
+- [`CallbackQuery.reply_with_ephemeral_message`](../bound-methods/CallbackQuery/reply_with_ephemeral_message.md)
+
+## Chat
+
+- [`Chat.add_members`](../bound-methods/Chat/add_members.md)
+- [`Chat.archive`](../bound-methods/Chat/archive.md)
+- [`Chat.ask`](../bound-methods/Chat/ask.md)
+- [`Chat.ban_member`](../bound-methods/Chat/ban_member.md)
+- [`Chat.export_invite_link`](../bound-methods/Chat/export_invite_link.md)
+- [`Chat.full_name`](../bound-methods/Chat/full_name.md)
+- [`Chat.get_member`](../bound-methods/Chat/get_member.md)
+- [`Chat.get_members`](../bound-methods/Chat/get_members.md)
+- [`Chat.join`](../bound-methods/Chat/join.md)
+- [`Chat.leave`](../bound-methods/Chat/leave.md)
+- [`Chat.listen`](../bound-methods/Chat/listen.md)
+- [`Chat.mark_unread`](../bound-methods/Chat/mark_unread.md)
+- [`Chat.promote_member`](../bound-methods/Chat/promote_member.md)
+- [`Chat.restrict_member`](../bound-methods/Chat/restrict_member.md)
+- [`Chat.set_description`](../bound-methods/Chat/set_description.md)
+- [`Chat.set_photo`](../bound-methods/Chat/set_photo.md)
+- [`Chat.set_protected_content`](../bound-methods/Chat/set_protected_content.md)
+- [`Chat.set_title`](../bound-methods/Chat/set_title.md)
+- [`Chat.stop_listening`](../bound-methods/Chat/stop_listening.md)
+- [`Chat.unarchive`](../bound-methods/Chat/unarchive.md)
+- [`Chat.unban_member`](../bound-methods/Chat/unban_member.md)
+- [`Chat.unpin_all_messages`](../bound-methods/Chat/unpin_all_messages.md)
+
+## ChatEventFilter
+
+- [`ChatEventFilter.write`](../bound-methods/ChatEventFilter/write.md)
+
+## ChatJoinRequest
+
+- [`ChatJoinRequest.approve`](../bound-methods/ChatJoinRequest/approve.md)
+- [`ChatJoinRequest.decline`](../bound-methods/ChatJoinRequest/decline.md)
+
+## D
+
 - [`Dialog`](../types/user_and_chats/Dialog.md)
 - [`Dice`](../types/messages_and_media/Dice.md)
 - [`Document`](../types/messages_and_media/Document.md)
 - [`DraftMessage`](../types/messages_and_media/DraftMessage.md)
+
+## E
+
 - [`EmojiStatus`](../types/user_and_chats/EmojiStatus.md)
-- [`EmojiStatus.write`](../bound-methods/EmojiStatus/write.md)
 - [`EphemeralMessage`](../types/messages_and_media/EphemeralMessage.md)
-- [`EphemeralMessage.delete`](../bound-methods/EphemeralMessage/delete.md)
-- [`EphemeralMessage.edit`](../bound-methods/EphemeralMessage/edit.md)
-- [`EphemeralMessage.reply`](../bound-methods/EphemeralMessage/reply.md)
 - [`ExportedFolderLink`](../types/user_and_chats/ExportedFolderLink.md)
 - [`ExportedStoryLink`](../types/messages_and_media/ExportedStoryLink.md)
 - [`ExtendedMediaPreview`](../types/payments/ExtendedMediaPreview.md)
 - [`ExternalReplyInfo`](../types/messages_and_media/ExternalReplyInfo.md)
+
+## EmojiStatus
+
+- [`EmojiStatus.write`](../bound-methods/EmojiStatus/write.md)
+
+## EphemeralMessage
+
+- [`EphemeralMessage.delete`](../bound-methods/EphemeralMessage/delete.md)
+- [`EphemeralMessage.edit`](../bound-methods/EphemeralMessage/edit.md)
+- [`EphemeralMessage.reply`](../bound-methods/EphemeralMessage/reply.md)
+
+## F
+
 - [`FirebasePnvIntent`](../types/authorization/FirebasePnvIntent.md)
 - [`FixedText`](../types/messages_and_media/FixedText.md)
 - [`Folder`](../types/user_and_chats/Folder.md)
+- [`ForceReply`](../types/bots_and_keyboards/ForceReply.md)
+- [`FormattedText`](../types/messages_and_media/FormattedText.md)
+- [`ForumTopic`](../types/user_and_chats/ForumTopic.md)
+- [`ForumTopicClosed`](../types/user_and_chats/ForumTopicClosed.md)
+- [`ForumTopicCreated`](../types/user_and_chats/ForumTopicCreated.md)
+- [`ForumTopicDeleted`](../types/user_and_chats/ForumTopicDeleted.md)
+- [`ForumTopicEdited`](../types/user_and_chats/ForumTopicEdited.md)
+- [`ForumTopicReopened`](../types/user_and_chats/ForumTopicReopened.md)
+
+## Folder
+
 - [`Folder.delete`](../bound-methods/Folder/delete.md)
 - [`Folder.exclude_chat`](../bound-methods/Folder/exclude_chat.md)
 - [`Folder.export_link`](../bound-methods/Folder/export_link.md)
@@ -146,28 +386,19 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`Folder.remove_chat`](../bound-methods/Folder/remove_chat.md)
 - [`Folder.update`](../bound-methods/Folder/update.md)
 - [`Folder.update_color`](../bound-methods/Folder/update_color.md)
-- [`ForceReply`](../types/bots_and_keyboards/ForceReply.md)
+
+## ForceReply
+
 - [`ForceReply.read`](../bound-methods/ForceReply/read.md)
 - [`ForceReply.write`](../bound-methods/ForceReply/write.md)
-- [`FormattedText`](../types/messages_and_media/FormattedText.md)
-- [`ForumTopic`](../types/user_and_chats/ForumTopic.md)
-- [`ForumTopicClosed`](../types/user_and_chats/ForumTopicClosed.md)
-- [`ForumTopicCreated`](../types/user_and_chats/ForumTopicCreated.md)
-- [`ForumTopicDeleted`](../types/user_and_chats/ForumTopicDeleted.md)
-- [`ForumTopicEdited`](../types/user_and_chats/ForumTopicEdited.md)
-- [`ForumTopicReopened`](../types/user_and_chats/ForumTopicReopened.md)
+
+## G
+
 - [`Game`](../types/messages_and_media/Game.md)
 - [`GameHighScore`](../types/bots_and_keyboards/GameHighScore.md)
 - [`GeneralTopicHidden`](../types/user_and_chats/GeneralTopicHidden.md)
 - [`GeneralTopicUnhidden`](../types/user_and_chats/GeneralTopicUnhidden.md)
 - [`Gift`](../types/payments/Gift.md)
-- [`Gift.convert`](../bound-methods/Gift/convert.md)
-- [`Gift.hide`](../bound-methods/Gift/hide.md)
-- [`Gift.link`](../bound-methods/Gift/link.md)
-- [`Gift.show`](../bound-methods/Gift/show.md)
-- [`Gift.transfer`](../bound-methods/Gift/transfer.md)
-- [`Gift.upgrade`](../bound-methods/Gift/upgrade.md)
-- [`Gift.wear`](../bound-methods/Gift/wear.md)
 - [`GiftAttribute`](../types/payments/GiftAttribute.md)
 - [`GiftCode`](../types/payments/GiftCode.md)
 - [`GiftedPremium`](../types/payments/GiftedPremium.md)
@@ -176,185 +407,448 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`GiveawayResult`](../types/messages_and_media/GiveawayResult.md)
 - [`GroupCallMember`](../types/user_and_chats/GroupCallMember.md)
 - [`GuestQuery`](../types/bots_and_keyboards/GuestQuery.md)
+
+## Gift
+
+- [`Gift.convert`](../bound-methods/Gift/convert.md)
+- [`Gift.hide`](../bound-methods/Gift/hide.md)
+- [`Gift.link`](../bound-methods/Gift/link.md)
+- [`Gift.show`](../bound-methods/Gift/show.md)
+- [`Gift.transfer`](../bound-methods/Gift/transfer.md)
+- [`Gift.upgrade`](../bound-methods/Gift/upgrade.md)
+- [`Gift.wear`](../bound-methods/Gift/wear.md)
+
+## GuestQuery
+
 - [`GuestQuery.answer`](../bound-methods/GuestQuery/answer.md)
+
+## I
+
 - [`Identifier`](../types/pyromod/Identifier.md)
-- [`Identifier.count_populated`](../bound-methods/Identifier/count_populated.md)
-- [`Identifier.matches`](../bound-methods/Identifier/matches.md)
 - [`InlineButton`](../types/rich_messages/InlineButton.md)
-- [`InlineButton.write`](../bound-methods/InlineButton/write.md)
 - [`InlineKeyboardButton`](../types/bots_and_keyboards/InlineKeyboardButton.md)
-- [`InlineKeyboardButton.read`](../bound-methods/InlineKeyboardButton/read.md)
-- [`InlineKeyboardButton.write`](../bound-methods/InlineKeyboardButton/write.md)
 - [`InlineKeyboardButtonBuy`](../types/bots_and_keyboards/InlineKeyboardButtonBuy.md)
-- [`InlineKeyboardButtonBuy.read`](../bound-methods/InlineKeyboardButtonBuy/read.md)
-- [`InlineKeyboardButtonBuy.write`](../bound-methods/InlineKeyboardButtonBuy/write.md)
 - [`InlineKeyboardMarkup`](../types/bots_and_keyboards/InlineKeyboardMarkup.md)
-- [`InlineKeyboardMarkup.read`](../bound-methods/InlineKeyboardMarkup/read.md)
-- [`InlineKeyboardMarkup.write`](../bound-methods/InlineKeyboardMarkup/write.md)
 - [`InlineQuery`](../types/inline_mode/InlineQuery.md)
-- [`InlineQuery.answer`](../bound-methods/InlineQuery/answer.md)
 - [`InlineQueryResult`](../types/inline_mode/InlineQueryResult.md)
-- [`InlineQueryResult.write`](../bound-methods/InlineQueryResult/write.md)
 - [`InlineQueryResultAnimation`](../types/inline_mode/InlineQueryResultAnimation.md)
-- [`InlineQueryResultAnimation.write`](../bound-methods/InlineQueryResultAnimation/write.md)
 - [`InlineQueryResultArticle`](../types/inline_mode/InlineQueryResultArticle.md)
-- [`InlineQueryResultArticle.write`](../bound-methods/InlineQueryResultArticle/write.md)
 - [`InlineQueryResultAudio`](../types/inline_mode/InlineQueryResultAudio.md)
-- [`InlineQueryResultAudio.write`](../bound-methods/InlineQueryResultAudio/write.md)
 - [`InlineQueryResultCachedAnimation`](../types/inline_mode/InlineQueryResultCachedAnimation.md)
-- [`InlineQueryResultCachedAnimation.write`](../bound-methods/InlineQueryResultCachedAnimation/write.md)
 - [`InlineQueryResultCachedAudio`](../types/inline_mode/InlineQueryResultCachedAudio.md)
-- [`InlineQueryResultCachedAudio.write`](../bound-methods/InlineQueryResultCachedAudio/write.md)
 - [`InlineQueryResultCachedDocument`](../types/inline_mode/InlineQueryResultCachedDocument.md)
-- [`InlineQueryResultCachedDocument.write`](../bound-methods/InlineQueryResultCachedDocument/write.md)
 - [`InlineQueryResultCachedPhoto`](../types/inline_mode/InlineQueryResultCachedPhoto.md)
-- [`InlineQueryResultCachedPhoto.write`](../bound-methods/InlineQueryResultCachedPhoto/write.md)
 - [`InlineQueryResultCachedSticker`](../types/inline_mode/InlineQueryResultCachedSticker.md)
-- [`InlineQueryResultCachedSticker.write`](../bound-methods/InlineQueryResultCachedSticker/write.md)
 - [`InlineQueryResultCachedVideo`](../types/inline_mode/InlineQueryResultCachedVideo.md)
-- [`InlineQueryResultCachedVideo.write`](../bound-methods/InlineQueryResultCachedVideo/write.md)
 - [`InlineQueryResultCachedVoice`](../types/inline_mode/InlineQueryResultCachedVoice.md)
-- [`InlineQueryResultCachedVoice.write`](../bound-methods/InlineQueryResultCachedVoice/write.md)
 - [`InlineQueryResultContact`](../types/inline_mode/InlineQueryResultContact.md)
-- [`InlineQueryResultContact.write`](../bound-methods/InlineQueryResultContact/write.md)
 - [`InlineQueryResultDocument`](../types/inline_mode/InlineQueryResultDocument.md)
-- [`InlineQueryResultDocument.write`](../bound-methods/InlineQueryResultDocument/write.md)
 - [`InlineQueryResultLocation`](../types/inline_mode/InlineQueryResultLocation.md)
-- [`InlineQueryResultLocation.write`](../bound-methods/InlineQueryResultLocation/write.md)
 - [`InlineQueryResultPhoto`](../types/inline_mode/InlineQueryResultPhoto.md)
-- [`InlineQueryResultPhoto.write`](../bound-methods/InlineQueryResultPhoto/write.md)
 - [`InlineQueryResultVenue`](../types/inline_mode/InlineQueryResultVenue.md)
-- [`InlineQueryResultVenue.write`](../bound-methods/InlineQueryResultVenue/write.md)
 - [`InlineQueryResultVideo`](../types/inline_mode/InlineQueryResultVideo.md)
-- [`InlineQueryResultVideo.write`](../bound-methods/InlineQueryResultVideo/write.md)
 - [`InlineQueryResultVoice`](../types/inline_mode/InlineQueryResultVoice.md)
-- [`InlineQueryResultVoice.write`](../bound-methods/InlineQueryResultVoice/write.md)
 - [`InputContactMessageContent`](../types/input_message_content/InputContactMessageContent.md)
-- [`InputContactMessageContent.write`](../bound-methods/InputContactMessageContent/write.md)
 - [`InputInvoiceMessageContent`](../types/input_message_content/InputInvoiceMessageContent.md)
-- [`InputInvoiceMessageContent.write`](../bound-methods/InputInvoiceMessageContent/write.md)
 - [`InputLocationMessageContent`](../types/input_message_content/InputLocationMessageContent.md)
-- [`InputLocationMessageContent.write`](../bound-methods/InputLocationMessageContent/write.md)
 - [`InputMedia`](../types/input_media/InputMedia.md)
 - [`InputMediaAnimation`](../types/input_media/InputMediaAnimation.md)
 - [`InputMediaArea`](../types/input_media/InputMediaArea.md)
 - [`InputMediaAreaChannelPost`](../types/input_media/InputMediaAreaChannelPost.md)
-- [`InputMediaAreaChannelPost.write`](../bound-methods/InputMediaAreaChannelPost/write.md)
 - [`InputMediaAudio`](../types/input_media/InputMediaAudio.md)
 - [`InputMediaDocument`](../types/input_media/InputMediaDocument.md)
 - [`InputMediaPhoto`](../types/input_media/InputMediaPhoto.md)
 - [`InputMediaVideo`](../types/input_media/InputMediaVideo.md)
 - [`InputMessageContent`](../types/input_message_content/InputMessageContent.md)
-- [`InputMessageContent.write`](../bound-methods/InputMessageContent/write.md)
 - [`InputPageBlock`](../types/rich_messages/InputPageBlock.md)
-- [`InputPageBlock.write`](../bound-methods/InputPageBlock/write.md)
 - [`InputPageBlockAnchor`](../types/rich_messages/InputPageBlockAnchor.md)
-- [`InputPageBlockAnchor.write`](../bound-methods/InputPageBlockAnchor/write.md)
 - [`InputPageBlockAnimation`](../types/rich_messages/InputPageBlockAnimation.md)
-- [`InputPageBlockAnimation.write`](../bound-methods/InputPageBlockAnimation/write.md)
 - [`InputPageBlockAudio`](../types/rich_messages/InputPageBlockAudio.md)
-- [`InputPageBlockAudio.write`](../bound-methods/InputPageBlockAudio/write.md)
 - [`InputPageBlockBlockQuote`](../types/rich_messages/InputPageBlockBlockQuote.md)
-- [`InputPageBlockBlockQuote.write`](../bound-methods/InputPageBlockBlockQuote/write.md)
 - [`InputPageBlockButtonRow`](../types/rich_messages/InputPageBlockButtonRow.md)
-- [`InputPageBlockButtonRow.write`](../bound-methods/InputPageBlockButtonRow/write.md)
 - [`InputPageBlockCollage`](../types/rich_messages/InputPageBlockCollage.md)
-- [`InputPageBlockCollage.write`](../bound-methods/InputPageBlockCollage/write.md)
 - [`InputPageBlockDetails`](../types/rich_messages/InputPageBlockDetails.md)
-- [`InputPageBlockDetails.write`](../bound-methods/InputPageBlockDetails/write.md)
 - [`InputPageBlockDivider`](../types/rich_messages/InputPageBlockDivider.md)
-- [`InputPageBlockDivider.write`](../bound-methods/InputPageBlockDivider/write.md)
 - [`InputPageBlockDocument`](../types/rich_messages/InputPageBlockDocument.md)
-- [`InputPageBlockDocument.write`](../bound-methods/InputPageBlockDocument/write.md)
 - [`InputPageBlockExpandableBlockQuote`](../types/rich_messages/InputPageBlockExpandableBlockQuote.md)
-- [`InputPageBlockExpandableBlockQuote.write`](../bound-methods/InputPageBlockExpandableBlockQuote/write.md)
 - [`InputPageBlockFooter`](../types/rich_messages/InputPageBlockFooter.md)
-- [`InputPageBlockFooter.write`](../bound-methods/InputPageBlockFooter/write.md)
 - [`InputPageBlockList`](../types/rich_messages/InputPageBlockList.md)
-- [`InputPageBlockList.write`](../bound-methods/InputPageBlockList/write.md)
 - [`InputPageBlockListItem`](../types/rich_messages/InputPageBlockListItem.md)
-- [`InputPageBlockListItem.write`](../bound-methods/InputPageBlockListItem/write.md)
 - [`InputPageBlockMap`](../types/rich_messages/InputPageBlockMap.md)
-- [`InputPageBlockMap.write`](../bound-methods/InputPageBlockMap/write.md)
 - [`InputPageBlockMathematicalExpression`](../types/rich_messages/InputPageBlockMathematicalExpression.md)
-- [`InputPageBlockMathematicalExpression.write`](../bound-methods/InputPageBlockMathematicalExpression/write.md)
 - [`InputPageBlockParagraph`](../types/rich_messages/InputPageBlockParagraph.md)
-- [`InputPageBlockParagraph.write`](../bound-methods/InputPageBlockParagraph/write.md)
 - [`InputPageBlockPhoto`](../types/rich_messages/InputPageBlockPhoto.md)
-- [`InputPageBlockPhoto.write`](../bound-methods/InputPageBlockPhoto/write.md)
 - [`InputPageBlockPreformatted`](../types/rich_messages/InputPageBlockPreformatted.md)
-- [`InputPageBlockPreformatted.write`](../bound-methods/InputPageBlockPreformatted/write.md)
 - [`InputPageBlockPullQuote`](../types/rich_messages/InputPageBlockPullQuote.md)
-- [`InputPageBlockPullQuote.write`](../bound-methods/InputPageBlockPullQuote/write.md)
 - [`InputPageBlockSectionHeading`](../types/rich_messages/InputPageBlockSectionHeading.md)
-- [`InputPageBlockSectionHeading.write`](../bound-methods/InputPageBlockSectionHeading/write.md)
 - [`InputPageBlockSlideshow`](../types/rich_messages/InputPageBlockSlideshow.md)
-- [`InputPageBlockSlideshow.write`](../bound-methods/InputPageBlockSlideshow/write.md)
 - [`InputPageBlockTable`](../types/rich_messages/InputPageBlockTable.md)
-- [`InputPageBlockTable.write`](../bound-methods/InputPageBlockTable/write.md)
 - [`InputPageBlockThinking`](../types/rich_messages/InputPageBlockThinking.md)
-- [`InputPageBlockThinking.write`](../bound-methods/InputPageBlockThinking/write.md)
 - [`InputPageBlockVideo`](../types/rich_messages/InputPageBlockVideo.md)
-- [`InputPageBlockVideo.write`](../bound-methods/InputPageBlockVideo/write.md)
 - [`InputPageBlockVoiceNote`](../types/rich_messages/InputPageBlockVoiceNote.md)
-- [`InputPageBlockVoiceNote.write`](../bound-methods/InputPageBlockVoiceNote/write.md)
 - [`InputPhoneContact`](../types/input_media/InputPhoneContact.md)
 - [`InputReplyToMessage`](../types/input_message_content/InputReplyToMessage.md)
-- [`InputReplyToMessage.write`](../bound-methods/InputReplyToMessage/write.md)
 - [`InputReplyToMonoforum`](../types/input_message_content/InputReplyToMonoforum.md)
-- [`InputReplyToMonoforum.write`](../bound-methods/InputReplyToMonoforum/write.md)
 - [`InputReplyToStory`](../types/input_message_content/InputReplyToStory.md)
-- [`InputReplyToStory.write`](../bound-methods/InputReplyToStory/write.md)
 - [`InputRichMessage`](../types/rich_messages/InputRichMessage.md)
-- [`InputRichMessage.write`](../bound-methods/InputRichMessage/write.md)
 - [`InputRichMessageContent`](../types/input_message_content/InputRichMessageContent.md)
-- [`InputRichMessageContent.write`](../bound-methods/InputRichMessageContent/write.md)
 - [`InputRichMessageMedia`](../types/rich_messages/InputRichMessageMedia.md)
-- [`InputRichMessageMedia.write`](../bound-methods/InputRichMessageMedia/write.md)
 - [`InputStarsTransaction`](../types/payments/InputStarsTransaction.md)
-- [`InputStarsTransaction.write`](../bound-methods/InputStarsTransaction/write.md)
 - [`InputTextMessageContent`](../types/input_message_content/InputTextMessageContent.md)
-- [`InputTextMessageContent.write`](../bound-methods/InputTextMessageContent/write.md)
 - [`InputTodoTask`](../types/input_message_content/InputTodoTask.md)
 - [`InputVenueMessageContent`](../types/input_message_content/InputVenueMessageContent.md)
-- [`InputVenueMessageContent.write`](../bound-methods/InputVenueMessageContent/write.md)
 - [`InviteLinkImporter`](../types/user_and_chats/InviteLinkImporter.md)
 - [`Invoice`](../types/payments/Invoice.md)
+
+## Identifier
+
+- [`Identifier.count_populated`](../bound-methods/Identifier/count_populated.md)
+- [`Identifier.matches`](../bound-methods/Identifier/matches.md)
+
+## InlineButton
+
+- [`InlineButton.write`](../bound-methods/InlineButton/write.md)
+
+## InlineKeyboardButton
+
+- [`InlineKeyboardButton.read`](../bound-methods/InlineKeyboardButton/read.md)
+- [`InlineKeyboardButton.write`](../bound-methods/InlineKeyboardButton/write.md)
+
+## InlineKeyboardButtonBuy
+
+- [`InlineKeyboardButtonBuy.read`](../bound-methods/InlineKeyboardButtonBuy/read.md)
+- [`InlineKeyboardButtonBuy.write`](../bound-methods/InlineKeyboardButtonBuy/write.md)
+
+## InlineKeyboardMarkup
+
+- [`InlineKeyboardMarkup.read`](../bound-methods/InlineKeyboardMarkup/read.md)
+- [`InlineKeyboardMarkup.write`](../bound-methods/InlineKeyboardMarkup/write.md)
+
+## InlineQuery
+
+- [`InlineQuery.answer`](../bound-methods/InlineQuery/answer.md)
+
+## InlineQueryResult
+
+- [`InlineQueryResult.write`](../bound-methods/InlineQueryResult/write.md)
+
+## InlineQueryResultAnimation
+
+- [`InlineQueryResultAnimation.write`](../bound-methods/InlineQueryResultAnimation/write.md)
+
+## InlineQueryResultArticle
+
+- [`InlineQueryResultArticle.write`](../bound-methods/InlineQueryResultArticle/write.md)
+
+## InlineQueryResultAudio
+
+- [`InlineQueryResultAudio.write`](../bound-methods/InlineQueryResultAudio/write.md)
+
+## InlineQueryResultCachedAnimation
+
+- [`InlineQueryResultCachedAnimation.write`](../bound-methods/InlineQueryResultCachedAnimation/write.md)
+
+## InlineQueryResultCachedAudio
+
+- [`InlineQueryResultCachedAudio.write`](../bound-methods/InlineQueryResultCachedAudio/write.md)
+
+## InlineQueryResultCachedDocument
+
+- [`InlineQueryResultCachedDocument.write`](../bound-methods/InlineQueryResultCachedDocument/write.md)
+
+## InlineQueryResultCachedPhoto
+
+- [`InlineQueryResultCachedPhoto.write`](../bound-methods/InlineQueryResultCachedPhoto/write.md)
+
+## InlineQueryResultCachedSticker
+
+- [`InlineQueryResultCachedSticker.write`](../bound-methods/InlineQueryResultCachedSticker/write.md)
+
+## InlineQueryResultCachedVideo
+
+- [`InlineQueryResultCachedVideo.write`](../bound-methods/InlineQueryResultCachedVideo/write.md)
+
+## InlineQueryResultCachedVoice
+
+- [`InlineQueryResultCachedVoice.write`](../bound-methods/InlineQueryResultCachedVoice/write.md)
+
+## InlineQueryResultContact
+
+- [`InlineQueryResultContact.write`](../bound-methods/InlineQueryResultContact/write.md)
+
+## InlineQueryResultDocument
+
+- [`InlineQueryResultDocument.write`](../bound-methods/InlineQueryResultDocument/write.md)
+
+## InlineQueryResultLocation
+
+- [`InlineQueryResultLocation.write`](../bound-methods/InlineQueryResultLocation/write.md)
+
+## InlineQueryResultPhoto
+
+- [`InlineQueryResultPhoto.write`](../bound-methods/InlineQueryResultPhoto/write.md)
+
+## InlineQueryResultVenue
+
+- [`InlineQueryResultVenue.write`](../bound-methods/InlineQueryResultVenue/write.md)
+
+## InlineQueryResultVideo
+
+- [`InlineQueryResultVideo.write`](../bound-methods/InlineQueryResultVideo/write.md)
+
+## InlineQueryResultVoice
+
+- [`InlineQueryResultVoice.write`](../bound-methods/InlineQueryResultVoice/write.md)
+
+## InputContactMessageContent
+
+- [`InputContactMessageContent.write`](../bound-methods/InputContactMessageContent/write.md)
+
+## InputInvoiceMessageContent
+
+- [`InputInvoiceMessageContent.write`](../bound-methods/InputInvoiceMessageContent/write.md)
+
+## InputLocationMessageContent
+
+- [`InputLocationMessageContent.write`](../bound-methods/InputLocationMessageContent/write.md)
+
+## InputMediaAreaChannelPost
+
+- [`InputMediaAreaChannelPost.write`](../bound-methods/InputMediaAreaChannelPost/write.md)
+
+## InputMessageContent
+
+- [`InputMessageContent.write`](../bound-methods/InputMessageContent/write.md)
+
+## InputPageBlock
+
+- [`InputPageBlock.write`](../bound-methods/InputPageBlock/write.md)
+
+## InputPageBlockAnchor
+
+- [`InputPageBlockAnchor.write`](../bound-methods/InputPageBlockAnchor/write.md)
+
+## InputPageBlockAnimation
+
+- [`InputPageBlockAnimation.write`](../bound-methods/InputPageBlockAnimation/write.md)
+
+## InputPageBlockAudio
+
+- [`InputPageBlockAudio.write`](../bound-methods/InputPageBlockAudio/write.md)
+
+## InputPageBlockBlockQuote
+
+- [`InputPageBlockBlockQuote.write`](../bound-methods/InputPageBlockBlockQuote/write.md)
+
+## InputPageBlockButtonRow
+
+- [`InputPageBlockButtonRow.write`](../bound-methods/InputPageBlockButtonRow/write.md)
+
+## InputPageBlockCollage
+
+- [`InputPageBlockCollage.write`](../bound-methods/InputPageBlockCollage/write.md)
+
+## InputPageBlockDetails
+
+- [`InputPageBlockDetails.write`](../bound-methods/InputPageBlockDetails/write.md)
+
+## InputPageBlockDivider
+
+- [`InputPageBlockDivider.write`](../bound-methods/InputPageBlockDivider/write.md)
+
+## InputPageBlockDocument
+
+- [`InputPageBlockDocument.write`](../bound-methods/InputPageBlockDocument/write.md)
+
+## InputPageBlockExpandableBlockQuote
+
+- [`InputPageBlockExpandableBlockQuote.write`](../bound-methods/InputPageBlockExpandableBlockQuote/write.md)
+
+## InputPageBlockFooter
+
+- [`InputPageBlockFooter.write`](../bound-methods/InputPageBlockFooter/write.md)
+
+## InputPageBlockList
+
+- [`InputPageBlockList.write`](../bound-methods/InputPageBlockList/write.md)
+
+## InputPageBlockListItem
+
+- [`InputPageBlockListItem.write`](../bound-methods/InputPageBlockListItem/write.md)
+
+## InputPageBlockMap
+
+- [`InputPageBlockMap.write`](../bound-methods/InputPageBlockMap/write.md)
+
+## InputPageBlockMathematicalExpression
+
+- [`InputPageBlockMathematicalExpression.write`](../bound-methods/InputPageBlockMathematicalExpression/write.md)
+
+## InputPageBlockParagraph
+
+- [`InputPageBlockParagraph.write`](../bound-methods/InputPageBlockParagraph/write.md)
+
+## InputPageBlockPhoto
+
+- [`InputPageBlockPhoto.write`](../bound-methods/InputPageBlockPhoto/write.md)
+
+## InputPageBlockPreformatted
+
+- [`InputPageBlockPreformatted.write`](../bound-methods/InputPageBlockPreformatted/write.md)
+
+## InputPageBlockPullQuote
+
+- [`InputPageBlockPullQuote.write`](../bound-methods/InputPageBlockPullQuote/write.md)
+
+## InputPageBlockSectionHeading
+
+- [`InputPageBlockSectionHeading.write`](../bound-methods/InputPageBlockSectionHeading/write.md)
+
+## InputPageBlockSlideshow
+
+- [`InputPageBlockSlideshow.write`](../bound-methods/InputPageBlockSlideshow/write.md)
+
+## InputPageBlockTable
+
+- [`InputPageBlockTable.write`](../bound-methods/InputPageBlockTable/write.md)
+
+## InputPageBlockThinking
+
+- [`InputPageBlockThinking.write`](../bound-methods/InputPageBlockThinking/write.md)
+
+## InputPageBlockVideo
+
+- [`InputPageBlockVideo.write`](../bound-methods/InputPageBlockVideo/write.md)
+
+## InputPageBlockVoiceNote
+
+- [`InputPageBlockVoiceNote.write`](../bound-methods/InputPageBlockVoiceNote/write.md)
+
+## InputReplyToMessage
+
+- [`InputReplyToMessage.write`](../bound-methods/InputReplyToMessage/write.md)
+
+## InputReplyToMonoforum
+
+- [`InputReplyToMonoforum.write`](../bound-methods/InputReplyToMonoforum/write.md)
+
+## InputReplyToStory
+
+- [`InputReplyToStory.write`](../bound-methods/InputReplyToStory/write.md)
+
+## InputRichMessage
+
+- [`InputRichMessage.write`](../bound-methods/InputRichMessage/write.md)
+
+## InputRichMessageContent
+
+- [`InputRichMessageContent.write`](../bound-methods/InputRichMessageContent/write.md)
+
+## InputRichMessageMedia
+
+- [`InputRichMessageMedia.write`](../bound-methods/InputRichMessageMedia/write.md)
+
+## InputStarsTransaction
+
+- [`InputStarsTransaction.write`](../bound-methods/InputStarsTransaction/write.md)
+
+## InputTextMessageContent
+
+- [`InputTextMessageContent.write`](../bound-methods/InputTextMessageContent/write.md)
+
+## InputVenueMessageContent
+
+- [`InputVenueMessageContent.write`](../bound-methods/InputVenueMessageContent/write.md)
+
+## K
+
 - [`KeyboardButton`](../types/bots_and_keyboards/KeyboardButton.md)
+- [`KeyboardButtonPollType`](../types/bots_and_keyboards/KeyboardButtonPollType.md)
+
+## KeyboardButton
+
 - [`KeyboardButton.read`](../bound-methods/KeyboardButton/read.md)
 - [`KeyboardButton.write`](../bound-methods/KeyboardButton/write.md)
-- [`KeyboardButtonPollType`](../types/bots_and_keyboards/KeyboardButtonPollType.md)
+
+## L
+
 - [`LabeledPrice`](../types/payments/LabeledPrice.md)
-- [`LabeledPrice.write`](../bound-methods/LabeledPrice/write.md)
 - [`Link`](../types/user_and_chats/Link.md)
-- [`Link.format`](../bound-methods/Link/format.md)
 - [`List`](../types/List.md)
 - [`Listener`](../types/pyromod/Listener.md)
 - [`Location`](../types/messages_and_media/Location.md)
 - [`LoginToken`](../types/authorization/LoginToken.md)
 - [`LoginUrl`](../types/bots_and_keyboards/LoginUrl.md)
-- [`LoginUrl.read`](../bound-methods/LoginUrl/read.md)
-- [`LoginUrl.write`](../bound-methods/LoginUrl/write.md)
 - [`LoginUrlInfo`](../types/bots_and_keyboards/LoginUrlInfo.md)
 - [`LoginUrlInfoOpen`](../types/bots_and_keyboards/LoginUrlInfoOpen.md)
 - [`LoginUrlInfoRequestConfirmation`](../types/bots_and_keyboards/LoginUrlInfoRequestConfirmation.md)
+
+## LabeledPrice
+
+- [`LabeledPrice.write`](../bound-methods/LabeledPrice/write.md)
+
+## Link
+
+- [`Link.format`](../bound-methods/Link/format.md)
+
+## LoginUrl
+
+- [`LoginUrl.read`](../bound-methods/LoginUrl/read.md)
+- [`LoginUrl.write`](../bound-methods/LoginUrl/write.md)
+
+## M
+
 - [`ManagedBotCreated`](../types/bots_and_keyboards/ManagedBotCreated.md)
 - [`ManagedBotUpdated`](../types/bots_and_keyboards/ManagedBotUpdated.md)
 - [`MaskPosition`](../types/messages_and_media/MaskPosition.md)
-- [`MaskPosition.write`](../bound-methods/MaskPosition/write.md)
 - [`MediaArea`](../types/messages_and_media/MediaArea.md)
 - [`MediaAreaChannelPost`](../types/messages_and_media/MediaAreaChannelPost.md)
 - [`MediaAreaCoordinates`](../types/messages_and_media/MediaAreaCoordinates.md)
-- [`MediaAreaCoordinates.write`](../bound-methods/MediaAreaCoordinates/write.md)
 - [`MenuButton`](../types/bots_and_keyboards/MenuButton.md)
-- [`MenuButton.write`](../bound-methods/MenuButton/write.md)
 - [`MenuButtonCommands`](../types/bots_and_keyboards/MenuButtonCommands.md)
-- [`MenuButtonCommands.write`](../bound-methods/MenuButtonCommands/write.md)
 - [`MenuButtonDefault`](../types/bots_and_keyboards/MenuButtonDefault.md)
-- [`MenuButtonDefault.write`](../bound-methods/MenuButtonDefault/write.md)
 - [`MenuButtonWebApp`](../types/bots_and_keyboards/MenuButtonWebApp.md)
-- [`MenuButtonWebApp.write`](../bound-methods/MenuButtonWebApp/write.md)
 - [`Message`](../types/messages_and_media/Message.md)
+- [`MessageDraftStopped`](../types/messages_and_media/MessageDraftStopped.md)
+- [`MessageEntity`](../types/messages_and_media/MessageEntity.md)
+- [`MessageOrigin`](../types/messages_and_media/MessageOrigin.md)
+- [`MessageOriginChannel`](../types/messages_and_media/MessageOriginChannel.md)
+- [`MessageOriginChat`](../types/messages_and_media/MessageOriginChat.md)
+- [`MessageOriginHiddenUser`](../types/messages_and_media/MessageOriginHiddenUser.md)
+- [`MessageOriginImport`](../types/messages_and_media/MessageOriginImport.md)
+- [`MessageOriginUser`](../types/messages_and_media/MessageOriginUser.md)
+- [`MessageReactionCountUpdated`](../types/messages_and_media/MessageReactionCountUpdated.md)
+- [`MessageReactionUpdated`](../types/messages_and_media/MessageReactionUpdated.md)
+- [`MessageReactions`](../types/messages_and_media/MessageReactions.md)
+- [`MessageReactor`](../types/messages_and_media/MessageReactor.md)
+- [`MessageStory`](../types/messages_and_media/MessageStory.md)
+
+## MaskPosition
+
+- [`MaskPosition.write`](../bound-methods/MaskPosition/write.md)
+
+## MediaAreaCoordinates
+
+- [`MediaAreaCoordinates.write`](../bound-methods/MediaAreaCoordinates/write.md)
+
+## MenuButton
+
+- [`MenuButton.write`](../bound-methods/MenuButton/write.md)
+
+## MenuButtonCommands
+
+- [`MenuButtonCommands.write`](../bound-methods/MenuButtonCommands/write.md)
+
+## MenuButtonDefault
+
+- [`MenuButtonDefault.write`](../bound-methods/MenuButtonDefault/write.md)
+
+## MenuButtonWebApp
+
+- [`MenuButtonWebApp.write`](../bound-methods/MenuButtonWebApp/write.md)
+
+## Message
+
 - [`Message.ask`](../bound-methods/Message/ask.md)
 - [`Message.click`](../bound-methods/Message/click.md)
 - [`Message.content`](../bound-methods/Message/content.md)
@@ -402,29 +896,28 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`Message.unpin`](../bound-methods/Message/unpin.md)
 - [`Message.vote`](../bound-methods/Message/vote.md)
 - [`Message.wait_for_click`](../bound-methods/Message/wait_for_click.md)
-- [`MessageDraftStopped`](../types/messages_and_media/MessageDraftStopped.md)
-- [`MessageEntity`](../types/messages_and_media/MessageEntity.md)
+
+## MessageEntity
+
 - [`MessageEntity.write`](../bound-methods/MessageEntity/write.md)
-- [`MessageOrigin`](../types/messages_and_media/MessageOrigin.md)
-- [`MessageOriginChannel`](../types/messages_and_media/MessageOriginChannel.md)
-- [`MessageOriginChat`](../types/messages_and_media/MessageOriginChat.md)
-- [`MessageOriginHiddenUser`](../types/messages_and_media/MessageOriginHiddenUser.md)
-- [`MessageOriginImport`](../types/messages_and_media/MessageOriginImport.md)
-- [`MessageOriginUser`](../types/messages_and_media/MessageOriginUser.md)
-- [`MessageReactionCountUpdated`](../types/messages_and_media/MessageReactionCountUpdated.md)
-- [`MessageReactionUpdated`](../types/messages_and_media/MessageReactionUpdated.md)
-- [`MessageReactions`](../types/messages_and_media/MessageReactions.md)
-- [`MessageReactor`](../types/messages_and_media/MessageReactor.md)
-- [`MessageStory`](../types/messages_and_media/MessageStory.md)
+
+## O
+
 - [`OauthLinkInfo`](../types/authorization/OauthLinkInfo.md)
 - [`Object`](../types/Object.md)
-- [`Object.default`](../bound-methods/Object/default.md)
 - [`OnRampPaymentAvailability`](../types/wallet/OnRampPaymentAvailability.md)
 - [`OnRampPaymentLimits`](../types/wallet/OnRampPaymentLimits.md)
 - [`OnRampPaymentMethod`](../types/wallet/OnRampPaymentMethod.md)
 - [`OnRampPaymentQuote`](../types/wallet/OnRampPaymentQuote.md)
 - [`OnRampPaymentSession`](../types/wallet/OnRampPaymentSession.md)
 - [`OnRampProvider`](../types/wallet/OnRampProvider.md)
+
+## Object
+
+- [`Object.default`](../bound-methods/Object/default.md)
+
+## P
+
 - [`PageBlock`](../types/rich_messages/PageBlock.md)
 - [`PageBlockAnchor`](../types/rich_messages/PageBlockAnchor.md)
 - [`PageBlockAnimation`](../types/rich_messages/PageBlockAnimation.md)
@@ -461,7 +954,6 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`PageBlockSubtitle`](../types/rich_messages/PageBlockSubtitle.md)
 - [`PageBlockTable`](../types/rich_messages/PageBlockTable.md)
 - [`PageBlockTableCell`](../types/rich_messages/PageBlockTableCell.md)
-- [`PageBlockTableCell.write`](../bound-methods/PageBlockTableCell/write.md)
 - [`PageBlockThinking`](../types/rich_messages/PageBlockThinking.md)
 - [`PageBlockTitle`](../types/rich_messages/PageBlockTitle.md)
 - [`PageBlockUnsupported`](../types/rich_messages/PageBlockUnsupported.md)
@@ -479,20 +971,29 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`Photo`](../types/messages_and_media/Photo.md)
 - [`Poll`](../types/messages_and_media/Poll.md)
 - [`PollOption`](../types/messages_and_media/PollOption.md)
-- [`PollOption.write`](../bound-methods/PollOption/write.md)
 - [`PollVoteStatistics`](../types/messages_and_media/PollVoteStatistics.md)
 - [`PreCheckoutQuery`](../types/business/PreCheckoutQuery.md)
-- [`PreCheckoutQuery.answer`](../bound-methods/PreCheckoutQuery/answer.md)
 - [`PreparedInlineMessage`](../types/bots_and_keyboards/PreparedInlineMessage.md)
 - [`PurchasedPaidMedia`](../types/payments/PurchasedPaidMedia.md)
+
+## PageBlockTableCell
+
+- [`PageBlockTableCell.write`](../bound-methods/PageBlockTableCell/write.md)
+
+## PollOption
+
+- [`PollOption.write`](../bound-methods/PollOption/write.md)
+
+## PreCheckoutQuery
+
+- [`PreCheckoutQuery.answer`](../bound-methods/PreCheckoutQuery/answer.md)
+
+## R
+
 - [`Reaction`](../types/messages_and_media/Reaction.md)
 - [`ReadParticipant`](../types/messages_and_media/ReadParticipant.md)
 - [`ReplyKeyboardMarkup`](../types/bots_and_keyboards/ReplyKeyboardMarkup.md)
-- [`ReplyKeyboardMarkup.read`](../bound-methods/ReplyKeyboardMarkup/read.md)
-- [`ReplyKeyboardMarkup.write`](../bound-methods/ReplyKeyboardMarkup/write.md)
 - [`ReplyKeyboardRemove`](../types/bots_and_keyboards/ReplyKeyboardRemove.md)
-- [`ReplyKeyboardRemove.read`](../bound-methods/ReplyKeyboardRemove/read.md)
-- [`ReplyKeyboardRemove.write`](../bound-methods/ReplyKeyboardRemove/write.md)
 - [`ReportOption`](../types/messages_and_media/ReportOption.md)
 - [`ReportResult`](../types/messages_and_media/ReportResult.md)
 - [`RequestPeerTypeChannel`](../types/bots_and_keyboards/RequestPeerTypeChannel.md)
@@ -502,12 +1003,69 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`RequestedChat`](../types/bots_and_keyboards/RequestedChat.md)
 - [`RequestedChats`](../types/bots_and_keyboards/RequestedChats.md)
 - [`RequestedUser`](../types/bots_and_keyboards/RequestedUser.md)
-- [`RequestedUser.full_name`](../bound-methods/RequestedUser/full_name.md)
 - [`Restriction`](../types/user_and_chats/Restriction.md)
 - [`RichMessage`](../types/rich_messages/RichMessage.md)
 - [`RichMessageCopy`](../types/rich_messages/RichMessageCopy.md)
-- [`RichMessageCopy.write`](../bound-methods/RichMessageCopy/write.md)
 - [`RichMessageCopyWriter`](../types/rich_messages/RichMessageCopyWriter.md)
+- [`RichMessageParseContext`](../types/rich_messages/RichMessageParseContext.md)
+- [`RichMessageSource`](../types/rich_messages/RichMessageSource.md)
+- [`RichMessageSourceBlocks`](../types/rich_messages/RichMessageSourceBlocks.md)
+- [`RichMessageSourceHtml`](../types/rich_messages/RichMessageSourceHtml.md)
+- [`RichMessageSourceMarkdown`](../types/rich_messages/RichMessageSourceMarkdown.md)
+- [`RichMessageWriter`](../types/rich_messages/RichMessageWriter.md)
+- [`RichText`](../types/rich_messages/RichText.md)
+- [`RichTextAnchor`](../types/rich_messages/RichTextAnchor.md)
+- [`RichTextAnchorLink`](../types/rich_messages/RichTextAnchorLink.md)
+- [`RichTextBankCardNumber`](../types/rich_messages/RichTextBankCardNumber.md)
+- [`RichTextBold`](../types/rich_messages/RichTextBold.md)
+- [`RichTextBotCommand`](../types/rich_messages/RichTextBotCommand.md)
+- [`RichTextButton`](../types/rich_messages/RichTextButton.md)
+- [`RichTextCashtag`](../types/rich_messages/RichTextCashtag.md)
+- [`RichTextCustomEmoji`](../types/rich_messages/RichTextCustomEmoji.md)
+- [`RichTextDateTime`](../types/rich_messages/RichTextDateTime.md)
+- [`RichTextDiff`](../types/rich_messages/RichTextDiff.md)
+- [`RichTextEmailAddress`](../types/rich_messages/RichTextEmailAddress.md)
+- [`RichTextFixed`](../types/rich_messages/RichTextFixed.md)
+- [`RichTextHashtag`](../types/rich_messages/RichTextHashtag.md)
+- [`RichTextIcon`](../types/rich_messages/RichTextIcon.md)
+- [`RichTextItalic`](../types/rich_messages/RichTextItalic.md)
+- [`RichTextMarked`](../types/rich_messages/RichTextMarked.md)
+- [`RichTextMathematicalExpression`](../types/rich_messages/RichTextMathematicalExpression.md)
+- [`RichTextMention`](../types/rich_messages/RichTextMention.md)
+- [`RichTextMentionName`](../types/rich_messages/RichTextMentionName.md)
+- [`RichTextPhoneNumber`](../types/rich_messages/RichTextPhoneNumber.md)
+- [`RichTextPlain`](../types/rich_messages/RichTextPlain.md)
+- [`RichTextReference`](../types/rich_messages/RichTextReference.md)
+- [`RichTextReferenceLink`](../types/rich_messages/RichTextReferenceLink.md)
+- [`RichTextSpoiler`](../types/rich_messages/RichTextSpoiler.md)
+- [`RichTextStrikethrough`](../types/rich_messages/RichTextStrikethrough.md)
+- [`RichTextSubscript`](../types/rich_messages/RichTextSubscript.md)
+- [`RichTextSuperscript`](../types/rich_messages/RichTextSuperscript.md)
+- [`RichTextTonAddress`](../types/rich_messages/RichTextTonAddress.md)
+- [`RichTextUnderline`](../types/rich_messages/RichTextUnderline.md)
+- [`RichTextUrl`](../types/rich_messages/RichTextUrl.md)
+- [`RichTexts`](../types/rich_messages/RichTexts.md)
+
+## ReplyKeyboardMarkup
+
+- [`ReplyKeyboardMarkup.read`](../bound-methods/ReplyKeyboardMarkup/read.md)
+- [`ReplyKeyboardMarkup.write`](../bound-methods/ReplyKeyboardMarkup/write.md)
+
+## ReplyKeyboardRemove
+
+- [`ReplyKeyboardRemove.read`](../bound-methods/ReplyKeyboardRemove/read.md)
+- [`ReplyKeyboardRemove.write`](../bound-methods/ReplyKeyboardRemove/write.md)
+
+## RequestedUser
+
+- [`RequestedUser.full_name`](../bound-methods/RequestedUser/full_name.md)
+
+## RichMessageCopy
+
+- [`RichMessageCopy.write`](../bound-methods/RichMessageCopy/write.md)
+
+## RichMessageCopyWriter
+
 - [`RichMessageCopyWriter.add_document`](../bound-methods/RichMessageCopyWriter/add_document.md)
 - [`RichMessageCopyWriter.add_photo`](../bound-methods/RichMessageCopyWriter/add_photo.md)
 - [`RichMessageCopyWriter.block`](../bound-methods/RichMessageCopyWriter/block.md)
@@ -518,80 +1076,108 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`RichMessageCopyWriter.list_item`](../bound-methods/RichMessageCopyWriter/list_item.md)
 - [`RichMessageCopyWriter.table_cell`](../bound-methods/RichMessageCopyWriter/table_cell.md)
 - [`RichMessageCopyWriter.text`](../bound-methods/RichMessageCopyWriter/text.md)
-- [`RichMessageParseContext`](../types/rich_messages/RichMessageParseContext.md)
-- [`RichMessageSource`](../types/rich_messages/RichMessageSource.md)
+
+## RichMessageSource
+
 - [`RichMessageSource.write`](../bound-methods/RichMessageSource/write.md)
-- [`RichMessageSourceBlocks`](../types/rich_messages/RichMessageSourceBlocks.md)
+
+## RichMessageSourceBlocks
+
 - [`RichMessageSourceBlocks.write`](../bound-methods/RichMessageSourceBlocks/write.md)
-- [`RichMessageSourceHtml`](../types/rich_messages/RichMessageSourceHtml.md)
+
+## RichMessageSourceHtml
+
 - [`RichMessageSourceHtml.write`](../bound-methods/RichMessageSourceHtml/write.md)
-- [`RichMessageSourceMarkdown`](../types/rich_messages/RichMessageSourceMarkdown.md)
+
+## RichMessageSourceMarkdown
+
 - [`RichMessageSourceMarkdown.write`](../bound-methods/RichMessageSourceMarkdown/write.md)
-- [`RichMessageWriter`](../types/rich_messages/RichMessageWriter.md)
+
+## RichMessageWriter
+
 - [`RichMessageWriter.add_document`](../bound-methods/RichMessageWriter/add_document.md)
 - [`RichMessageWriter.add_photo`](../bound-methods/RichMessageWriter/add_photo.md)
 - [`RichMessageWriter.add_user`](../bound-methods/RichMessageWriter/add_user.md)
 - [`RichMessageWriter.get_input_user`](../bound-methods/RichMessageWriter/get_input_user.md)
 - [`RichMessageWriter.upload`](../bound-methods/RichMessageWriter/upload.md)
-- [`RichText`](../types/rich_messages/RichText.md)
+
+## RichText
+
 - [`RichText.write`](../bound-methods/RichText/write.md)
-- [`RichTextAnchor`](../types/rich_messages/RichTextAnchor.md)
+
+## RichTextAnchor
+
 - [`RichTextAnchor.write`](../bound-methods/RichTextAnchor/write.md)
-- [`RichTextAnchorLink`](../types/rich_messages/RichTextAnchorLink.md)
+
+## RichTextAnchorLink
+
 - [`RichTextAnchorLink.write`](../bound-methods/RichTextAnchorLink/write.md)
-- [`RichTextBankCardNumber`](../types/rich_messages/RichTextBankCardNumber.md)
-- [`RichTextBold`](../types/rich_messages/RichTextBold.md)
-- [`RichTextBotCommand`](../types/rich_messages/RichTextBotCommand.md)
-- [`RichTextButton`](../types/rich_messages/RichTextButton.md)
+
+## RichTextButton
+
 - [`RichTextButton.write`](../bound-methods/RichTextButton/write.md)
-- [`RichTextCashtag`](../types/rich_messages/RichTextCashtag.md)
-- [`RichTextCustomEmoji`](../types/rich_messages/RichTextCustomEmoji.md)
+
+## RichTextCustomEmoji
+
 - [`RichTextCustomEmoji.write`](../bound-methods/RichTextCustomEmoji/write.md)
-- [`RichTextDateTime`](../types/rich_messages/RichTextDateTime.md)
+
+## RichTextDateTime
+
 - [`RichTextDateTime.write`](../bound-methods/RichTextDateTime/write.md)
-- [`RichTextDiff`](../types/rich_messages/RichTextDiff.md)
+
+## RichTextDiff
+
 - [`RichTextDiff.write`](../bound-methods/RichTextDiff/write.md)
-- [`RichTextEmailAddress`](../types/rich_messages/RichTextEmailAddress.md)
+
+## RichTextEmailAddress
+
 - [`RichTextEmailAddress.write`](../bound-methods/RichTextEmailAddress/write.md)
-- [`RichTextFixed`](../types/rich_messages/RichTextFixed.md)
-- [`RichTextHashtag`](../types/rich_messages/RichTextHashtag.md)
-- [`RichTextIcon`](../types/rich_messages/RichTextIcon.md)
+
+## RichTextIcon
+
 - [`RichTextIcon.write`](../bound-methods/RichTextIcon/write.md)
-- [`RichTextItalic`](../types/rich_messages/RichTextItalic.md)
-- [`RichTextMarked`](../types/rich_messages/RichTextMarked.md)
-- [`RichTextMathematicalExpression`](../types/rich_messages/RichTextMathematicalExpression.md)
+
+## RichTextMathematicalExpression
+
 - [`RichTextMathematicalExpression.write`](../bound-methods/RichTextMathematicalExpression/write.md)
-- [`RichTextMention`](../types/rich_messages/RichTextMention.md)
-- [`RichTextMentionName`](../types/rich_messages/RichTextMentionName.md)
+
+## RichTextMentionName
+
 - [`RichTextMentionName.write`](../bound-methods/RichTextMentionName/write.md)
-- [`RichTextPhoneNumber`](../types/rich_messages/RichTextPhoneNumber.md)
+
+## RichTextPhoneNumber
+
 - [`RichTextPhoneNumber.write`](../bound-methods/RichTextPhoneNumber/write.md)
-- [`RichTextPlain`](../types/rich_messages/RichTextPlain.md)
+
+## RichTextPlain
+
 - [`RichTextPlain.write`](../bound-methods/RichTextPlain/write.md)
-- [`RichTextReference`](../types/rich_messages/RichTextReference.md)
+
+## RichTextReference
+
 - [`RichTextReference.write`](../bound-methods/RichTextReference/write.md)
-- [`RichTextReferenceLink`](../types/rich_messages/RichTextReferenceLink.md)
+
+## RichTextReferenceLink
+
 - [`RichTextReferenceLink.write`](../bound-methods/RichTextReferenceLink/write.md)
-- [`RichTextSpoiler`](../types/rich_messages/RichTextSpoiler.md)
-- [`RichTextStrikethrough`](../types/rich_messages/RichTextStrikethrough.md)
-- [`RichTextSubscript`](../types/rich_messages/RichTextSubscript.md)
-- [`RichTextSuperscript`](../types/rich_messages/RichTextSuperscript.md)
-- [`RichTextTonAddress`](../types/rich_messages/RichTextTonAddress.md)
-- [`RichTextUnderline`](../types/rich_messages/RichTextUnderline.md)
-- [`RichTextUrl`](../types/rich_messages/RichTextUrl.md)
+
+## RichTextUrl
+
 - [`RichTextUrl.write`](../bound-methods/RichTextUrl/write.md)
-- [`RichTexts`](../types/rich_messages/RichTexts.md)
+
+## RichTexts
+
 - [`RichTexts.write`](../bound-methods/RichTexts/write.md)
+
+## S
+
 - [`ScreenshotTaken`](../types/messages_and_media/ScreenshotTaken.md)
 - [`SentCode`](../types/authorization/SentCode.md)
 - [`SentWebAppMessage`](../types/bots_and_keyboards/SentWebAppMessage.md)
 - [`SharedWidgetQuery`](../types/widgets/SharedWidgetQuery.md)
-- [`SharedWidgetQuery.answer`](../bound-methods/SharedWidgetQuery/answer.md)
 - [`ShippingAddress`](../types/business/ShippingAddress.md)
 - [`ShippingOption`](../types/business/ShippingOption.md)
-- [`ShippingOption.write`](../bound-methods/ShippingOption/write.md)
 - [`ShippingQuery`](../types/business/ShippingQuery.md)
-- [`ShippingQuery.answer`](../bound-methods/ShippingQuery/answer.md)
 - [`StakeDiceState`](../types/messages_and_media/StakeDiceState.md)
 - [`StarsStatus`](../types/payments/StarsStatus.md)
 - [`StarsTransaction`](../types/payments/StarsTransaction.md)
@@ -602,8 +1188,33 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`Sticker`](../types/messages_and_media/Sticker.md)
 - [`StickerSet`](../types/messages_and_media/StickerSet.md)
 - [`StoriesPrivacyRules`](../types/messages_and_media/StoriesPrivacyRules.md)
-- [`StoriesPrivacyRules.write`](../bound-methods/StoriesPrivacyRules/write.md)
 - [`Story`](../types/messages_and_media/Story.md)
+- [`StoryDeleted`](../types/messages_and_media/StoryDeleted.md)
+- [`StoryForwardHeader`](../types/messages_and_media/StoryForwardHeader.md)
+- [`StorySkipped`](../types/messages_and_media/StorySkipped.md)
+- [`StoryViews`](../types/messages_and_media/StoryViews.md)
+- [`Str`](../types/messages_and_media/Str.md)
+- [`StrippedThumbnail`](../types/messages_and_media/StrippedThumbnail.md)
+- [`SuccessfulPayment`](../types/payments/SuccessfulPayment.md)
+
+## SharedWidgetQuery
+
+- [`SharedWidgetQuery.answer`](../bound-methods/SharedWidgetQuery/answer.md)
+
+## ShippingOption
+
+- [`ShippingOption.write`](../bound-methods/ShippingOption/write.md)
+
+## ShippingQuery
+
+- [`ShippingQuery.answer`](../bound-methods/ShippingQuery/answer.md)
+
+## StoriesPrivacyRules
+
+- [`StoriesPrivacyRules.write`](../bound-methods/StoriesPrivacyRules/write.md)
+
+## Story
+
 - [`Story.delete`](../bound-methods/Story/delete.md)
 - [`Story.download`](../bound-methods/Story/download.md)
 - [`Story.edit`](../bound-methods/Story/edit.md)
@@ -624,20 +1235,17 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`Story.reply_video`](../bound-methods/Story/reply_video.md)
 - [`Story.reply_video_note`](../bound-methods/Story/reply_video_note.md)
 - [`Story.reply_voice`](../bound-methods/Story/reply_voice.md)
-- [`StoryDeleted`](../types/messages_and_media/StoryDeleted.md)
-- [`StoryForwardHeader`](../types/messages_and_media/StoryForwardHeader.md)
-- [`StorySkipped`](../types/messages_and_media/StorySkipped.md)
-- [`StoryViews`](../types/messages_and_media/StoryViews.md)
-- [`Str`](../types/messages_and_media/Str.md)
+
+## Str
+
 - [`Str.html`](../bound-methods/Str/html.md)
 - [`Str.init`](../bound-methods/Str/init.md)
 - [`Str.markdown`](../bound-methods/Str/markdown.md)
-- [`StrippedThumbnail`](../types/messages_and_media/StrippedThumbnail.md)
-- [`SuccessfulPayment`](../types/payments/SuccessfulPayment.md)
+
+## T
+
 - [`TermsOfService`](../types/authorization/TermsOfService.md)
 - [`TextCompositionStyle`](../types/messages_and_media/TextCompositionStyle.md)
-- [`TextCompositionStyle.link`](../bound-methods/TextCompositionStyle/link.md)
-- [`TextCompositionStyle.write`](../bound-methods/TextCompositionStyle/write.md)
 - [`TextCompositionStyleExample`](../types/messages_and_media/TextCompositionStyleExample.md)
 - [`TextQuote`](../types/messages_and_media/TextQuote.md)
 - [`Thumbnail`](../types/messages_and_media/Thumbnail.md)
@@ -660,7 +1268,6 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`TonWalletCardSticker`](../types/wallet/TonWalletCardSticker.md)
 - [`TonWalletGaslessTransfersInfo`](../types/wallet/TonWalletGaslessTransfersInfo.md)
 - [`TonWalletOwnershipProof`](../types/wallet/TonWalletOwnershipProof.md)
-- [`TonWalletOwnershipProof.write`](../bound-methods/TonWalletOwnershipProof/write.md)
 - [`TonWalletOwnershipProofChallenge`](../types/wallet/TonWalletOwnershipProofChallenge.md)
 - [`TonWalletSecretPhraseParts`](../types/wallet/TonWalletSecretPhraseParts.md)
 - [`TonWalletState`](../types/wallet/TonWalletState.md)
@@ -669,10 +1276,31 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`TonWalletTransferResult`](../types/wallet/TonWalletTransferResult.md)
 - [`TranscribedAudio`](../types/messages_and_media/TranscribedAudio.md)
 - [`TranslatedText`](../types/messages_and_media/TranslatedText.md)
+
+## TextCompositionStyle
+
+- [`TextCompositionStyle.link`](../bound-methods/TextCompositionStyle/link.md)
+- [`TextCompositionStyle.write`](../bound-methods/TextCompositionStyle/write.md)
+
+## TonWalletOwnershipProof
+
+- [`TonWalletOwnershipProof.write`](../bound-methods/TonWalletOwnershipProof/write.md)
+
+## U
+
 - [`Update`](../types/Update.md)
+- [`User`](../types/user_and_chats/User.md)
+- [`UserSubscriptionUpdated`](../types/bots_and_keyboards/UserSubscriptionUpdated.md)
+- [`UserTonWalletAddress`](../types/wallet/UserTonWalletAddress.md)
+- [`Username`](../types/user_and_chats/Username.md)
+
+## Update
+
 - [`Update.continue_propagation`](../bound-methods/Update/continue_propagation.md)
 - [`Update.stop_propagation`](../bound-methods/Update/stop_propagation.md)
-- [`User`](../types/user_and_chats/User.md)
+
+## User
+
 - [`User.archive`](../bound-methods/User/archive.md)
 - [`User.ask`](../bound-methods/User/ask.md)
 - [`User.block`](../bound-methods/User/block.md)
@@ -683,9 +1311,9 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`User.stop_listening`](../bound-methods/User/stop_listening.md)
 - [`User.unarchive`](../bound-methods/User/unarchive.md)
 - [`User.unblock`](../bound-methods/User/unblock.md)
-- [`UserSubscriptionUpdated`](../types/bots_and_keyboards/UserSubscriptionUpdated.md)
-- [`UserTonWalletAddress`](../types/wallet/UserTonWalletAddress.md)
-- [`Username`](../types/user_and_chats/Username.md)
+
+## V
+
 - [`Venue`](../types/messages_and_media/Venue.md)
 - [`Video`](../types/messages_and_media/Video.md)
 - [`VideoChatEnded`](../types/user_and_chats/VideoChatEnded.md)
@@ -694,6 +1322,9 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`VideoChatStarted`](../types/user_and_chats/VideoChatStarted.md)
 - [`VideoNote`](../types/messages_and_media/VideoNote.md)
 - [`Voice`](../types/messages_and_media/Voice.md)
+
+## W
+
 - [`WalletBotBalance`](../types/wallet/WalletBotBalance.md)
 - [`Wallpaper`](../types/messages_and_media/Wallpaper.md)
 - [`WallpaperSettings`](../types/messages_and_media/WallpaperSettings.md)
@@ -708,9 +1339,12 @@ Symbols of `pyrogram.types`, without that prefix: 710.
 - [`WelcomeMessage`](../types/messages_and_media/WelcomeMessage.md)
 - [`Widget`](../types/messages_and_media/Widget.md)
 - [`WidgetQuery`](../types/widgets/WidgetQuery.md)
-- [`WidgetQuery.answer`](../bound-methods/WidgetQuery/answer.md)
 - [`WidgetQueryType`](../types/widgets/WidgetQueryType.md)
 - [`WidgetQueryTypeData`](../types/widgets/WidgetQueryTypeData.md)
 - [`WidgetQueryTypeSentTransaction`](../types/widgets/WidgetQueryTypeSentTransaction.md)
 - [`WidgetQueryTypeSignData`](../types/widgets/WidgetQueryTypeSignData.md)
 - [`WidgetQueryWallet`](../types/widgets/WidgetQueryWallet.md)
+
+## WidgetQuery
+
+- [`WidgetQuery.answer`](../bound-methods/WidgetQuery/answer.md)

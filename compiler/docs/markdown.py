@@ -1019,9 +1019,17 @@ def build_pages():
     index_rows = []
     for (slug_name, prefix), symbols in sorted(groups.items()):
         group_path = DOCS / "api" / "symbols" / f"{slug_name}.md"
-        group_body = (f"Symbols of {code(prefix.rstrip('.'))}, without that prefix: {len(symbols)}.\n\n"
-                      + "\n".join(f"- [{code(short)}]({relative_link(group_path, target, anchor)})"
-                                   for short, target, anchor in symbols))
+        # Sections by namespace (messages.) or initial, which also keep each search entry of the site small
+        sections = defaultdict(list)
+        for short, target, anchor in symbols:
+            section = short.split(".")[0] if "." in short else short[0].upper()
+            sections[section].append(f"- [{code(short)}]({relative_link(group_path, target, anchor)})")
+        group_body = f"Symbols of {code(prefix.rstrip('.'))}, without that prefix: {len(symbols)}.\n\n"
+        if len(symbols) > 100:
+            group_body += "\n\n".join(f"## {section}\n\n" + "\n".join(lines)
+                                       for section, lines in sorted(sections.items(), key=lambda i: (i[0].islower(), i[0])))
+        else:
+            group_body += "\n".join(line for lines in sections.values() for line in lines)
         put(pages, group_path, page(f"API Manifest: {prefix.rstrip('.')}", group_body))
         index_rows.append(f"| [{code(prefix.rstrip('.'))}]({relative_link(manifest_path, group_path)}) | {len(symbols)} |")
     manifest_body = (

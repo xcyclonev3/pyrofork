@@ -2,7 +2,35 @@
 
 # API Manifest: pyrogram.errors
 
+## Contents
+
+- [A](#a)
+- [B](#b)
+- [C](#c)
+- [D](#d)
+- [E](#e)
+- [F](#f)
+- [G](#g)
+- [H](#h)
+- [I](#i)
+- [J](#j)
+- [L](#l)
+- [M](#m)
+- [N](#n)
+- [O](#o)
+- [P](#p)
+- [Q](#q)
+- [R](#r)
+- [S](#s)
+- [T](#t)
+- [U](#u)
+- [V](#v)
+- [W](#w)
+- [Y](#y)
+
 Symbols of `pyrogram.errors`, without that prefix: 709.
+
+## A
 
 - [`AboutTooLong`](../errors/exceptions/400/about-too-long.md)
 - [`AccessTokenExpired`](../errors/exceptions/400/access-token-expired.md)
@@ -42,6 +70,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`AuthTokenInvalid2`](../errors/exceptions/400/auth-token-invalid2.md)
 - [`AuthTokenInvalidx`](../errors/exceptions/400/auth-token-invalidx.md)
 - [`AutoarchiveNotAvailable`](../errors/exceptions/400/autoarchive-not-available.md)
+
+## B
+
 - [`BadMsgNotification`](../errors/exceptions/other/bad-msg-notification.md)
 - [`BadRequest`](../errors/exceptions/400/bad-request.md)
 - [`BalanceTooLow`](../errors/exceptions/400/balance-too-low.md)
@@ -92,6 +123,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`ButtonUrlInvalid`](../errors/exceptions/400/button-url-invalid.md)
 - [`ButtonUserInvalid`](../errors/exceptions/400/button-user-invalid.md)
 - [`ButtonUserPrivacyRestricted`](../errors/exceptions/400/button-user-privacy-restricted.md)
+
+## C
+
 - [`CDNFileHashMismatch`](../errors/exceptions/other/cdn-file-hash-mismatch.md)
 - [`CallAlreadyAccepted`](../errors/exceptions/400/call-already-accepted.md)
 - [`CallAlreadyDeclined`](../errors/exceptions/400/call-already-declined.md)
@@ -176,6 +210,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`ContactReqMissing`](../errors/exceptions/400/contact-req-missing.md)
 - [`CreateCallFailed`](../errors/exceptions/400/create-call-failed.md)
 - [`CurrencyTotalAmountInvalid`](../errors/exceptions/400/currency-total-amount-invalid.md)
+
+## D
+
 - [`DataInvalid`](../errors/exceptions/400/data-invalid.md)
 - [`DataJsonInvalid`](../errors/exceptions/400/data-json-invalid.md)
 - [`DataTooLong`](../errors/exceptions/400/data-too-long.md)
@@ -183,6 +220,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`DcIdInvalid`](../errors/exceptions/400/dc-id-invalid.md)
 - [`DhGAInvalid`](../errors/exceptions/400/dhga-invalid.md)
 - [`DocumentInvalid`](../errors/exceptions/400/document-invalid.md)
+
+## E
+
 - [`EditBotInviteForbidden`](../errors/exceptions/403/edit-bot-invite-forbidden.md)
 - [`EditMessageTempRestricted`](../errors/exceptions/406/edit-message-temp-restricted.md)
 - [`EffectChatInvalid`](../errors/exceptions/400/effect-chat-invalid.md)
@@ -219,6 +259,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`ExtendedMediaPeerInvalid`](../errors/exceptions/400/extended-media-peer-invalid.md)
 - [`ExtendedMediaTypeInvalid`](../errors/exceptions/400/extended-media-type-invalid.md)
 - [`ExternalUrlInvalid`](../errors/exceptions/400/external-url-invalid.md)
+
+## F
+
 - [`FieldNameEmpty`](../errors/exceptions/400/field-name-empty.md)
 - [`FieldNameInvalid`](../errors/exceptions/400/field-name-invalid.md)
 - [`FileContentTypeInvalid`](../errors/exceptions/400/file-content-type-invalid.md)
@@ -261,6 +304,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`FromMessageBotDisabled`](../errors/exceptions/400/from-message-bot-disabled.md)
 - [`FromPeerInvalid`](../errors/exceptions/400/from-peer-invalid.md)
 - [`FrozenMethodInvalid`](../errors/exceptions/420/frozen-method-invalid.md)
+
+## G
+
 - [`GameBotInvalid`](../errors/exceptions/400/game-bot-invalid.md)
 - [`GeneralModifyIconForbidden`](../errors/exceptions/400/general-modify-icon-forbidden.md)
 - [`GeoPointInvalid`](../errors/exceptions/400/geo-point-invalid.md)
@@ -284,9 +330,15 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`GroupedIdOccupyFailed`](../errors/exceptions/500/grouped-id-occupy-failed.md)
 - [`GroupedMediaInvalid`](../errors/exceptions/400/grouped-media-invalid.md)
 - [`GuardBotApprovalRequired`](../errors/exceptions/other/guard-bot-approval-required.md)
+
+## H
+
 - [`HashInvalid`](../errors/exceptions/400/hash-invalid.md)
 - [`HideRequesterMissing`](../errors/exceptions/400/hide-requester-missing.md)
 - [`HistoryGetFailed`](../errors/exceptions/500/history-get-failed.md)
+
+## I
+
 - [`ImageEngineDown`](../errors/exceptions/500/image-engine-down.md)
 - [`ImageProcessFailed`](../errors/exceptions/400/image-process-failed.md)
 - [`ImportFileInvalid`](../errors/exceptions/400/import-file-invalid.md)
@@ -318,8 +370,14 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`InviteSlugExpired`](../errors/exceptions/400/invite-slug-expired.md)
 - [`InvitesTooMuch`](../errors/exceptions/400/invites-too-much.md)
 - [`InvoicePayloadInvalid`](../errors/exceptions/400/invoice-payload-invalid.md)
+
+## J
+
 - [`JoinAsPeerInvalid`](../errors/exceptions/400/join-as-peer-invalid.md)
 - [`JoinGuardTimeout`](../errors/exceptions/400/join-guard-timeout.md)
+
+## L
+
 - [`LangCodeInvalid`](../errors/exceptions/400/lang-code-invalid.md)
 - [`LangCodeNotSupported`](../errors/exceptions/400/lang-code-not-supported.md)
 - [`LangPackInvalid`](../errors/exceptions/400/lang-pack-invalid.md)
@@ -328,6 +386,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`LinkNotModified`](../errors/exceptions/400/link-not-modified.md)
 - [`LiveDisabled`](../errors/exceptions/403/live-disabled.md)
 - [`LocationInvalid`](../errors/exceptions/400/location-invalid.md)
+
+## M
+
 - [`ManagerInvalid`](../errors/exceptions/400/manager-invalid.md)
 - [`ManagerPermissionMissing`](../errors/exceptions/400/manager-permission-missing.md)
 - [`MaxDateInvalid`](../errors/exceptions/400/max-date-invalid.md)
@@ -371,6 +432,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`MsgidDecreaseRetry`](../errors/exceptions/500/msgid-decrease-retry.md)
 - [`MtSendQueueTooLong`](../errors/exceptions/500/mt-send-queue-too-long.md)
 - [`MultiMediaTooLong`](../errors/exceptions/400/multi-media-too-long.md)
+
+## N
+
 - [`NameInvalid`](../errors/exceptions/400/name-invalid.md)
 - [`NeedChatInvalid`](../errors/exceptions/500/need-chat-invalid.md)
 - [`NeedMemberInvalid`](../errors/exceptions/500/need-member-invalid.md)
@@ -385,11 +449,17 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`NotAllowed`](../errors/exceptions/403/not-allowed.md)
 - [`NotEligible`](../errors/exceptions/403/not-eligible.md)
 - [`NotFound`](../errors/exceptions/404/not-found.md)
+
+## O
+
 - [`OauthRequestInvalid`](../errors/exceptions/500/oauth-request-invalid.md)
 - [`OffsetInvalid`](../errors/exceptions/400/offset-invalid.md)
 - [`OffsetPeerIdInvalid`](../errors/exceptions/400/offset-peer-id-invalid.md)
 - [`OptionInvalid`](../errors/exceptions/400/option-invalid.md)
 - [`OptionsTooMuch`](../errors/exceptions/400/options-too-much.md)
+
+## P
+
 - [`PackShortNameInvalid`](../errors/exceptions/400/pack-short-name-invalid.md)
 - [`PackShortNameOccupied`](../errors/exceptions/400/pack-short-name-occupied.md)
 - [`PackTitleInvalid`](../errors/exceptions/400/pack-title-invalid.md)
@@ -470,6 +540,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`PtsChangeEmpty`](../errors/exceptions/500/pts-change-empty.md)
 - [`PublicChannelMissing`](../errors/exceptions/403/public-channel-missing.md)
 - [`PublicKeyRequired`](../errors/exceptions/400/public-key-required.md)
+
+## Q
+
 - [`QueryIdEmpty`](../errors/exceptions/400/query-id-empty.md)
 - [`QueryIdInvalid`](../errors/exceptions/400/query-id-invalid.md)
 - [`QueryTooShort`](../errors/exceptions/400/query-too-short.md)
@@ -481,6 +554,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`QuizCorrectAnswersTooMuch`](../errors/exceptions/400/quiz-correct-answers-too-much.md)
 - [`QuizMultipleInvalid`](../errors/exceptions/400/quiz-multiple-invalid.md)
 - [`QuoteTextInvalid`](../errors/exceptions/400/quote-text-invalid.md)
+
+## R
+
 - [`RPCError`](../errors/exceptions/other/rpc-error.md)
 - [`RandomIdDuplicate`](../errors/exceptions/500/random-id-duplicate.md)
 - [`RandomIdEmpty`](../errors/exceptions/400/random-id-empty.md)
@@ -515,6 +591,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`RpcConnectFailed`](../errors/exceptions/500/rpc-connect-failed.md)
 - [`RpcMcgetFail`](../errors/exceptions/500/rpc-mcget-fail.md)
 - [`RsaDecryptFailed`](../errors/exceptions/400/rsa-decrypt-failed.md)
+
+## S
+
 - [`SavedIdEmpty`](../errors/exceptions/400/saved-id-empty.md)
 - [`ScheduleBotNotAllowed`](../errors/exceptions/400/schedule-bot-not-allowed.md)
 - [`ScheduleDateInvalid`](../errors/exceptions/400/schedule-date-invalid.md)
@@ -599,6 +678,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`SuggestedPostAmountInvalid`](../errors/exceptions/400/suggested-post-amount-invalid.md)
 - [`SuggestedPostPeerInvalid`](../errors/exceptions/400/suggested-post-peer-invalid.md)
 - [`SwitchPmTextEmpty`](../errors/exceptions/400/switch-pm-text-empty.md)
+
+## T
+
 - [`TakeoutInitDelay`](../errors/exceptions/420/takeout-init-delay.md)
 - [`TakeoutInvalid`](../errors/exceptions/400/takeout-invalid.md)
 - [`TakeoutRequired`](../errors/exceptions/403/takeout-required.md)
@@ -639,6 +721,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`TwoFaConfirmWait`](../errors/exceptions/420/two-fa-confirm-wait.md)
 - [`TypeConstructorInvalid`](../errors/exceptions/400/type-constructor-invalid.md)
 - [`TypesEmpty`](../errors/exceptions/400/types-empty.md)
+
+## U
+
 - [`Unauthorized`](../errors/exceptions/401/unauthorized.md)
 - [`UnknownError`](../errors/exceptions/400/unknown-error.md)
 - [`UnknownMethod`](../errors/exceptions/500/unknown-method.md)
@@ -684,6 +769,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`UserpicUploadRequired`](../errors/exceptions/406/userpic-upload-required.md)
 - [`UsersTooFew`](../errors/exceptions/400/users-too-few.md)
 - [`UsersTooMuch`](../errors/exceptions/400/users-too-much.md)
+
+## V
+
 - [`VenueIdInvalid`](../errors/exceptions/400/venue-id-invalid.md)
 - [`VideoContentTypeInvalid`](../errors/exceptions/400/video-content-type-invalid.md)
 - [`VideoDurationInvalid`](../errors/exceptions/400/video-duration-invalid.md)
@@ -692,6 +780,9 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`VoiceMessagesForbidden`](../errors/exceptions/400/voice-messages-forbidden.md)
 - [`VoiceMessagesForbidden403`](../errors/exceptions/403/voice-messages-forbidden403.md)
 - [`VolumeLocNotFound`](../errors/exceptions/500/volume-loc-not-found.md)
+
+## W
+
 - [`WallpaperFileInvalid`](../errors/exceptions/400/wallpaper-file-invalid.md)
 - [`WallpaperInvalid`](../errors/exceptions/400/wallpaper-invalid.md)
 - [`WallpaperMimeInvalid`](../errors/exceptions/400/wallpaper-mime-invalid.md)
@@ -712,4 +803,7 @@ Symbols of `pyrogram.errors`, without that prefix: 709.
 - [`WebpushTokenInvalid`](../errors/exceptions/400/webpush-token-invalid.md)
 - [`WorkerBusyTooLongRetry`](../errors/exceptions/500/worker-busy-too-long-retry.md)
 - [`WpIdGenerateFailed`](../errors/exceptions/500/wp-id-generate-failed.md)
+
+## Y
+
 - [`YouBlockedUser`](../errors/exceptions/400/you-blocked-user.md)

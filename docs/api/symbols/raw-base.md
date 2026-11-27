@@ -2,7 +2,61 @@
 
 # API Manifest: pyrogram.raw.base
 
+## Contents
+
+- [A](#a)
+- [B](#b)
+- [C](#c)
+- [D](#d)
+- [E](#e)
+- [F](#f)
+- [G](#g)
+- [H](#h)
+- [I](#i)
+- [J](#j)
+- [K](#k)
+- [L](#l)
+- [M](#m)
+- [N](#n)
+- [O](#o)
+- [P](#p)
+- [Q](#q)
+- [R](#r)
+- [S](#s)
+- [T](#t)
+- [U](#u)
+- [V](#v)
+- [W](#w)
+- [account](#account)
+- [aicompose](#aicompose)
+- [auth](#auth)
+- [bots](#bots)
+- [channels](#channels)
+- [chatlists](#chatlists)
+- [communities](#communities)
+- [contacts](#contacts)
+- [ephemeral](#ephemeral)
+- [fragment](#fragment)
+- [help](#help)
+- [messages](#messages)
+- [payments](#payments)
+- [phone](#phone)
+- [photos](#photos)
+- [premium](#premium)
+- [smsjobs](#smsjobs)
+- [stats](#stats)
+- [stickers](#stickers)
+- [storage](#storage)
+- [stories](#stories)
+- [toncenter](#toncenter)
+- [updates](#updates)
+- [upload](#upload)
+- [users](#users)
+- [wallet](#wallet)
+
 Symbols of `pyrogram.raw.base`, without that prefix: 690.
+
+## A
 
 - [`AccessPointRule`](../raw/base/root-a.md#accesspointrule)
 - [`AccountDaysTTL`](../raw/base/root-a.md#accountdaysttl)
@@ -21,6 +75,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`AutoSaveSettings`](../raw/base/account-a.md#autosavesettings)
 - [`AvailableEffect`](../raw/base/root-a.md#availableeffect)
 - [`AvailableReaction`](../raw/base/root-a.md#availablereaction)
+
+## B
+
 - [`BadMsgNotification`](../raw/base/root-b.md#badmsgnotification)
 - [`BankCardOpenUrl`](../raw/base/root-b.md#bankcardopenurl)
 - [`BaseTheme`](../raw/base/root-b.md#basetheme)
@@ -51,6 +108,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`BusinessWeeklyOpen`](../raw/base/root-b.md#businessweeklyopen)
 - [`BusinessWorkHours`](../raw/base/root-b.md#businessworkhours)
 - [`ButtonType`](../raw/base/root-b.md#buttontype)
+
+## C
+
 - [`CdnConfig`](../raw/base/root-c.md#cdnconfig)
 - [`CdnPublicKey`](../raw/base/root-c.md#cdnpublickey)
 - [`ChannelAdminLogEvent`](../raw/base/root-c.md#channeladminlogevent)
@@ -84,6 +144,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`ContactBirthday`](../raw/base/root-c.md#contactbirthday)
 - [`ContactStatus`](../raw/base/root-c.md#contactstatus)
 - [`CurrencyRate`](../raw/base/root-c.md#currencyrate)
+
+## D
+
 - [`DataJSON`](../raw/base/root-d.md#datajson)
 - [`DcOption`](../raw/base/root-d.md#dcoption)
 - [`DefaultHistoryTTL`](../raw/base/root-d.md#defaulthistoryttl)
@@ -97,6 +160,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`Document`](../raw/base/root-d.md#document)
 - [`DocumentAttribute`](../raw/base/root-d.md#documentattribute)
 - [`DraftMessage`](../raw/base/root-d.md#draftmessage)
+
+## E
+
 - [`EmailVerification`](../raw/base/root-e.md#emailverification)
 - [`EmailVerifyPurpose`](../raw/base/root-e.md#emailverifypurpose)
 - [`EmojiGroup`](../raw/base/root-e.md#emojigroup)
@@ -116,12 +182,18 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`ExportedMessageLink`](../raw/base/root-e.md#exportedmessagelink)
 - [`ExportedNoPaidMessagesToken`](../raw/base/root-e.md#exportednopaidmessagestoken)
 - [`ExportedStoryLink`](../raw/base/root-e.md#exportedstorylink)
+
+## F
+
 - [`FactCheck`](../raw/base/root-f.md#factcheck)
 - [`FileHash`](../raw/base/root-f.md#filehash)
 - [`Folder`](../raw/base/root-f.md#folder)
 - [`FolderPeer`](../raw/base/root-f.md#folderpeer)
 - [`ForumTopic`](../raw/base/root-f.md#forumtopic)
 - [`FoundStory`](../raw/base/root-f.md#foundstory)
+
+## G
+
 - [`Game`](../raw/base/root-g.md#game)
 - [`GeoPoint`](../raw/base/root-g.md#geopoint)
 - [`GeoPointAddress`](../raw/base/root-g.md#geopointaddress)
@@ -133,8 +205,14 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`GroupCallParticipantVideo`](../raw/base/root-g.md#groupcallparticipantvideo)
 - [`GroupCallParticipantVideoSourceGroup`](../raw/base/root-g.md#groupcallparticipantvideosourcegroup)
 - [`GroupCallStreamChannel`](../raw/base/root-g.md#groupcallstreamchannel)
+
+## H
+
 - [`HighScore`](../raw/base/root-h.md#highscore)
 - [`HttpWait`](../raw/base/root-h.md#httpwait)
+
+## I
+
 - [`ImportedContact`](../raw/base/root-i.md#importedcontact)
 - [`InlineBotSwitchPM`](../raw/base/root-i.md#inlinebotswitchpm)
 - [`InlineBotWebView`](../raw/base/root-i.md#inlinebotwebview)
@@ -210,18 +288,30 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`InputWebFileLocation`](../raw/base/root-i.md#inputwebfilelocation)
 - [`Invoice`](../raw/base/root-i.md#invoice)
 - [`IpPort`](../raw/base/root-i.md#ipport)
+
+## J
+
 - [`JSONObjectValue`](../raw/base/root-j.md#jsonobjectvalue)
 - [`JSONValue`](../raw/base/root-j.md#jsonvalue)
 - [`JoinChatBotResult`](../raw/base/root-j.md#joinchatbotresult)
+
+## K
+
 - [`KeyboardButton`](../raw/base/root-k.md#keyboardbutton)
 - [`KeyboardButtonRow`](../raw/base/root-k.md#keyboardbuttonrow)
 - [`KeyboardButtonStyle`](../raw/base/root-k.md#keyboardbuttonstyle)
 - [`KeyboardInlineButton`](../raw/base/root-k.md#keyboardinlinebutton)
 - [`KeyboardInlineButtonRow`](../raw/base/root-k.md#keyboardinlinebuttonrow)
+
+## L
+
 - [`LabeledPrice`](../raw/base/root-l.md#labeledprice)
 - [`LangPackDifference`](../raw/base/root-l.md#langpackdifference)
 - [`LangPackLanguage`](../raw/base/root-l.md#langpacklanguage)
 - [`LangPackString`](../raw/base/root-l.md#langpackstring)
+
+## M
+
 - [`MaskCoords`](../raw/base/root-m.md#maskcoords)
 - [`MediaArea`](../raw/base/root-m.md#mediaarea)
 - [`MediaAreaCoordinates`](../raw/base/root-m.md#mediaareacoordinates)
@@ -249,10 +339,16 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`MsgsStateInfo`](../raw/base/root-m.md#msgsstateinfo)
 - [`MsgsStateReq`](../raw/base/root-m.md#msgsstatereq)
 - [`MyBoost`](../raw/base/root-m.md#myboost)
+
+## N
+
 - [`NearestDc`](../raw/base/root-n.md#nearestdc)
 - [`NewSession`](../raw/base/root-n.md#newsession)
 - [`NotificationSound`](../raw/base/root-n.md#notificationsound)
 - [`NotifyPeer`](../raw/base/root-n.md#notifypeer)
+
+## O
+
 - [`OnrampAvailability`](../raw/base/root-o.md#onrampavailability)
 - [`OnrampLimits`](../raw/base/root-o.md#onramplimits)
 - [`OnrampMethodAvailability`](../raw/base/root-o.md#onrampmethodavailability)
@@ -260,6 +356,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`OnrampQuote`](../raw/base/root-o.md#onrampquote)
 - [`OnrampSession`](../raw/base/root-o.md#onrampsession)
 - [`OutboxReadDate`](../raw/base/root-o.md#outboxreaddate)
+
+## P
+
 - [`PQInnerData`](../raw/base/root-p.md#pqinnerdata)
 - [`Page`](../raw/base/root-p.md#page)
 - [`PageBlock`](../raw/base/root-p.md#pageblock)
@@ -306,7 +405,13 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`PrivacyRule`](../raw/base/root-p.md#privacyrule)
 - [`ProfileTab`](../raw/base/root-p.md#profiletab)
 - [`PublicForward`](../raw/base/root-p.md#publicforward)
+
+## Q
+
 - [`QuickReply`](../raw/base/root-q.md#quickreply)
+
+## R
+
 - [`Reaction`](../raw/base/root-r.md#reaction)
 - [`ReactionCount`](../raw/base/root-r.md#reactioncount)
 - [`ReactionNotificationsFrom`](../raw/base/root-r.md#reactionnotificationsfrom)
@@ -329,6 +434,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`RpcDropAnswer`](../raw/base/root-r.md#rpcdropanswer)
 - [`RpcError`](../raw/base/root-r.md#rpcerror)
 - [`RpcResult`](../raw/base/root-r.md#rpcresult)
+
+## S
+
 - [`SavedContact`](../raw/base/root-s.md#savedcontact)
 - [`SavedDialog`](../raw/base/root-s.md#saveddialog)
 - [`SavedReactionTag`](../raw/base/root-s.md#savedreactiontag)
@@ -405,6 +513,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`StoryView`](../raw/base/root-s.md#storyview)
 - [`StoryViews`](../raw/base/stories-s.md#storyviews)
 - [`SuggestedPost`](../raw/base/root-s.md#suggestedpost)
+
+## T
+
 - [`TextWithEntities`](../raw/base/root-t.md#textwithentities)
 - [`Theme`](../raw/base/root-t.md#theme)
 - [`ThemeSettings`](../raw/base/root-t.md#themesettings)
@@ -420,6 +531,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`TopPeerCategory`](../raw/base/root-t.md#toppeercategory)
 - [`TopPeerCategoryPeers`](../raw/base/root-t.md#toppeercategorypeers)
 - [`TranscriptionModel`](../raw/base/root-t.md#transcriptionmodel)
+
+## U
+
 - [`Update`](../raw/base/root-u.md#update)
 - [`Updates`](../raw/base/root-u.md#updates)
 - [`UrlAuthResult`](../raw/base/root-u.md#urlauthresult)
@@ -429,7 +543,13 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`UserStatus`](../raw/base/root-u.md#userstatus)
 - [`UserWallet`](../raw/base/root-u.md#userwallet)
 - [`Username`](../raw/base/root-u.md#username)
+
+## V
+
 - [`VideoSize`](../raw/base/root-v.md#videosize)
+
+## W
+
 - [`WallPaper`](../raw/base/root-w.md#wallpaper)
 - [`WallPaperSettings`](../raw/base/root-w.md#wallpapersettings)
 - [`WalletOnchainGiftAction`](../raw/base/root-w.md#walletonchaingiftaction)
@@ -446,6 +566,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`WebViewMessageSent`](../raw/base/root-w.md#webviewmessagesent)
 - [`WebViewResult`](../raw/base/root-w.md#webviewresult)
 - [`WidgetQueryType`](../raw/base/root-w.md#widgetquerytype)
+
+## account
+
 - [`account.AuthorizationForm`](../raw/base/account-a.md#authorizationform)
 - [`account.Authorizations`](../raw/base/account-a.md#authorizations)
 - [`account.AutoDownloadSettings`](../raw/base/account-a.md#autodownloadsettings)
@@ -475,7 +598,13 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`account.WallPapers`](../raw/base/account-w.md#wallpapers)
 - [`account.WebAuthorizations`](../raw/base/account-w.md#webauthorizations)
 - [`account.WebBrowserSettings`](../raw/base/account-w.md#webbrowsersettings)
+
+## aicompose
+
 - [`aicompose.Tones`](../raw/base/aicompose-t.md#tones)
+
+## auth
+
 - [`auth.Authorization`](../raw/base/auth-a.md#authorization)
 - [`auth.CodeType`](../raw/base/auth-c.md#codetype)
 - [`auth.ExportedAuthorization`](../raw/base/auth-e.md#exportedauthorization)
@@ -486,23 +615,38 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`auth.PasswordRecovery`](../raw/base/auth-p.md#passwordrecovery)
 - [`auth.SentCode`](../raw/base/auth-s.md#sentcode)
 - [`auth.SentCodeType`](../raw/base/auth-s.md#sentcodetype)
+
+## bots
+
 - [`bots.AccessSettings`](../raw/base/bots-a.md#accesssettings)
 - [`bots.BotInfo`](../raw/base/bots-b.md#botinfo)
 - [`bots.ExportedBotToken`](../raw/base/bots-e.md#exportedbottoken)
 - [`bots.PopularAppBots`](../raw/base/bots-p.md#popularappbots)
 - [`bots.PreviewInfo`](../raw/base/bots-p.md#previewinfo)
 - [`bots.RequestedButton`](../raw/base/bots-r.md#requestedbutton)
+
+## channels
+
 - [`channels.AdminLogResults`](../raw/base/channels-a.md#adminlogresults)
 - [`channels.ChannelParticipant`](../raw/base/channels-c.md#channelparticipant)
 - [`channels.ChannelParticipants`](../raw/base/channels-c.md#channelparticipants)
 - [`channels.SendAsPeers`](../raw/base/channels-s.md#sendaspeers)
 - [`channels.SponsoredMessageReportResult`](../raw/base/channels-s.md#sponsoredmessagereportresult)
+
+## chatlists
+
 - [`chatlists.ChatlistInvite`](../raw/base/chatlists-c.md#chatlistinvite)
 - [`chatlists.ChatlistUpdates`](../raw/base/chatlists-c.md#chatlistupdates)
 - [`chatlists.ExportedChatlistInvite`](../raw/base/chatlists-e.md#exportedchatlistinvite)
 - [`chatlists.ExportedInvites`](../raw/base/chatlists-e.md#exportedinvites)
+
+## communities
+
 - [`communities.ParticipantJoinedChats`](../raw/base/communities-p.md#participantjoinedchats)
 - [`communities.PeerLinkRequests`](../raw/base/communities-p.md#peerlinkrequests)
+
+## contacts
+
 - [`contacts.Blocked`](../raw/base/contacts-b.md#blocked)
 - [`contacts.ContactBirthdays`](../raw/base/contacts-c.md#contactbirthdays)
 - [`contacts.Contacts`](../raw/base/contacts-c.md#contacts)
@@ -511,8 +655,17 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`contacts.ResolvedPeer`](../raw/base/contacts-r.md#resolvedpeer)
 - [`contacts.SponsoredPeers`](../raw/base/contacts-s.md#sponsoredpeers)
 - [`contacts.TopPeers`](../raw/base/contacts-t.md#toppeers)
+
+## ephemeral
+
 - [`ephemeral.WelcomeMessages`](../raw/base/ephemeral-w.md#welcomemessages)
+
+## fragment
+
 - [`fragment.CollectibleInfo`](../raw/base/fragment-c.md#collectibleinfo)
+
+## help
+
 - [`help.AppConfig`](../raw/base/help-a.md#appconfig)
 - [`help.AppUpdate`](../raw/base/help-a.md#appupdate)
 - [`help.ConfigSimple`](../raw/base/help-c.md#configsimple)
@@ -534,6 +687,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`help.TermsOfServiceUpdate`](../raw/base/help-t.md#termsofserviceupdate)
 - [`help.TimezonesList`](../raw/base/help-t.md#timezoneslist)
 - [`help.UserInfo`](../raw/base/help-u.md#userinfo)
+
+## messages
+
 - [`messages.AffectedFoundMessages`](../raw/base/messages-a.md#affectedfoundmessages)
 - [`messages.AffectedHistory`](../raw/base/messages-a.md#affectedhistory)
 - [`messages.AffectedMessages`](../raw/base/messages-a.md#affectedmessages)
@@ -602,6 +758,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`messages.WebPage`](../raw/base/messages-w.md#webpage)
 - [`messages.WebPagePreview`](../raw/base/messages-w.md#webpagepreview)
 - [`messages.WidgetPublicData`](../raw/base/messages-w.md#widgetpublicdata)
+
+## payments
+
 - [`payments.BankCardData`](../raw/base/payments-b.md#bankcarddata)
 - [`payments.CheckCanSendGiftResult`](../raw/base/payments-c.md#checkcansendgiftresult)
 - [`payments.CheckedGiftCode`](../raw/base/payments-c.md#checkedgiftcode)
@@ -636,6 +795,9 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`payments.UniqueStarGift`](../raw/base/payments-u.md#uniquestargift)
 - [`payments.UniqueStarGiftValueInfo`](../raw/base/payments-u.md#uniquestargiftvalueinfo)
 - [`payments.ValidatedRequestedInfo`](../raw/base/payments-v.md#validatedrequestedinfo)
+
+## phone
+
 - [`phone.ExportedGroupCallInvite`](../raw/base/phone-e.md#exportedgroupcallinvite)
 - [`phone.GroupCall`](../raw/base/phone-g.md#groupcall)
 - [`phone.GroupCallStars`](../raw/base/phone-g.md#groupcallstars)
@@ -644,21 +806,42 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`phone.GroupParticipants`](../raw/base/phone-g.md#groupparticipants)
 - [`phone.JoinAsPeers`](../raw/base/phone-j.md#joinaspeers)
 - [`phone.PhoneCall`](../raw/base/phone-p.md#phonecall)
+
+## photos
+
 - [`photos.Photo`](../raw/base/photos-p.md#photo)
 - [`photos.Photos`](../raw/base/photos-p.md#photos)
+
+## premium
+
 - [`premium.BoostsList`](../raw/base/premium-b.md#boostslist)
 - [`premium.BoostsStatus`](../raw/base/premium-b.md#boostsstatus)
 - [`premium.MyBoosts`](../raw/base/premium-m.md#myboosts)
+
+## smsjobs
+
 - [`smsjobs.EligibilityToJoin`](../raw/base/smsjobs-e.md#eligibilitytojoin)
 - [`smsjobs.Status`](../raw/base/smsjobs-s.md#status)
+
+## stats
+
 - [`stats.BroadcastStats`](../raw/base/stats-b.md#broadcaststats)
 - [`stats.MegagroupStats`](../raw/base/stats-m.md#megagroupstats)
 - [`stats.MessageStats`](../raw/base/stats-m.md#messagestats)
 - [`stats.PollStats`](../raw/base/stats-p.md#pollstats)
 - [`stats.PublicForwards`](../raw/base/stats-p.md#publicforwards)
 - [`stats.StoryStats`](../raw/base/stats-s.md#storystats)
+
+## stickers
+
 - [`stickers.SuggestedShortName`](../raw/base/stickers-s.md#suggestedshortname)
+
+## storage
+
 - [`storage.FileType`](../raw/base/storage-f.md#filetype)
+
+## stories
+
 - [`stories.Albums`](../raw/base/stories-a.md#albums)
 - [`stories.AllStories`](../raw/base/stories-a.md#allstories)
 - [`stories.CanSendStoryCount`](../raw/base/stories-c.md#cansendstorycount)
@@ -668,17 +851,32 @@ Symbols of `pyrogram.raw.base`, without that prefix: 690.
 - [`stories.StoryReactionsList`](../raw/base/stories-s.md#storyreactionslist)
 - [`stories.StoryViews`](../raw/base/stories-s.md#storyviews)
 - [`stories.StoryViewsList`](../raw/base/stories-s.md#storyviewslist)
+
+## toncenter
+
 - [`toncenter.ApiResponse`](../raw/base/toncenter-a.md#apiresponse)
 - [`toncenter.StreamingUrl`](../raw/base/toncenter-s.md#streamingurl)
+
+## updates
+
 - [`updates.ChannelDifference`](../raw/base/updates-c.md#channeldifference)
 - [`updates.Difference`](../raw/base/updates-d.md#difference)
 - [`updates.State`](../raw/base/updates-s.md#state)
+
+## upload
+
 - [`upload.CdnFile`](../raw/base/upload-c.md#cdnfile)
 - [`upload.File`](../raw/base/upload-f.md#file)
 - [`upload.WebFile`](../raw/base/upload-w.md#webfile)
+
+## users
+
 - [`users.SavedMusic`](../raw/base/users-s.md#savedmusic)
 - [`users.UserFull`](../raw/base/users-u.md#userfull)
 - [`users.Users`](../raw/base/users-u.md#users)
+
+## wallet
+
 - [`wallet.Card`](../raw/base/wallet-c.md#card)
 - [`wallet.CardSticker`](../raw/base/wallet-c.md#cardsticker)
 - [`wallet.EncryptedSecretPhrasePart`](../raw/base/wallet-e.md#encryptedsecretphrasepart)

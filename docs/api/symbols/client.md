@@ -2,7 +2,32 @@
 
 # API Manifest: pyrogram.Client
 
+## Contents
+
+- [A](#a)
+- [B](#b)
+- [C](#c)
+- [D](#d)
+- [E](#e)
+- [F](#f)
+- [G](#g)
+- [H](#h)
+- [I](#i)
+- [J](#j)
+- [L](#l)
+- [M](#m)
+- [O](#o)
+- [P](#p)
+- [R](#r)
+- [S](#s)
+- [T](#t)
+- [U](#u)
+- [V](#v)
+- [W](#w)
+
 Symbols of `pyrogram.Client`, without that prefix: 490.
+
+## A
 
 - [`accept_oauth_request`](../methods/auth/accept_oauth_request.md)
 - [`add_bot_secondary_username`](../methods/bots/add_bot_secondary_username.md)
@@ -33,9 +58,15 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`approve_suggested_post`](../methods/messages/approve_suggested_post.md)
 - [`archive_chats`](../methods/chats/archive_chats.md)
 - [`ask`](../methods/pyromod/ask.md)
+
+## B
+
 - [`ban_chat_member`](../methods/chats/ban_chat_member.md)
 - [`ban_community_member`](../methods/communities/ban_community_member.md)
 - [`block_user`](../methods/users/block_user.md)
+
+## C
+
 - [`change_cloud_password`](../methods/password/change_cloud_password.md)
 - [`change_web_browser_settings`](../methods/users/change_web_browser_settings.md)
 - [`check_bot_username`](../methods/bots/check_bot_username.md)
@@ -68,6 +99,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`create_text_composition_style`](../methods/messages/create_text_composition_style.md)
 - [`create_ton_connect_session`](../methods/wallet/create_ton_connect_session.md)
 - [`create_user_ton_wallet`](../methods/wallet/create_user_ton_wallet.md)
+
+## D
+
 - [`decline_all_chat_join_requests`](../methods/invite_links/decline_all_chat_join_requests.md)
 - [`decline_all_community_chat_requests`](../methods/communities/decline_all_community_chat_requests.md)
 - [`decline_chat_join_request`](../methods/invite_links/decline_chat_join_request.md)
@@ -109,6 +143,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`disconnect_ton_connect_session`](../methods/wallet/disconnect_ton_connect_session.md)
 - [`dismiss_web_token`](../methods/auth/dismiss_web_token.md)
 - [`download_media`](../methods/messages/download_media.md)
+
+## E
+
 - [`edit_chat_invite_link`](../methods/invite_links/edit_chat_invite_link.md)
 - [`edit_chat_welcome_message`](../methods/chats/edit_chat_welcome_message.md)
 - [`edit_ephemeral_message`](../methods/messages/edit_ephemeral_message.md)
@@ -139,6 +176,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`export_session_string`](../methods/utilities/export_session_string.md)
 - [`export_story_link`](../methods/users/export_story_link.md)
 - [`export_ton_wallet_secret_phrase`](../methods/wallet/export_ton_wallet_secret_phrase.md)
+
+## F
+
 - [`finish_firebase_pnv_login`](../methods/auth/finish_firebase_pnv_login.md)
 - [`firebase_pnv_sign_up`](../methods/auth/firebase_pnv_sign_up.md)
 - [`fix_rich_message_with_ai`](../methods/messages/fix_rich_message_with_ai.md)
@@ -146,6 +186,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`forward_media_group`](../methods/messages/forward_media_group.md)
 - [`forward_messages`](../methods/messages/forward_messages.md)
 - [`forward_story`](../methods/users/forward_story.md)
+
+## G
+
 - [`get_active_sessions`](../methods/auth/get_active_sessions.md)
 - [`get_address_ton_wallet`](../methods/wallet/get_address_ton_wallet.md)
 - [`get_all_stories`](../methods/users/get_all_stories.md)
@@ -267,19 +310,37 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`get_users`](../methods/users/get_users.md)
 - [`get_web_browser_settings`](../methods/users/get_web_browser_settings.md)
 - [`gift_premium_subscription`](../methods/payments/gift_premium_subscription.md)
+
+## H
+
 - [`hide_general_topic`](../methods/forums/hide_general_topic.md)
 - [`hide_gift`](../methods/payments/hide_gift.md)
+
+## I
+
 - [`import_contacts`](../methods/contacts/import_contacts.md)
 - [`init_firebase_pnv_login`](../methods/auth/init_firebase_pnv_login.md)
 - [`initialize`](../methods/auth/initialize.md)
 - [`invite_users_to_bot`](../methods/bots/invite_users_to_bot.md)
 - [`invoke`](../methods/advanced/invoke.md)
+
+## J
+
 - [`join_chat`](../methods/chats/join_chat.md)
+
+## L
+
 - [`leave_chat`](../methods/chats/leave_chat.md)
 - [`listen`](../methods/pyromod/listen.md)
 - [`listen_to_audio`](../methods/messages/listen_to_audio.md)
 - [`log_out`](../methods/auth/log_out.md)
+
+## M
+
 - [`mark_chat_unread`](../methods/chats/mark_chat_unread.md)
+
+## O
+
 - [`on_bot_business_connect`](../decorators/on_bot_business_connect.md)
 - [`on_bot_business_message`](../decorators/on_bot_business_message.md)
 - [`on_business_connected_bot`](../decorators/on_business_connected_bot.md)
@@ -319,10 +380,16 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`on_user_status`](../decorators/on_user_status.md)
 - [`on_user_subscription_updated`](../decorators/on_user_subscription_updated.md)
 - [`on_widget_query`](../decorators/on_widget_query.md)
+
+## P
+
 - [`pin_chat_message`](../methods/chats/pin_chat_message.md)
 - [`ping`](../methods/utilities/ping.md)
 - [`process_chat_protected_content_disable_request`](../methods/chats/process_chat_protected_content_disable_request.md)
 - [`promote_chat_member`](../methods/chats/promote_chat_member.md)
+
+## R
+
 - [`read_all_chat_poll_votes`](../methods/messages/read_all_chat_poll_votes.md)
 - [`read_business_message`](../methods/business/read_business_message.md)
 - [`read_chat_history`](../methods/messages/read_chat_history.md)
@@ -355,6 +422,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`revoke_chat_invite_link`](../methods/invite_links/revoke_chat_invite_link.md)
 - [`run`](../methods/utilities/run.md)
 - [`run_sync`](../methods/utilities/run_sync.md)
+
+## S
+
 - [`save_file`](../methods/advanced/save_file.md)
 - [`save_prepared_inline_message`](../methods/bots/save_prepared_inline_message.md)
 - [`save_prepared_keyboard_button`](../methods/bots/save_prepared_keyboard_button.md)
@@ -466,6 +536,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`stop_transmission`](../methods/utilities/stop_transmission.md)
 - [`stream_media`](../methods/messages/stream_media.md)
 - [`summarize_message`](../methods/messages/summarize_message.md)
+
+## T
+
 - [`terminate`](../methods/auth/terminate.md)
 - [`toggle_bot_username_is_active`](../methods/bots/toggle_bot_username_is_active.md)
 - [`transcribe_audio`](../methods/messages/transcribe_audio.md)
@@ -475,6 +548,9 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`translate_message_rich_message`](../methods/messages/translate_message_rich_message.md)
 - [`translate_message_text`](../methods/messages/translate_message_text.md)
 - [`translate_rich_message`](../methods/messages/translate_rich_message.md)
+
+## U
+
 - [`unarchive_chats`](../methods/chats/unarchive_chats.md)
 - [`unban_chat_member`](../methods/chats/unban_chat_member.md)
 - [`unban_community_member`](../methods/communities/unban_community_member.md)
@@ -489,8 +565,14 @@ Symbols of `pyrogram.Client`, without that prefix: 490.
 - [`update_profile`](../methods/users/update_profile.md)
 - [`upgrade_gift`](../methods/payments/upgrade_gift.md)
 - [`upload_sticker_file`](../methods/stickers/upload_sticker_file.md)
+
+## V
+
 - [`verify_chat`](../methods/bots/verify_chat.md)
 - [`verify_user`](../methods/bots/verify_user.md)
 - [`vote_poll`](../methods/messages/vote_poll.md)
+
+## W
+
 - [`wait_for_callback_query`](../methods/pyromod/wait_for_callback_query.md)
 - [`wait_for_message`](../methods/pyromod/wait_for_message.md)

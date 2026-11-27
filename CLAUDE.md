@@ -24,7 +24,9 @@ Pyrofork is a fork of Pyrogram kept on the latest Telegram API layer. Version: `
 | `docs/ai/reference/**` | source (`compiler/docs/ai_reference.py`) | `bash build-docs.sh generate` |
 
 `bash build-docs.sh check` fails when any of them is out of date, and validates every link of `README.md`,
-`AI_GUIDE.md` and `docs/`.
+`AI_GUIDE.md` and `docs/`. The site build of CI (`.github/workflows/pages.yml`: `tools/prepare_site.py`, then
+`zensical build --strict` with `requirements-docs.lock`) is stricter: pages in `docs/` can't link outside it (use a
+GitHub URL), and a page section over 32 KB of text breaks its search index, so split long lists with headings.
 
 ## Schema updates
 

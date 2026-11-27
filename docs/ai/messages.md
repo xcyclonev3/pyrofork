@@ -1,6 +1,6 @@
 # Peers, messages and files
 
-Part of the [AI guide](../../AI_GUIDE.md): peer ids and cache; formatting, keyboards, bots; downloads and uploads. When this page and the code disagree, the code is right: every step names its file.
+Part of the [AI guide](https://github.com/xcyclonev3/pyrofork/blob/main/AI_GUIDE.md): peer ids and cache; formatting, keyboards, bots; downloads and uploads. When this page and the code disagree, the code is right: every step names its file.
 
 ## 11. Peers, IDs and the peer cache
 

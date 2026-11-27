@@ -1,6 +1,6 @@
 # Lifecycle, authorization and storage
 
-Part of the [AI guide](../../AI_GUIDE.md): start/stop/restart/idle, login, sessions, storage backends. When this page and the code disagree, the code is right: every step names its file.
+Part of the [AI guide](https://github.com/xcyclonev3/pyrofork/blob/main/AI_GUIDE.md): start/stop/restart/idle, login, sessions, storage backends. When this page and the code disagree, the code is right: every step names its file.
 
 ## 6. Flow: lifecycle (start, stop, restart, run, idle)
 

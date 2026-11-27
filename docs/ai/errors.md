@@ -1,6 +1,6 @@
 # Errors and troubleshooting
 
-Part of the [AI guide](../../AI_GUIDE.md): the error classes; log line → cause → action. When this page and the code disagree, the code is right: every step names its file.
+Part of the [AI guide](https://github.com/xcyclonev3/pyrofork/blob/main/AI_GUIDE.md): the error classes; log line → cause → action. When this page and the code disagree, the code is right: every step names its file.
 
 ## 15. Errors
 

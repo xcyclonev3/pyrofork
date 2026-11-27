@@ -1,6 +1,6 @@
 # Concurrency, performance and durability
 
-Part of the [AI guide](../../AI_GUIDE.md): workers, locks, caches; what survives a crash. When this page and the code disagree, the code is right: every step names its file.
+Part of the [AI guide](https://github.com/xcyclonev3/pyrofork/blob/main/AI_GUIDE.md): workers, locks, caches; what survives a crash. When this page and the code disagree, the code is right: every step names its file.
 
 ## 16. Concurrency and performance
 

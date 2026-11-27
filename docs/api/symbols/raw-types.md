@@ -2,7 +2,61 @@
 
 # API Manifest: pyrogram.raw.types
 
+## Contents
+
+- [A](#a)
+- [B](#b)
+- [C](#c)
+- [D](#d)
+- [E](#e)
+- [F](#f)
+- [G](#g)
+- [H](#h)
+- [I](#i)
+- [J](#j)
+- [K](#k)
+- [L](#l)
+- [M](#m)
+- [N](#n)
+- [O](#o)
+- [P](#p)
+- [Q](#q)
+- [R](#r)
+- [S](#s)
+- [T](#t)
+- [U](#u)
+- [V](#v)
+- [W](#w)
+- [account](#account)
+- [aicompose](#aicompose)
+- [auth](#auth)
+- [bots](#bots)
+- [channels](#channels)
+- [chatlists](#chatlists)
+- [communities](#communities)
+- [contacts](#contacts)
+- [ephemeral](#ephemeral)
+- [fragment](#fragment)
+- [help](#help)
+- [messages](#messages)
+- [payments](#payments)
+- [phone](#phone)
+- [photos](#photos)
+- [premium](#premium)
+- [smsjobs](#smsjobs)
+- [stats](#stats)
+- [stickers](#stickers)
+- [storage](#storage)
+- [stories](#stories)
+- [toncenter](#toncenter)
+- [updates](#updates)
+- [upload](#upload)
+- [users](#users)
+- [wallet](#wallet)
+
 Symbols of `pyrogram.raw.types`, without that prefix: 1791.
+
+## A
 
 - [`AccessPointRule`](../raw/types/root-a.md#accesspointrule)
 - [`AccountDaysTTL`](../raw/types/root-a.md#accountdaysttl)
@@ -27,6 +81,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`AutoSaveSettings`](../raw/types/account-a.md#autosavesettings)
 - [`AvailableEffect`](../raw/types/root-a.md#availableeffect)
 - [`AvailableReaction`](../raw/types/root-a.md#availablereaction)
+
+## B
+
 - [`BadMsgNotification`](../raw/types/root-b.md#badmsgnotification)
 - [`BadServerSalt`](../raw/types/root-b.md#badserversalt)
 - [`BankCardOpenUrl`](../raw/types/root-b.md#bankcardopenurl)
@@ -87,6 +144,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`ButtonTypeRequestPhone`](../raw/types/root-b.md#buttontyperequestphone)
 - [`ButtonTypeRequestPoll`](../raw/types/root-b.md#buttontyperequestpoll)
 - [`ButtonTypeSimpleWebView`](../raw/types/root-b.md#buttontypesimplewebview)
+
+## C
+
 - [`CdnConfig`](../raw/types/root-c.md#cdnconfig)
 - [`CdnPublicKey`](../raw/types/root-c.md#cdnpublickey)
 - [`Channel`](../raw/types/root-c.md#channel)
@@ -204,6 +264,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`ContactBirthday`](../raw/types/root-c.md#contactbirthday)
 - [`ContactStatus`](../raw/types/root-c.md#contactstatus)
 - [`CurrencyRate`](../raw/types/root-c.md#currencyrate)
+
+## D
+
 - [`DataJSON`](../raw/types/root-d.md#datajson)
 - [`DcOption`](../raw/types/root-d.md#dcoption)
 - [`DefaultHistoryTTL`](../raw/types/root-d.md#defaulthistoryttl)
@@ -238,6 +301,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`DocumentEmpty`](../raw/types/root-d.md#documentempty)
 - [`DraftMessage`](../raw/types/root-d.md#draftmessage)
 - [`DraftMessageEmpty`](../raw/types/root-d.md#draftmessageempty)
+
+## E
+
 - [`EmailVerificationApple`](../raw/types/root-e.md#emailverificationapple)
 - [`EmailVerificationCode`](../raw/types/root-e.md#emailverificationcode)
 - [`EmailVerificationGoogle`](../raw/types/root-e.md#emailverificationgoogle)
@@ -272,6 +338,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`ExportedMessageLink`](../raw/types/root-e.md#exportedmessagelink)
 - [`ExportedNoPaidMessagesToken`](../raw/types/root-e.md#exportednopaidmessagestoken)
 - [`ExportedStoryLink`](../raw/types/root-e.md#exportedstorylink)
+
+## F
+
 - [`FactCheck`](../raw/types/root-f.md#factcheck)
 - [`FileHash`](../raw/types/root-f.md#filehash)
 - [`Folder`](../raw/types/root-f.md#folder)
@@ -279,6 +348,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`ForumTopic`](../raw/types/root-f.md#forumtopic)
 - [`ForumTopicDeleted`](../raw/types/root-f.md#forumtopicdeleted)
 - [`FoundStory`](../raw/types/root-f.md#foundstory)
+
+## G
+
 - [`Game`](../raw/types/root-g.md#game)
 - [`GeoPoint`](../raw/types/root-g.md#geopoint)
 - [`GeoPointAddress`](../raw/types/root-g.md#geopointaddress)
@@ -292,8 +364,14 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`GroupCallParticipantVideo`](../raw/types/root-g.md#groupcallparticipantvideo)
 - [`GroupCallParticipantVideoSourceGroup`](../raw/types/root-g.md#groupcallparticipantvideosourcegroup)
 - [`GroupCallStreamChannel`](../raw/types/root-g.md#groupcallstreamchannel)
+
+## H
+
 - [`HighScore`](../raw/types/root-h.md#highscore)
 - [`HttpWait`](../raw/types/root-h.md#httpwait)
+
+## I
+
 - [`ImportedContact`](../raw/types/root-i.md#importedcontact)
 - [`InlineBotSwitchPM`](../raw/types/root-i.md#inlinebotswitchpm)
 - [`InlineBotWebView`](../raw/types/root-i.md#inlinebotwebview)
@@ -588,6 +666,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`Invoice`](../raw/types/root-i.md#invoice)
 - [`IpPort`](../raw/types/root-i.md#ipport)
 - [`IpPortSecret`](../raw/types/root-i.md#ipportsecret)
+
+## J
+
 - [`JoinChatBotResultApproved`](../raw/types/root-j.md#joinchatbotresultapproved)
 - [`JoinChatBotResultDeclined`](../raw/types/root-j.md#joinchatbotresultdeclined)
 - [`JoinChatBotResultQueued`](../raw/types/root-j.md#joinchatbotresultqueued)
@@ -599,17 +680,26 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`JsonObject`](../raw/types/root-j.md#jsonobject)
 - [`JsonObjectValue`](../raw/types/root-j.md#jsonobjectvalue)
 - [`JsonString`](../raw/types/root-j.md#jsonstring)
+
+## K
+
 - [`KeyboardButton`](../raw/types/root-k.md#keyboardbutton)
 - [`KeyboardButtonRow`](../raw/types/root-k.md#keyboardbuttonrow)
 - [`KeyboardButtonStyle`](../raw/types/root-k.md#keyboardbuttonstyle)
 - [`KeyboardInlineButton`](../raw/types/root-k.md#keyboardinlinebutton)
 - [`KeyboardInlineButtonRow`](../raw/types/root-k.md#keyboardinlinebuttonrow)
+
+## L
+
 - [`LabeledPrice`](../raw/types/root-l.md#labeledprice)
 - [`LangPackDifference`](../raw/types/root-l.md#langpackdifference)
 - [`LangPackLanguage`](../raw/types/root-l.md#langpacklanguage)
 - [`LangPackString`](../raw/types/root-l.md#langpackstring)
 - [`LangPackStringDeleted`](../raw/types/root-l.md#langpackstringdeleted)
 - [`LangPackStringPluralized`](../raw/types/root-l.md#langpackstringpluralized)
+
+## M
+
 - [`MaskCoords`](../raw/types/root-m.md#maskcoords)
 - [`MediaAreaChannelPost`](../raw/types/root-m.md#mediaareachannelpost)
 - [`MediaAreaCoordinates`](../raw/types/root-m.md#mediaareacoordinates)
@@ -767,6 +857,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`MsgsStateInfo`](../raw/types/root-m.md#msgsstateinfo)
 - [`MsgsStateReq`](../raw/types/root-m.md#msgsstatereq)
 - [`MyBoost`](../raw/types/root-m.md#myboost)
+
+## N
+
 - [`NearestDc`](../raw/types/root-n.md#nearestdc)
 - [`NewSessionCreated`](../raw/types/root-n.md#newsessioncreated)
 - [`NotificationSoundDefault`](../raw/types/root-n.md#notificationsounddefault)
@@ -779,6 +872,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`NotifyForumTopic`](../raw/types/root-n.md#notifyforumtopic)
 - [`NotifyPeer`](../raw/types/root-n.md#notifypeer)
 - [`NotifyUsers`](../raw/types/root-n.md#notifyusers)
+
+## O
+
 - [`OnrampAvailability`](../raw/types/root-o.md#onrampavailability)
 - [`OnrampLimits`](../raw/types/root-o.md#onramplimits)
 - [`OnrampMethodAvailability`](../raw/types/root-o.md#onrampmethodavailability)
@@ -786,6 +882,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`OnrampQuote`](../raw/types/root-o.md#onrampquote)
 - [`OnrampSession`](../raw/types/root-o.md#onrampsession)
 - [`OutboxReadDate`](../raw/types/root-o.md#outboxreaddate)
+
+## P
+
 - [`PQInnerData`](../raw/types/root-p.md#pqinnerdata)
 - [`PQInnerDataDc`](../raw/types/root-p.md#pqinnerdatadc)
 - [`PQInnerDataTemp`](../raw/types/root-p.md#pqinnerdatatemp)
@@ -933,7 +1032,13 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`ProfileTabVoice`](../raw/types/root-p.md#profiletabvoice)
 - [`PublicForwardMessage`](../raw/types/root-p.md#publicforwardmessage)
 - [`PublicForwardStory`](../raw/types/root-p.md#publicforwardstory)
+
+## Q
+
 - [`QuickReply`](../raw/types/root-q.md#quickreply)
+
+## R
+
 - [`ReactionCount`](../raw/types/root-r.md#reactioncount)
 - [`ReactionCustomEmoji`](../raw/types/root-r.md#reactioncustomemoji)
 - [`ReactionEmoji`](../raw/types/root-r.md#reactionemoji)
@@ -976,6 +1081,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`RpcAnswerUnknown`](../raw/types/root-r.md#rpcanswerunknown)
 - [`RpcError`](../raw/types/root-r.md#rpcerror)
 - [`RpcResult`](../raw/types/root-r.md#rpcresult)
+
+## S
+
 - [`SavedDialog`](../raw/types/root-s.md#saveddialog)
 - [`SavedPhoneContact`](../raw/types/root-s.md#savedphonecontact)
 - [`SavedReactionTag`](../raw/types/root-s.md#savedreactiontag)
@@ -1132,6 +1240,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`StoryViewPublicRepost`](../raw/types/root-s.md#storyviewpublicrepost)
 - [`StoryViews`](../raw/types/stories-s.md#storyviews)
 - [`SuggestedPost`](../raw/types/root-s.md#suggestedpost)
+
+## T
+
 - [`TextAnchor`](../raw/types/root-t.md#textanchor)
 - [`TextAutoEmail`](../raw/types/root-t.md#textautoemail)
 - [`TextAutoPhone`](../raw/types/root-t.md#textautophone)
@@ -1188,6 +1299,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`TopPeerCategoryPeers`](../raw/types/root-t.md#toppeercategorypeers)
 - [`TopPeerCategoryPhoneCalls`](../raw/types/root-t.md#toppeercategoryphonecalls)
 - [`TranscriptionModel`](../raw/types/root-t.md#transcriptionmodel)
+
+## U
+
 - [`UpdateAiComposeTones`](../raw/types/root-u.md#updateaicomposetones)
 - [`UpdateAttachMenuBots`](../raw/types/root-u.md#updateattachmenubots)
 - [`UpdateAutoSaveSettings`](../raw/types/root-u.md#updateautosavesettings)
@@ -1387,9 +1501,15 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`UserStatusRecently`](../raw/types/root-u.md#userstatusrecently)
 - [`UserWallet`](../raw/types/root-u.md#userwallet)
 - [`Username`](../raw/types/root-u.md#username)
+
+## V
+
 - [`VideoSize`](../raw/types/root-v.md#videosize)
 - [`VideoSizeEmojiMarkup`](../raw/types/root-v.md#videosizeemojimarkup)
 - [`VideoSizeStickerMarkup`](../raw/types/root-v.md#videosizestickermarkup)
+
+## W
+
 - [`WallPaper`](../raw/types/root-w.md#wallpaper)
 - [`WallPaperNoFile`](../raw/types/root-w.md#wallpapernofile)
 - [`WallPaperSettings`](../raw/types/root-w.md#wallpapersettings)
@@ -1433,6 +1553,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`WidgetQueryTypeData`](../raw/types/root-w.md#widgetquerytypedata)
 - [`WidgetQueryTypeSentTransaction`](../raw/types/root-w.md#widgetquerytypesenttransaction)
 - [`WidgetQueryTypeSignData`](../raw/types/root-w.md#widgetquerytypesigndata)
+
+## account
+
 - [`account.AuthorizationForm`](../raw/types/account-a.md#authorizationform)
 - [`account.Authorizations`](../raw/types/account-a.md#authorizations)
 - [`account.AutoDownloadSettings`](../raw/types/account-a.md#autodownloadsettings)
@@ -1473,8 +1596,14 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`account.WebAuthorizations`](../raw/types/account-w.md#webauthorizations)
 - [`account.WebBrowserSettings`](../raw/types/account-w.md#webbrowsersettings)
 - [`account.WebBrowserSettingsNotModified`](../raw/types/account-w.md#webbrowsersettingsnotmodified)
+
+## aicompose
+
 - [`aicompose.Tones`](../raw/types/aicompose-t.md#tones)
 - [`aicompose.TonesNotModified`](../raw/types/aicompose-t.md#tonesnotmodified)
+
+## auth
+
 - [`auth.Authorization`](../raw/types/auth-a.md#authorization)
 - [`auth.AuthorizationSignUpRequired`](../raw/types/auth-a.md#authorizationsignuprequired)
 - [`auth.CodeTypeCall`](../raw/types/auth-c.md#codetypecall)
@@ -1504,12 +1633,18 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`auth.SentCodeTypeSms`](../raw/types/auth-s.md#sentcodetypesms)
 - [`auth.SentCodeTypeSmsPhrase`](../raw/types/auth-s.md#sentcodetypesmsphrase)
 - [`auth.SentCodeTypeSmsWord`](../raw/types/auth-s.md#sentcodetypesmsword)
+
+## bots
+
 - [`bots.AccessSettings`](../raw/types/bots-a.md#accesssettings)
 - [`bots.BotInfo`](../raw/types/bots-b.md#botinfo)
 - [`bots.ExportedBotToken`](../raw/types/bots-e.md#exportedbottoken)
 - [`bots.PopularAppBots`](../raw/types/bots-p.md#popularappbots)
 - [`bots.PreviewInfo`](../raw/types/bots-p.md#previewinfo)
 - [`bots.RequestedButton`](../raw/types/bots-r.md#requestedbutton)
+
+## channels
+
 - [`channels.AdminLogResults`](../raw/types/channels-a.md#adminlogresults)
 - [`channels.ChannelParticipant`](../raw/types/channels-c.md#channelparticipant)
 - [`channels.ChannelParticipants`](../raw/types/channels-c.md#channelparticipants)
@@ -1518,13 +1653,22 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`channels.SponsoredMessageReportResultAdsHidden`](../raw/types/channels-s.md#sponsoredmessagereportresultadshidden)
 - [`channels.SponsoredMessageReportResultChooseOption`](../raw/types/channels-s.md#sponsoredmessagereportresultchooseoption)
 - [`channels.SponsoredMessageReportResultReported`](../raw/types/channels-s.md#sponsoredmessagereportresultreported)
+
+## chatlists
+
 - [`chatlists.ChatlistInvite`](../raw/types/chatlists-c.md#chatlistinvite)
 - [`chatlists.ChatlistInviteAlready`](../raw/types/chatlists-c.md#chatlistinvitealready)
 - [`chatlists.ChatlistUpdates`](../raw/types/chatlists-c.md#chatlistupdates)
 - [`chatlists.ExportedChatlistInvite`](../raw/types/chatlists-e.md#exportedchatlistinvite)
 - [`chatlists.ExportedInvites`](../raw/types/chatlists-e.md#exportedinvites)
+
+## communities
+
 - [`communities.ParticipantJoinedChats`](../raw/types/communities-p.md#participantjoinedchats)
 - [`communities.PeerLinkRequests`](../raw/types/communities-p.md#peerlinkrequests)
+
+## contacts
+
 - [`contacts.Blocked`](../raw/types/contacts-b.md#blocked)
 - [`contacts.BlockedSlice`](../raw/types/contacts-b.md#blockedslice)
 - [`contacts.ContactBirthdays`](../raw/types/contacts-c.md#contactbirthdays)
@@ -1538,9 +1682,18 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`contacts.TopPeers`](../raw/types/contacts-t.md#toppeers)
 - [`contacts.TopPeersDisabled`](../raw/types/contacts-t.md#toppeersdisabled)
 - [`contacts.TopPeersNotModified`](../raw/types/contacts-t.md#toppeersnotmodified)
+
+## ephemeral
+
 - [`ephemeral.WelcomeMessages`](../raw/types/ephemeral-w.md#welcomemessages)
 - [`ephemeral.WelcomeMessagesNotModified`](../raw/types/ephemeral-w.md#welcomemessagesnotmodified)
+
+## fragment
+
 - [`fragment.CollectibleInfo`](../raw/types/fragment-c.md#collectibleinfo)
+
+## help
+
 - [`help.AppConfig`](../raw/types/help-a.md#appconfig)
 - [`help.AppConfigNotModified`](../raw/types/help-a.md#appconfignotmodified)
 - [`help.AppUpdate`](../raw/types/help-a.md#appupdate)
@@ -1573,6 +1726,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`help.TimezonesListNotModified`](../raw/types/help-t.md#timezoneslistnotmodified)
 - [`help.UserInfo`](../raw/types/help-u.md#userinfo)
 - [`help.UserInfoEmpty`](../raw/types/help-u.md#userinfoempty)
+
+## messages
+
 - [`messages.AffectedFoundMessages`](../raw/types/messages-a.md#affectedfoundmessages)
 - [`messages.AffectedHistory`](../raw/types/messages-a.md#affectedhistory)
 - [`messages.AffectedMessages`](../raw/types/messages-a.md#affectedmessages)
@@ -1672,6 +1828,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`messages.WebPagePreview`](../raw/types/messages-w.md#webpagepreview)
 - [`messages.WidgetPublicData`](../raw/types/messages-w.md#widgetpublicdata)
 - [`messages.WidgetPublicDataNotModified`](../raw/types/messages-w.md#widgetpublicdatanotmodified)
+
+## payments
+
 - [`payments.BankCardData`](../raw/types/payments-b.md#bankcarddata)
 - [`payments.CheckCanSendGiftResultFail`](../raw/types/payments-c.md#checkcansendgiftresultfail)
 - [`payments.CheckCanSendGiftResultOk`](../raw/types/payments-c.md#checkcansendgiftresultok)
@@ -1716,6 +1875,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`payments.UniqueStarGift`](../raw/types/payments-u.md#uniquestargift)
 - [`payments.UniqueStarGiftValueInfo`](../raw/types/payments-u.md#uniquestargiftvalueinfo)
 - [`payments.ValidatedRequestedInfo`](../raw/types/payments-v.md#validatedrequestedinfo)
+
+## phone
+
 - [`phone.ExportedGroupCallInvite`](../raw/types/phone-e.md#exportedgroupcallinvite)
 - [`phone.GroupCall`](../raw/types/phone-g.md#groupcall)
 - [`phone.GroupCallStars`](../raw/types/phone-g.md#groupcallstars)
@@ -1724,21 +1886,39 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`phone.GroupParticipants`](../raw/types/phone-g.md#groupparticipants)
 - [`phone.JoinAsPeers`](../raw/types/phone-j.md#joinaspeers)
 - [`phone.PhoneCall`](../raw/types/phone-p.md#phonecall)
+
+## photos
+
 - [`photos.Photo`](../raw/types/photos-p.md#photo)
 - [`photos.Photos`](../raw/types/photos-p.md#photos)
 - [`photos.PhotosSlice`](../raw/types/photos-p.md#photosslice)
+
+## premium
+
 - [`premium.BoostsList`](../raw/types/premium-b.md#boostslist)
 - [`premium.BoostsStatus`](../raw/types/premium-b.md#boostsstatus)
 - [`premium.MyBoosts`](../raw/types/premium-m.md#myboosts)
+
+## smsjobs
+
 - [`smsjobs.EligibleToJoin`](../raw/types/smsjobs-e.md#eligibletojoin)
 - [`smsjobs.Status`](../raw/types/smsjobs-s.md#status)
+
+## stats
+
 - [`stats.BroadcastStats`](../raw/types/stats-b.md#broadcaststats)
 - [`stats.MegagroupStats`](../raw/types/stats-m.md#megagroupstats)
 - [`stats.MessageStats`](../raw/types/stats-m.md#messagestats)
 - [`stats.PollStats`](../raw/types/stats-p.md#pollstats)
 - [`stats.PublicForwards`](../raw/types/stats-p.md#publicforwards)
 - [`stats.StoryStats`](../raw/types/stats-s.md#storystats)
+
+## stickers
+
 - [`stickers.SuggestedShortName`](../raw/types/stickers-s.md#suggestedshortname)
+
+## storage
+
 - [`storage.FileGif`](../raw/types/storage-f.md#filegif)
 - [`storage.FileJpeg`](../raw/types/storage-f.md#filejpeg)
 - [`storage.FileMov`](../raw/types/storage-f.md#filemov)
@@ -1749,6 +1929,9 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`storage.FilePng`](../raw/types/storage-f.md#filepng)
 - [`storage.FileUnknown`](../raw/types/storage-f.md#fileunknown)
 - [`storage.FileWebp`](../raw/types/storage-f.md#filewebp)
+
+## stories
+
 - [`stories.Albums`](../raw/types/stories-a.md#albums)
 - [`stories.AlbumsNotModified`](../raw/types/stories-a.md#albumsnotmodified)
 - [`stories.AllStories`](../raw/types/stories-a.md#allstories)
@@ -1760,8 +1943,14 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`stories.StoryReactionsList`](../raw/types/stories-s.md#storyreactionslist)
 - [`stories.StoryViews`](../raw/types/stories-s.md#storyviews)
 - [`stories.StoryViewsList`](../raw/types/stories-s.md#storyviewslist)
+
+## toncenter
+
 - [`toncenter.ApiResponse`](../raw/types/toncenter-a.md#apiresponse)
 - [`toncenter.StreamingUrl`](../raw/types/toncenter-s.md#streamingurl)
+
+## updates
+
 - [`updates.ChannelDifference`](../raw/types/updates-c.md#channeldifference)
 - [`updates.ChannelDifferenceEmpty`](../raw/types/updates-c.md#channeldifferenceempty)
 - [`updates.ChannelDifferenceTooLong`](../raw/types/updates-c.md#channeldifferencetoolong)
@@ -1770,16 +1959,25 @@ Symbols of `pyrogram.raw.types`, without that prefix: 1791.
 - [`updates.DifferenceSlice`](../raw/types/updates-d.md#differenceslice)
 - [`updates.DifferenceTooLong`](../raw/types/updates-d.md#differencetoolong)
 - [`updates.State`](../raw/types/updates-s.md#state)
+
+## upload
+
 - [`upload.CdnFile`](../raw/types/upload-c.md#cdnfile)
 - [`upload.CdnFileReuploadNeeded`](../raw/types/upload-c.md#cdnfilereuploadneeded)
 - [`upload.File`](../raw/types/upload-f.md#file)
 - [`upload.FileCdnRedirect`](../raw/types/upload-f.md#filecdnredirect)
 - [`upload.WebFile`](../raw/types/upload-w.md#webfile)
+
+## users
+
 - [`users.SavedMusic`](../raw/types/users-s.md#savedmusic)
 - [`users.SavedMusicNotModified`](../raw/types/users-s.md#savedmusicnotmodified)
 - [`users.UserFull`](../raw/types/users-u.md#userfull)
 - [`users.Users`](../raw/types/users-u.md#users)
 - [`users.UsersSlice`](../raw/types/users-u.md#usersslice)
+
+## wallet
+
 - [`wallet.Card`](../raw/types/wallet-c.md#card)
 - [`wallet.CardSticker`](../raw/types/wallet-c.md#cardsticker)
 - [`wallet.EncryptedSecretPhrasePart`](../raw/types/wallet-e.md#encryptedsecretphrasepart)

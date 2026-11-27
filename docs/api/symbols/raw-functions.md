@@ -2,11 +2,56 @@
 
 # API Manifest: pyrogram.raw.functions
 
+## Contents
+
+- [D](#d)
+- [G](#g)
+- [I](#i)
+- [P](#p)
+- [R](#r)
+- [S](#s)
+- [account](#account)
+- [aicompose](#aicompose)
+- [auth](#auth)
+- [bots](#bots)
+- [channels](#channels)
+- [chatlists](#chatlists)
+- [communities](#communities)
+- [contacts](#contacts)
+- [contest](#contest)
+- [ephemeral](#ephemeral)
+- [folders](#folders)
+- [fragment](#fragment)
+- [help](#help)
+- [langpack](#langpack)
+- [messages](#messages)
+- [payments](#payments)
+- [phone](#phone)
+- [photos](#photos)
+- [premium](#premium)
+- [smsjobs](#smsjobs)
+- [stats](#stats)
+- [stickers](#stickers)
+- [stories](#stories)
+- [toncenter](#toncenter)
+- [updates](#updates)
+- [upload](#upload)
+- [users](#users)
+- [wallet](#wallet)
+
 Symbols of `pyrogram.raw.functions`, without that prefix: 890.
+
+## D
 
 - [`DestroyAuthKey`](../raw/functions/root-d.md#destroyauthkey)
 - [`DestroySession`](../raw/functions/root-d.md#destroysession)
+
+## G
+
 - [`GetFutureSalts`](../raw/functions/root-g.md#getfuturesalts)
+
+## I
+
 - [`InitConnection`](../raw/functions/root-i.md#initconnection)
 - [`InvokeAfterMsg`](../raw/functions/root-i.md#invokeaftermsg)
 - [`InvokeAfterMsgs`](../raw/functions/root-i.md#invokeaftermsgs)
@@ -18,13 +63,25 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`InvokeWithReCaptcha`](../raw/functions/root-i.md#invokewithrecaptcha)
 - [`InvokeWithTakeout`](../raw/functions/root-i.md#invokewithtakeout)
 - [`InvokeWithoutUpdates`](../raw/functions/root-i.md#invokewithoutupdates)
+
+## P
+
 - [`Ping`](../raw/functions/root-p.md#ping)
 - [`PingDelayDisconnect`](../raw/functions/root-p.md#pingdelaydisconnect)
+
+## R
+
 - [`ReqDHParams`](../raw/functions/root-r.md#reqdhparams)
 - [`ReqPq`](../raw/functions/root-r.md#reqpq)
 - [`ReqPqMulti`](../raw/functions/root-r.md#reqpqmulti)
 - [`RpcDropAnswer`](../raw/functions/root-r.md#rpcdropanswer)
+
+## S
+
 - [`SetClientDHParams`](../raw/functions/root-s.md#setclientdhparams)
+
+## account
+
 - [`account.AcceptAuthorization`](../raw/functions/account-a.md#acceptauthorization)
 - [`account.CancelPasswordEmail`](../raw/functions/account-c.md#cancelpasswordemail)
 - [`account.ChangeAuthorizationSettings`](../raw/functions/account-c.md#changeauthorizationsettings)
@@ -153,6 +210,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`account.UploadWallPaper`](../raw/functions/account-u.md#uploadwallpaper)
 - [`account.VerifyEmail`](../raw/functions/account-v.md#verifyemail)
 - [`account.VerifyPhone`](../raw/functions/account-v.md#verifyphone)
+
+## aicompose
+
 - [`aicompose.CreateTone`](../raw/functions/aicompose-c.md#createtone)
 - [`aicompose.DeleteTone`](../raw/functions/aicompose-d.md#deletetone)
 - [`aicompose.GetTone`](../raw/functions/aicompose-g.md#gettone)
@@ -161,6 +221,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`aicompose.SaveTone`](../raw/functions/aicompose-s.md#savetone)
 - [`aicompose.SetChatStyle`](../raw/functions/aicompose-s.md#setchatstyle)
 - [`aicompose.UpdateTone`](../raw/functions/aicompose-u.md#updatetone)
+
+## auth
+
 - [`auth.AcceptLoginToken`](../raw/functions/auth-a.md#acceptlogintoken)
 - [`auth.BindTempAuthKey`](../raw/functions/auth-b.md#bindtempauthkey)
 - [`auth.CancelCode`](../raw/functions/auth-c.md#cancelcode)
@@ -191,6 +254,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`auth.SendCode`](../raw/functions/auth-s.md#sendcode)
 - [`auth.SignIn`](../raw/functions/auth-s.md#signin)
 - [`auth.SignUp`](../raw/functions/auth-s.md#signup)
+
+## bots
+
 - [`bots.AddPreviewMedia`](../raw/functions/bots-a.md#addpreviewmedia)
 - [`bots.AddUsername`](../raw/functions/bots-a.md#addusername)
 - [`bots.AllowSendMessage`](../raw/functions/bots-a.md#allowsendmessage)
@@ -232,6 +298,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`bots.ToggleUsername`](../raw/functions/bots-t.md#toggleusername)
 - [`bots.UpdateStarRefProgram`](../raw/functions/bots-u.md#updatestarrefprogram)
 - [`bots.UpdateUserEmojiStatus`](../raw/functions/bots-u.md#updateuseremojistatus)
+
+## channels
+
 - [`channels.CheckSearchPostsFlood`](../raw/functions/channels-c.md#checksearchpostsflood)
 - [`channels.CheckUsername`](../raw/functions/channels-c.md#checkusername)
 - [`channels.ConvertToGigagroup`](../raw/functions/channels-c.md#converttogigagroup)
@@ -290,6 +359,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`channels.UpdateEmojiStatus`](../raw/functions/channels-u.md#updateemojistatus)
 - [`channels.UpdatePaidMessagesPrice`](../raw/functions/channels-u.md#updatepaidmessagesprice)
 - [`channels.UpdateUsername`](../raw/functions/channels-u.md#updateusername)
+
+## chatlists
+
 - [`chatlists.CheckChatlistInvite`](../raw/functions/chatlists-c.md#checkchatlistinvite)
 - [`chatlists.DeleteExportedInvite`](../raw/functions/chatlists-d.md#deleteexportedinvite)
 - [`chatlists.EditExportedInvite`](../raw/functions/chatlists-e.md#editexportedinvite)
@@ -301,6 +373,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`chatlists.JoinChatlistInvite`](../raw/functions/chatlists-j.md#joinchatlistinvite)
 - [`chatlists.JoinChatlistUpdates`](../raw/functions/chatlists-j.md#joinchatlistupdates)
 - [`chatlists.LeaveChatlist`](../raw/functions/chatlists-l.md#leavechatlist)
+
+## communities
+
 - [`communities.Create`](../raw/functions/communities-c.md#create)
 - [`communities.GetJoinedCommunities`](../raw/functions/communities-g.md#getjoinedcommunities)
 - [`communities.GetParticipantJoinedChats`](../raw/functions/communities-g.md#getparticipantjoinedchats)
@@ -310,6 +385,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`communities.ToggleParticipantBanned`](../raw/functions/communities-t.md#toggleparticipantbanned)
 - [`communities.TogglePeerLink`](../raw/functions/communities-t.md#togglepeerlink)
 - [`communities.TogglePeerLinkRequestApproval`](../raw/functions/communities-t.md#togglepeerlinkrequestapproval)
+
+## contacts
+
 - [`contacts.AcceptContact`](../raw/functions/contacts-a.md#acceptcontact)
 - [`contacts.AddContact`](../raw/functions/contacts-a.md#addcontact)
 - [`contacts.Block`](../raw/functions/contacts-b.md#block)
@@ -340,7 +418,13 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`contacts.ToggleTopPeers`](../raw/functions/contacts-t.md#toggletoppeers)
 - [`contacts.Unblock`](../raw/functions/contacts-u.md#unblock)
 - [`contacts.UpdateContactNote`](../raw/functions/contacts-u.md#updatecontactnote)
+
+## contest
+
 - [`contest.SaveDeveloperInfo`](../raw/functions/contest-s.md#savedeveloperinfo)
+
+## ephemeral
+
 - [`ephemeral.DeleteAllWelcomeMessages`](../raw/functions/ephemeral-d.md#deleteallwelcomemessages)
 - [`ephemeral.DeleteMessage`](../raw/functions/ephemeral-d.md#deletemessage)
 - [`ephemeral.DeleteWelcomeMessage`](../raw/functions/ephemeral-d.md#deletewelcomemessage)
@@ -349,8 +433,17 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`ephemeral.GetWelcomeMessages`](../raw/functions/ephemeral-g.md#getwelcomemessages)
 - [`ephemeral.ReportMessage`](../raw/functions/ephemeral-r.md#reportmessage)
 - [`ephemeral.SendMessage`](../raw/functions/ephemeral-s.md#sendmessage)
+
+## folders
+
 - [`folders.EditPeerFolders`](../raw/functions/folders-e.md#editpeerfolders)
+
+## fragment
+
 - [`fragment.GetCollectibleInfo`](../raw/functions/fragment-g.md#getcollectibleinfo)
+
+## help
+
 - [`help.AcceptTermsOfService`](../raw/functions/help-a.md#accepttermsofservice)
 - [`help.DismissSuggestion`](../raw/functions/help-d.md#dismisssuggestion)
 - [`help.EditUserInfo`](../raw/functions/help-e.md#edituserinfo)
@@ -376,11 +469,17 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`help.HidePromoData`](../raw/functions/help-h.md#hidepromodata)
 - [`help.SaveAppLog`](../raw/functions/help-s.md#saveapplog)
 - [`help.SetBotUpdatesStatus`](../raw/functions/help-s.md#setbotupdatesstatus)
+
+## langpack
+
 - [`langpack.GetDifference`](../raw/functions/langpack-g.md#getdifference)
 - [`langpack.GetLangPack`](../raw/functions/langpack-g.md#getlangpack)
 - [`langpack.GetLanguage`](../raw/functions/langpack-g.md#getlanguage)
 - [`langpack.GetLanguages`](../raw/functions/langpack-g.md#getlanguages)
 - [`langpack.GetStrings`](../raw/functions/langpack-g.md#getstrings)
+
+## messages
+
 - [`messages.AcceptEncryption`](../raw/functions/messages-a.md#acceptencryption)
 - [`messages.AcceptUrlAuth`](../raw/functions/messages-a.md#accepturlauth)
 - [`messages.AddChatUser`](../raw/functions/messages-a.md#addchatuser)
@@ -652,6 +751,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`messages.UploadImportedMedia`](../raw/functions/messages-u.md#uploadimportedmedia)
 - [`messages.UploadMedia`](../raw/functions/messages-u.md#uploadmedia)
 - [`messages.ViewSponsoredMessage`](../raw/functions/messages-v.md#viewsponsoredmessage)
+
+## payments
+
 - [`payments.AcceptStarGiftOnchainOffer`](../raw/functions/payments-a.md#acceptstargiftonchainoffer)
 - [`payments.ApplyGiftCode`](../raw/functions/payments-a.md#applygiftcode)
 - [`payments.AssignAppStoreTransaction`](../raw/functions/payments-a.md#assignappstoretransaction)
@@ -736,6 +838,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`payments.ValidateRequestedInfo`](../raw/functions/payments-v.md#validaterequestedinfo)
 - [`payments.WithdrawStarGift`](../raw/functions/payments-w.md#withdrawstargift)
 - [`payments.WithdrawStarsRevenueToWallet`](../raw/functions/payments-w.md#withdrawstarsrevenuetowallet)
+
+## phone
+
 - [`phone.AcceptCall`](../raw/functions/phone-a.md#acceptcall)
 - [`phone.CheckGroupCall`](../raw/functions/phone-c.md#checkgroupcall)
 - [`phone.ConfirmCall`](../raw/functions/phone-c.md#confirmcall)
@@ -779,16 +884,25 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`phone.ToggleGroupCallRecord`](../raw/functions/phone-t.md#togglegroupcallrecord)
 - [`phone.ToggleGroupCallSettings`](../raw/functions/phone-t.md#togglegroupcallsettings)
 - [`phone.ToggleGroupCallStartSubscription`](../raw/functions/phone-t.md#togglegroupcallstartsubscription)
+
+## photos
+
 - [`photos.DeletePhotos`](../raw/functions/photos-d.md#deletephotos)
 - [`photos.GetUserPhotos`](../raw/functions/photos-g.md#getuserphotos)
 - [`photos.UpdateProfilePhoto`](../raw/functions/photos-u.md#updateprofilephoto)
 - [`photos.UploadContactProfilePhoto`](../raw/functions/photos-u.md#uploadcontactprofilephoto)
 - [`photos.UploadProfilePhoto`](../raw/functions/photos-u.md#uploadprofilephoto)
+
+## premium
+
 - [`premium.ApplyBoost`](../raw/functions/premium-a.md#applyboost)
 - [`premium.GetBoostsList`](../raw/functions/premium-g.md#getboostslist)
 - [`premium.GetBoostsStatus`](../raw/functions/premium-g.md#getboostsstatus)
 - [`premium.GetMyBoosts`](../raw/functions/premium-g.md#getmyboosts)
 - [`premium.GetUserBoosts`](../raw/functions/premium-g.md#getuserboosts)
+
+## smsjobs
+
 - [`smsjobs.FinishJob`](../raw/functions/smsjobs-f.md#finishjob)
 - [`smsjobs.GetSmsJob`](../raw/functions/smsjobs-g.md#getsmsjob)
 - [`smsjobs.GetStatus`](../raw/functions/smsjobs-g.md#getstatus)
@@ -796,6 +910,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`smsjobs.Join`](../raw/functions/smsjobs-j.md#join)
 - [`smsjobs.Leave`](../raw/functions/smsjobs-l.md#leave)
 - [`smsjobs.UpdateSettings`](../raw/functions/smsjobs-u.md#updatesettings)
+
+## stats
+
 - [`stats.GetBroadcastStats`](../raw/functions/stats-g.md#getbroadcaststats)
 - [`stats.GetMegagroupStats`](../raw/functions/stats-g.md#getmegagroupstats)
 - [`stats.GetMessagePublicForwards`](../raw/functions/stats-g.md#getmessagepublicforwards)
@@ -804,6 +921,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`stats.GetStoryPublicForwards`](../raw/functions/stats-g.md#getstorypublicforwards)
 - [`stats.GetStoryStats`](../raw/functions/stats-g.md#getstorystats)
 - [`stats.LoadAsyncGraph`](../raw/functions/stats-l.md#loadasyncgraph)
+
+## stickers
+
 - [`stickers.AddStickerToSet`](../raw/functions/stickers-a.md#addstickertoset)
 - [`stickers.ChangeSticker`](../raw/functions/stickers-c.md#changesticker)
 - [`stickers.ChangeStickerPosition`](../raw/functions/stickers-c.md#changestickerposition)
@@ -815,6 +935,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`stickers.ReplaceSticker`](../raw/functions/stickers-r.md#replacesticker)
 - [`stickers.SetStickerSetThumb`](../raw/functions/stickers-s.md#setstickersetthumb)
 - [`stickers.SuggestShortName`](../raw/functions/stickers-s.md#suggestshortname)
+
+## stories
+
 - [`stories.ActivateStealthMode`](../raw/functions/stories-a.md#activatestealthmode)
 - [`stories.CanSendStory`](../raw/functions/stories-c.md#cansendstory)
 - [`stories.CreateAlbum`](../raw/functions/stories-c.md#createalbum)
@@ -848,11 +971,20 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`stories.TogglePinned`](../raw/functions/stories-t.md#togglepinned)
 - [`stories.TogglePinnedToTop`](../raw/functions/stories-t.md#togglepinnedtotop)
 - [`stories.UpdateAlbum`](../raw/functions/stories-u.md#updatealbum)
+
+## toncenter
+
 - [`toncenter.GetStreamingUrl`](../raw/functions/toncenter-g.md#getstreamingurl)
 - [`toncenter.PerformApiRequest`](../raw/functions/toncenter-p.md#performapirequest)
+
+## updates
+
 - [`updates.GetChannelDifference`](../raw/functions/updates-g.md#getchanneldifference)
 - [`updates.GetDifference`](../raw/functions/updates-g.md#getdifference)
 - [`updates.GetState`](../raw/functions/updates-g.md#getstate)
+
+## upload
+
 - [`upload.GetCdnFile`](../raw/functions/upload-g.md#getcdnfile)
 - [`upload.GetCdnFileHashes`](../raw/functions/upload-g.md#getcdnfilehashes)
 - [`upload.GetFile`](../raw/functions/upload-g.md#getfile)
@@ -861,6 +993,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`upload.ReuploadCdnFile`](../raw/functions/upload-r.md#reuploadcdnfile)
 - [`upload.SaveBigFilePart`](../raw/functions/upload-s.md#savebigfilepart)
 - [`upload.SaveFilePart`](../raw/functions/upload-s.md#savefilepart)
+
+## users
+
 - [`users.GetFullUser`](../raw/functions/users-g.md#getfulluser)
 - [`users.GetRequirementsToContact`](../raw/functions/users-g.md#getrequirementstocontact)
 - [`users.GetSavedMusic`](../raw/functions/users-g.md#getsavedmusic)
@@ -868,6 +1003,9 @@ Symbols of `pyrogram.raw.functions`, without that prefix: 890.
 - [`users.GetUsers`](../raw/functions/users-g.md#getusers)
 - [`users.SetSecureValueErrors`](../raw/functions/users-s.md#setsecurevalueerrors)
 - [`users.SuggestBirthday`](../raw/functions/users-s.md#suggestbirthday)
+
+## wallet
+
 - [`wallet.DisableBackup`](../raw/functions/wallet-d.md#disablebackup)
 - [`wallet.EnableBackup`](../raw/functions/wallet-e.md#enablebackup)
 - [`wallet.ExportSecretPhrase`](../raw/functions/wallet-e.md#exportsecretphrase)
